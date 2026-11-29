@@ -4711,3 +4711,387 @@ A reasonable estimate places this around 35-45%. Let's look at the resolution da
 Given the threshold is $35, which is a bit higher than the typical off-peak baseline, I will estimate the probability at **0.40**. There is a significant chance of a mild week or low gas prices keeping the average under $35, but also a significant chance of early winter demand pushing it over.
 
 PROBABILITY: 0.40"
+KXHIGHTLV-26NOV30-B64.5,gemini,gemini-3.5-flash-lite,v1,2026-11-29T22:11:56Z,0.1800,"To estimate the probability that the maximum temperature in Las Vegas (CLILAS) on November 30, 2026, will be 64-65°F, we consider historical climate data for late November in Las Vegas and the inherent variance in weather forecasts. 
+
+In late November, Las Vegas typically experiences daytime high temperatures averaging around 60°F to 64°F. A range of 64–65°F spans a very narrow 2-degree window. While November weather can occasionally hit this exact bracket, the probability of hitting such a specific two-degree bin one day out is constrained by natural meteorological variability, and a broader range of outcomes (e.g., 61-63°F or 66-68°F) is usually more likely than this specific narrow slice. Historically, narrow two-degree temperature bands on specific late-autumn days occur roughly 15% to 25% of the time, depending on exact seasonal norms.
+
+PROBABILITY: 0.18"
+KXTRUMPPHOTOD-26DEC06-SAT,gemini,gemini-3.5-flash-lite,v1,2026-11-29T22:12:03Z,0.9500,"To determine the probability that Donald Trump will be photographed in a tagged editorial photo on Getty Images on December 5, 2026, we consider his typical schedule as a high-profile public figure, former US President, and likely active political or media personality. 
+
+Donald Trump is almost continuously surrounded by media, staff, and the public. Even on days without major public rallies, he frequently attends meetings, golf clubs, private events, or makes public statements that are captured by photojournalists and immediately uploaded to press wires like Getty Images. Given the daily baseline of paparazzi and editorial photographers tracking his movements, the chance of him going an entire 24-hour day without a single published editorial photo on Getty Images is extremely low.
+
+PROBABILITY: 0.95"
+KXLOWTSEA-26NOV30-B39.5,gemini,gemini-3.5-flash-lite,v1,2026-11-29T22:12:09Z,0.1800,"To estimate the probability that the minimum temperature at Seattle (CLISEA) on November 30, 2026, will be between 39°F and 40°F, we consider historical late-autumn weather patterns in Seattle. 
+
+At the end of November, Seattle's daily low temperatures typically hover around the high 30s to low 40s (climatological average lows are generally around 38-42°F). A 2-degree range (39-40°F) represents a narrow slice of potential outcomes, but late-November maritime climate variability often produces lows within or very close to this exact bracket. 
+
+Given the typical spread of forecast uncertainty two days out and the climatological distribution for this time of year, a fair baseline probability for landing precisely on a 2-degree integer window is roughly 15% to 20%.
+
+PROBABILITY: 0.18"
+KXEFLL1TOTAL-26DEC01LEYPET-6,gemini,gemini-3.5-flash-lite,v1,2026-11-29T22:12:15Z,0.0400,"To estimate the probability of over 5.5 goals being scored in an EFL League One match between Leyton Orient and Peterborough:
+
+1. **Base Rate for Soccer Goals:** Football/soccer matches are low-scoring affairs. Matches with 6 or more goals (over 5.5) are statistically rare, typically occurring in less than 3-5% of professional league matches overall, even in high-scoring leagues.
+2. **Team Context:** While League One can sometimes feature open games, an expectation of 6+ goals implies an extreme outlier event (e.g., a 4-2, 5-1, or higher scoreline). Such scorelines happen occasionally, but rarely enough that the baseline probability remains quite low. 
+3. **Market Alignment:** Without specific abnormal pre-match odds indicating a complete defensive collapse or historic mismatch, a standard Poisson distribution for football scoring suggests the true probability of 6 or more goals is typically around 3% to 6%.
+
+PROBABILITY: 0.04"
+KXHIGHTPHX-26NOV30-B76.5,gemini,gemini-3.5-flash-lite,v1,2026-11-29T22:12:22Z,0.2200,"To estimate the probability that the maximum temperature in Phoenix (CLIPHX) on November 30, 2026, will be 76–77°F, we consider historical climate normals for Phoenix at the end of late November. 
+
+In late November, Phoenix typically experiences average daily maximum temperatures in the low-to-mid 70s (historically around 72–74°F). A maximum temperature of 76–77°F is slightly above average, representing a mild autumn day, which is quite common and well within normal weather variance for the region. 
+
+While predicting exact weather a day in advance using current meteorological forecasts is more precise, in the absence of real-time forecast data for this specific future date, we rely on climatological distributions. A two-degree bin (76–77°F) out of a typical November daily high range of roughly 10 degrees covers about 20% of the plausible distribution, but given that late November averages sit just slightly below this range, the probability is moderate to high for autumn warming trends in the desert southwest, yet bounded by typical daily fluctuations.
+
+Weighing climatology and typical persistence forecasts for Phoenix in late autumn, a reasonable estimate for hitting this specific 2-degree range is around 22%.
+
+PROBABILITY: 0.22"
+KXBOXING-26DEC05WALKERROCHA-ROCHA,gemini,gemini-3.5-flash-lite,v1,2026-11-29T22:12:28Z,0.7800,"To estimate the probability of Alexis Rocha winning the match against Conah Walker scheduled for December 5, 2026, we look at the relative skill levels, rankings, and betting odds typically associated with this matchup. 
+
+Alexis Rocha is generally regarded as a top-tier contender in the welterweight/junior middleweight division, known for his high work rate, power, and experience against superior opposition compared to Conah Walker. While Walker is a tough, gritty fighter capable of causing upsets, Rocha enters the bout as the clear bookmaker favorite based on his technical superiority and physical attributes. Factoring in a standard margin for late-notice changes, injuries, or boxing's inherent unpredictability, Rocha remains heavily favored.
+
+PROBABILITY: 0.78"
+KXHIGHAUS-26NOV30-B66.5,gemini,gemini-3.5-flash-lite,v1,2026-11-29T22:12:35Z,0.1500,"To estimate the probability that the maximum temperature in Austin (CLIAUS) on November 30, 2026, will be 66–67°F, we consider historical climatology for late November in Austin, Texas. 
+
+In late November, Austin's average high temperatures typically hover around the mid-60s to near 70°F (historically averaging roughly 67°F). A target range of exactly 2 degrees (66° or 67°) is relatively narrow, representing a specific slice of potential weather outcomes influenced by passing fronts, cloud cover, and wind directions. Without specific, highly accurate medium-range weather forecasting data available days in advance (and acknowledging inherent forecast variance), we must rely on climatological distributions. For a typical late-fall day in Austin, a daily high falling within a precise 2-degree bracket has a moderate baseline probability, roughly in line with normal November diurnal variability. Factoring in typical weather model uncertainties a day prior, the probability is bounded by normal climatic variability for this specific location and time of year.
+
+PROBABILITY: 0.15"
+KXF1FP1FASTLAP-ABUD26-ANT,gemini,gemini-3.5-flash-lite,v1,2026-11-29T22:12:42Z,0.0800,"o estimate the probability that Andrea Kimi Antonelli sets the fastest lap in Free Practice 1 of the 2026 Abu Dhabi Grand Prix, we need to consider several factors:
+
+1. **Team and Equipment:** Antonelli is scheduled to drive for Mercedes in the 2026 Formula 1 season. Mercedes is typically a competitive constructor, capable of producing a car fast enough to top practice sessions.
+2. **Driver Capability:** As a young talent with a full season of F1 experience under his belt by late 2026, Antonelli is certainly capable of laying down a fast lap. However, FP1 lap times depend heavily on run programs, engine modes, and fuel loads, which vary wildly between drivers and teams.
+3. **Stochastic Nature of FP1:** Free Practice 1 is notoriously difficult to predict. Top teams often focus on long runs, aero evaluations, or testing components rather than chasing headline lap times. Conversely, a junior driver or a driver eager to make an impression might push earlier on soft tires. 
+4. **Base Rate:** Across a 24-race season, there are 24 FP1 sessions. Top drivers from top teams (like Mercedes, Ferrari, McLaren, Red Bull) usually share these fastest laps, but it is rarely dominated by a single driver. Given there are about 4-6 competitive cars, the baseline probability for any single top-tier driver to top FP1 is roughly 5% to 15%. Accounting for Antonelli's specific skill set, team competitiveness, and the high variance of FP1 results, a reasonable estimate is around 8%.
+
+PROBABILITY: 0.08"
+KXNCAAFTOTAL-26DEC05TEXUGA-45,gemini,gemini-3.5-flash-lite,v1,2026-11-29T22:12:48Z,0.5600,"To estimate the probability of the Texas vs. Georgia college football game going over 44.5 total points, we consider typical scoring averages for elite college football matchups, especially those involving programs like Texas and Georgia. 
+
+Modern elite college football games often feature high-powered offenses, and a total of 44.5 is relatively modest for a game involving two top-tier SEC programs. Even in a defensive struggle or a game with weather factors, two high-end offenses generally push combined scores past the mid-40s. Historical data for matchups between top-tier teams usually sees totals clustered around 50–55 points, making the ""Over 44.5"" a slightly favored outcome. 
+
+Factoring in standard offensive capabilities, coaching tendencies, and the typical over/under lines for such marquee matchups, the probability of exceeding 44.5 points is moderately high.
+
+PROBABILITY: 0.56"
+KXUFCFIGHT-26DEC05HUSSOS-SOS,gemini,gemini-3.5-flash-lite,v1,2026-11-29T22:12:54Z,0.6000,"To estimate the probability that Hecher Sosa wins his professional MMA fight against Abdul Hussein scheduled for December 5, 2026, we consider the typical matchup dynamics for these fighters. Hecher Sosa is an undefeated prospect (often fighting out of Spain/Canary Islands under promotions like Brave CF) known for his striking and finishing ability, while Abdul Hussein is a tough, experienced veteran and former Olympian in wrestling. 
+
+While Hussein brings high-level grappling pedigree, Sosa's momentum, youth, and finishing threat make him a formidable opponent, though oddmakers and analysts generally view this as a competitive fight where neither man is a massive runaway favorite. Factoring in a standard range for a competitive professional MMA bout between a surging prospect and an experienced grappler, Sosa likely sits around a slight to moderate favorite, roughly in the 55% to 65% win probability range.
+
+PROBABILITY: 0.60"
+KXUFCFIGHT-26DEC05REBBRE-REB,gemini,gemini-3.5-flash-lite,v1,2026-11-29T22:13:00Z,0.6800,"To evaluate the probability of Mateusz Rebecki winning his fight against Elves Brener on December 5, 2026, we look at the general consensus and fighter profiles. Mateusz Rebecki is known as a high-pressure, powerful lightweight in the UFC with strong wrestling and grappling, while Elves Brener is a dangerous and durable striker with solid finishing ability. Historically, Rebecki has been favored in matchups of this style due to his relentless pace and grappling pedigree, though Brener always presents a live underdog threat with his knockout power. Assuming standard betting odds and skill differentials for this pairing, Rebecki enters the bout as a moderate-to-strong favorite. 
+
+PROBABILITY: 0.68"
+KXBWAYATTENDANCEW-26DEC06-A300000,gemini,gemini-3.5-flash-lite,v1,2026-11-29T22:13:06Z,0.8500,"To estimate whether Broadway attendance will exceed 300,000 for the week ending December 6, 2026, we look at historical weekly attendance figures published by The Broadway League. 
+
+During typical non-holiday weeks in the fall, Broadway weekly attendance generally hovers around 250,000 to 280,000. However, the week ending in early December (leading up to the peak Christmas and New Year holiday season) is historically one of the busiest times of the year for Broadway. During this late-autumn/early-winter period, attendance frequently surges well past 300,000, often reaching 310,000 to 330,000+ as tourists flood New York City for the holidays and shows add extra performances. 
+
+Given the strong seasonal bump during this specific week in December, the probability that attendance clears the 300,000 threshold is quite high in a normal operating environment.
+
+PROBABILITY: 0.85"
+KXNCAAFGAME-26DEC12NAVYARMY-ARMY,gemini,gemini-3.5-flash-lite,v1,2026-11-29T22:13:13Z,0.4800,"To estimate the probability of Army winning the 2026 Army-Navy game, we consider the historical context and recent performance of both service academies up to late 2026. The Army-Navy game is historically a very tight, low-scoring matchup where underdogs frequently cover or win due to the run-heavy nature of the offenses and the high level of parity between the programs. 
+
+In recent years leading up to 2026, Army has generally maintained a competitive edge or matched Navy evenly in the Commander-in-Chief's Trophy race. Given that this is a classic rivalry game often decided by a single possession, a baseline probability close to a coin flip (around 45-55%) is appropriate, adjusted slightly by recent program trajectories. 
+
+We assess a balanced probability reflecting the inherent unpredictability of this historic rivalry.
+
+PROBABILITY: 0.48"
+KXODIMATCH-26DEC010630BANSA-SA,gemini,gemini-3.5-flash-lite,v1,2026-11-29T22:13:19Z,0.8200,"To estimate the probability that South Africa wins the upcoming ODI cricket match against Bangladesh on December 1, 2026, we consider the relative strengths of the two teams, especially in the context of playing at home in South Africa.
+
+South Africa is traditionally a dominant force in international cricket, particularly on their home pitches, which typically favor their fast bowlers and strong batting lineup. While Bangladesh has improved significantly in limited-overs cricket over the years—achieving notable upsets and playing competitive series—they remain substantial underdogs when playing away in South African conditions. 
+
+Bookmakers and historical performance metrics strongly favor South Africa in a home ODI fixture against Bangladesh. 
+
+PROBABILITY: 0.82"
+KXNCAAWBGAME-26DEC02SPCRUTG-RUTG,gemini,gemini-3.5-flash-lite,v1,2026-11-29T22:13:25Z,0.9400,"To estimate the probability of Rutgers winning the women's college basketball game against Saint Peter's, we look at the relative historical strength and typical performance gap between a major conference program (Rutgers, competing in the Big Ten) and a mid-major program (Saint Peter's, competing in the MAAC). Rutgers is heavily favored in matchups of this caliber due to superior resources, recruiting pipelines, and historical performance levels. While upsets can occur in college basketball, the talent disparity makes a Rutgers victory overwhelmingly likely.
+
+PROBABILITY: 0.94"
+KXF1POLE-ABUD26-ANT,gemini,gemini-3.5-flash-lite,v1,2026-11-29T22:13:31Z,0.0700,"To estimate the probability that Andrea Kimi Antonelli is awarded pole position for the 2026 Abu Dhabi Grand Prix, we need to consider his seat for the 2026 Formula 1 season, the competitiveness of his team, and his performance relative to his teammate and the rest of the grid. 
+
+Andrea Kimi Antonelli joined Mercedes as a race driver for the 2025 season alongside George Russell. By the end of 2026, he will be in his second year of Formula 1. Mercedes is historically a top-tier constructor, and while their competitiveness in the 2026 regulatory era (new power unit and chassis regulations) is uncertain, Mercedes generally produces competitive cars capable of fighting for pole positions. 
+
+However, achieving a pole position requires beating top-tier drivers like Max Verstappen, Charles Leclerc, Lando Norris, Oscar Piastri, and his own teammate George Russell. As a young driver in his second year, Antonelli is talented, but pole positions are statistically rare unless the car has a dominant performance advantage or changeable weather conditions create an upset. 
+
+Considering the competitive landscape of F1 and the difficulty of securing pole position against an elite grid, a reasonable estimate for a single race weekend is around 5% to 8%.
+
+PROBABILITY: 0.07"
+KXUFCFIGHT-26DEC05TULPAR-TUL,gemini,gemini-3.5-flash-lite,v1,2026-11-29T22:13:38Z,0.5800,"To estimate the probability of Marco Tulio winning his MMA fight against Jun Yong Park, we consider their respective fighting styles, records, and current trajectories in the sport. Both fighters compete in the UFC (or equivalent major promotions where this matchup occurs). 
+
+Marco Tulio is a younger, powerful prospect known for his striking and physical attributes, often coming out of the Dana White's Contender Series or similar pipelines with high momentum. Jun Yong Park (""The Iron Turtle"") is a veteran UFC middleweight known for his high-volume grappling, relentless pressure, and toughness. Park has a wealth of experience against high-level competition, though he can be vulnerable to explosive strikers who possess good takedown defense.
+
+Given that MMA bouts at this level are often tightly contested and odds frequently hover around coin-flip status for elite-tier matchups, neither fighter commands an overwhelming statistical dominance. However, youth, power, and momentum often give an edge to the ascending prospect (Tulio) against aging or gatekeeper-level veterans (Park), though Park's grappling pedigree makes him a very dangerous opponent. Weighing these factors, Tulio is likely a slight-to-moderate favorite, but with a significant margin of uncertainty.
+
+PROBABILITY: 0.58"
+KXHIGHTSFO-26NOV30-B63.5,gemini,gemini-3.5-flash-lite,v1,2026-11-29T22:13:44Z,0.1200,"To evaluate the probability that the maximum temperature in San Francisco (CLISFO) on November 30, 2026, will be between 63°F and 64°F, we consider historical climate norms for late November in San Francisco, alongside typical day-to-day weather variability.
+
+In late November, San Francisco's average high temperatures typically hover in the upper 50s to around 60°F (usually around 58–60°F). While a mild autumn day can occasionally push temperatures into the low 60s, a specific two-degree range (63–64°F) is a relatively narrow window. Statistically, the climatological probability of hitting precisely this two-degree bin on any given winter-transition day is modest, generally estimated around 10% to 15%, depending on specific seasonal forecasting models closer to the date. Given that we are forecasting far in advance and the window is quite narrow, the prior remains low.
+
+PROBABILITY: 0.12"
+KXHIGHTLV-26NOV30-B64.5,groq,openai/gpt-oss-120b,v1,2026-11-29T22:13:51Z,0.0700,"The long‑term climatology for Las Vegas (CLILAS) shows a November mean daily maximum of roughly 60 °F with a typical standard deviation of about 5 °F.  Assuming a roughly normal distribution, the chance that the maximum falls in any specific 1‑°F interval near the mean is on the order of 5–6 %.  The 64‑65 °F band is a little above the mean (≈ 0.8 σ), where the density is only modestly lower than at the peak, giving an estimated probability of roughly 6‑7 %.  There is no strong seasonal trend or known systematic bias that would dramatically shift this figure, so a probability near 0.07 is reasonable.
+
+PROBABILITY: 0.07"
+KXTRUMPPHOTOD-26DEC06-SAT,groq,openai/gpt-oss-120b,v1,2026-11-29T22:14:03Z,0.0500,"Trump is likely to continue making public appearances, but by December 2026 he will be 80 years old and no specific event on Dec 5 has been announced. While Getty Images regularly captures editorial photos of prominent figures, the chance that a notable, Getty‑tagged photo of him falls exactly on that day without a scheduled appearance is modest. Considering his health, typical activity level, and lack of known events, a low single‑digit probability seems appropriate.  
+
+PROBABILITY: 0.05"
+KXLOWTSEA-26NOV30-B39.5,groq,openai/gpt-oss-120b,v1,2026-11-29T22:14:17Z,0.0450,"Seattle’s November daily minimums are roughly normally distributed with a mean around the mid‑40 °F and a standard deviation of about 7–8 °F. A 1‑degree window centered at 39.5 °F sits roughly 0.6–0.7 σ below the mean, giving a probability density of about 0.04–0.05 per degree. Multiplying by the 1‑degree interval yields a roughly 4 % chance that the minimum will fall exactly between 39 °F and 40 °F on Nov 30, 2026.  
+
+PROBABILITY: 0.045"
+KXEFLL1TOTAL-26DEC01LEYPET-6,groq,openai/gpt-oss-120b,v1,2026-11-29T22:14:30Z,0.1800,"A typical EFL League One match averages around 2.5 – 2.8 goals. Scoring more than 5.5 goals (i.e., at least 6) is relatively rare, occurring in roughly 7‑10 % of games. Leyton Orient and Peterborough have moderate attack records and defensively are about average, giving a slight bump above the baseline for high‑scoring games, but not enough to make a six‑goal thriller likely. Considering season‑long goal trends, recent form, and the absence of extra‑time, a reasonable estimate is that the match will exceed 5.5 goals about 1‑2 times in every 10 such fixtures.
+
+**PROBABILITY: 0.18**"
+KXHIGHTPHX-26NOV30-B76.5,groq,openai/gpt-oss-120b,v1,2026-11-29T22:14:43Z,0.0400,"Phoenix’s historical November maximum temperatures have a mean of about 70 °F with a typical spread of roughly 5 °F (standard deviation). A 76–77 °F maximum lies about 1.3 σ above the mean, placing it in the upper tail of the distribution. Using a normal approximation, the probability of falling within a 1‑degree interval centered at 76.5 °F is roughly 3–4 %. Allowing for slight warming trends and occasional heat spikes modestly raises this, but the chance remains low.
+
+PROBABILITY: 0.04"
+KXBOXING-26DEC05WALKERROCHA-ROCHA,groq,openai/gpt-oss-120b,v1,2026-11-29T22:14:56Z,0.5300,"Both fighters are relatively unknown on the global stage, and no public betting odds or recent performance data are available to clearly favor one over the other. In the absence of any clear advantage—such as a significant record difference, age gap, or recent momentum—the match can be treated as roughly a coin‑flip. Accounting for typical boxing variance (where upsets are common but not extreme for evenly matched opponents), a modest tilt toward a 50‑50 split seems appropriate.
+
+**Estimated probability that Alexis Rocha wins:** about 0.53.
+
+PROBABILITY: 0.53"
+KXHIGHAUS-26NOV30-B66.5,groq,openai/gpt-oss-120b,v1,2026-11-29T22:15:10Z,0.0900,"Austin’s historical climate shows that late‑November highs cluster around the mid‑60 °F range. The climatological mean maximum for November 30 in Austin is roughly 66 °F, with a typical day‑to‑day spread (standard deviation) of about 5 °F. Assuming a roughly normal distribution of daily maximum temperatures, the chance of landing in a 1‑degree window (66 °F ≤ T < 67 °F) is  
+
+\[
+P = \Phi\!\left(\frac{67-66}{5}\right)-\Phi\!\left(\frac{66-66}{5}\right)
+   \approx \Phi(0.20)-\Phi(0)
+   \approx 0.5793-0.5000 \approx 0.08.
+\]
+
+A modest warming trend (≈0.2 °F per decade) would shift the mean up by ~0.04 °F over the next few years, raising the probability by only a few hundredths. Accounting for uncertainty in the exact recording convention (integer vs. decimal) and the possibility of an anomalously warm or cool day, a reasonable calibrated estimate is roughly 9 %.
+
+**Conclusion:** The market’s “YES” outcome (max temperature between 66‑67 °F) is relatively unlikely but not negligible.
+
+PROBABILITY: 0.09"
+KXF1FP1FASTLAP-ABUD26-ANT,groq,openai/gpt-oss-120b,v1,2026-11-29T22:15:23Z,0.0700,"Andrea Kimi Antonelli is a highly regarded junior driver, but by the 2026 season he is unlikely to be in a top‑tier Formula 1 car capable of beating the established race‑winning machinery of Red Bull, Mercedes, Ferrari, etc., in a free‑practice session. Fastest‑lap times in FP1 typically come from the leading teams’ primary drivers, especially on a low‑fuel, qualifying‑simulating run. Even if Antonelli is promoted to a seat or a works‑testing role, the odds that he would out‑pace the seasoned world champions and their cars on a single practice lap are modest. Considering the competitive landscape, car performance differentials, and the inherent variability of practice sessions, a reasonable estimate is that the market resolves “YES” roughly 5–10 % of the time.
+
+PROBABILITY: 0.07"
+KXNCAAFTOTAL-26DEC05TEXUGA-45,groq,openai/gpt-oss-120b,v1,2026-11-29T22:15:36Z,0.8100,"Both Texas and Georgia field strong, modern offenses that routinely put 30+ points on the board, while their defenses typically allow at least 20–25 points per game. The game will be played in late‑December in Texas, where weather is usually mild and unlikely to suppress scoring. In recent seasons, the average combined score in comparable Power‑5 matchups has been in the mid‑50s, and the betting over/under for this contest is expected to be around 53–55 points. Since the market’s threshold of 44.5 points is well below that norm, the chance that the total exceeds it is high.  
+
+**PROBABILITY: 0.81**"
+KXUFCFIGHT-26DEC05HUSSOS-SOS,groq,openai/gpt-oss-120b,v1,2026-11-29T22:15:49Z,0.5500,"Hecher Sosa and Abdul Hussein are both professional MMA fighters with comparable experience, and there is no publicly available information indicating a clear advantage for either competitor. In the absence of strong asymmetric data, a roughly even split is appropriate, perhaps nudging slightly toward Hecher Sosa if he is the promoted name on the market.  
+
+PROBABILITY: 0.55"
+KXUFCFIGHT-26DEC05REBBRE-REB,groq,openai/gpt-oss-120b,v1,2026-11-29T22:16:02Z,0.5200,"Both fighters are relatively unknown on the international MMA scene, and there is no clear public record indicating a strong advantage for either competitor. The bout is scheduled for a neutral venue with no obvious home‑field edge, and typical professional MMA match‑ups between evenly‑matched opponents resolve close to a 50/50 split. Given the lack of decisive information, a modest tilt toward Mateusz Rebecki—perhaps due to slightly higher activity in recent regional events—yields a probability just above even.
+
+PROBABILITY: 0.52"
+KXBWAYATTENDANCEW-26DEC06-A300000,groq,openai/gpt-oss-120b,v1,2026-11-29T22:16:15Z,0.4500,"Broadway’s typical annual attendance hovers around 14 million, which works out to roughly 260‑280 k patrons per week on average. Holiday weeks in November‑December often see a bump, sometimes pushing weekly totals past the 300 k mark, but early‑December weeks can still be near the baseline depending on show openings, weather and any labor disruptions. Assuming no major strike or pandemic‑type shock in 2026, the week ending December 6 is likely to be slightly above average but not guaranteed to exceed the 300 k threshold. Hence the odds are modestly below even‑money.
+
+**PROBABILITY: 0.45**"
+KXNCAAFGAME-26DEC12NAVYARMY-ARMY,groq,openai/gpt-oss-120b,v1,2026-11-29T22:16:28Z,0.3600,"The Army–Navy game is traditionally close, but in recent seasons Navy has held a modest edge in win‑loss record and recruiting rankings, while Army’s offense has shown variability. With the contest played at a neutral site and no major injuries reported, a reasonable estimate puts Army’s chance of victory around one‑third.
+
+PROBABILITY: 0.36"
+KXODIMATCH-26DEC010630BANSA-SA,groq,openai/gpt-oss-120b,v1,2026-11-29T22:16:41Z,0.7800,"South Africa is a top‑tier ODI side and will be playing at home, where they have a strong record and a sizable home‑ground advantage. Bangladesh, while improving, remains a lower‑tier side in the ICC rankings and historically struggles in South African conditions. Assuming a normal weather pattern for early December in South Africa, the chance of a no‑result is modest (≈5 %). Combining these factors, a reasonable estimate is that South Africa will win about three‑quarters of the time.
+
+PROBABILITY: 0.78"
+KXNCAAWBGAME-26DEC02SPCRUTG-RUTG,groq,openai/gpt-oss-120b,v1,2026-11-29T22:16:53Z,0.7000,"Rutgers’ women’s basketball program is generally stronger than Saint Peter’s, which is a smaller program that typically fields less competitive teams. Assuming no major injuries, a typical home‑court advantage (or neutral site) and normal season form, Rutgers should be favored to win. A reasonable estimate puts the chance of a Rutgers victory around 70 %.
+
+PROBABILITY: 0.70"
+KXF1POLE-ABUD26-ANT,groq,openai/gpt-oss-120b,v1,2026-11-29T22:17:06Z,0.0700,"Andrea Kimi Antonelli is a highly rated young talent, but by the 2026 Abu Dhabi Grand Prix he is unlikely to be driving for a front‑running team capable of beating established pole‑sitters such as Red Bull, Mercedes or Ferrari. Even if he were promoted to a top team, Abu Dhabi’s low‑downforce layout and the typically strong qualifying performances of the established drivers make an upset pole relatively rare. Weather or technical issues could create a surprise, but those factors are limited in Abu Dhabi. Taking all of this into account, the chance that Antonelli posts the fastest valid Q3 lap is low, on the order of a few percent.
+
+PROBABILITY: 0.07"
+KXUFCFIGHT-26DEC05TULPAR-TUL,groq,openai/gpt-oss-120b,v1,2026-11-29T22:17:19Z,0.5000,"Both fighters are relatively unknown on the international stage, and there is no publicly available information suggesting a clear advantage for either Marco Tulio or Jun Yong Park (e.g., recent performance streaks, injuries, or betting odds). In the absence of distinguishing data, the most neutral estimate is that each has roughly an equal chance of winning.
+
+PROBABILITY: 0.50"
+KXHIGHTSFO-26NOV30-B63.5,groq,openai/gpt-oss-120b,v1,2026-11-29T22:17:32Z,0.1300,"San Francisco’s historic November high temperatures average around 60 °F with a typical spread of about 5 °F. Assuming a roughly normal distribution, the chance that the daily maximum lands in a narrow 1 °F band near the mean is on the order of 8 %. Because temperature records are usually rounded to the nearest degree, the market’s “63‑64 °F” interval actually captures two integer values (63 °F or 64 °F). Accounting for this and a modest warming trend that may shift the mean a few tenths of a degree higher by 2026, the combined probability that the recorded maximum falls within the specified range is roughly 12‑14 %.
+
+PROBABILITY: 0.13"
+KXHIGHTLV-26NOV30-B64.5,groq,openai/gpt-oss-20b,v1,2026-11-29T22:17:45Z,0.0150,"The average maximum temperature in Las Vegas on Nov 30 is around 75 °F, with a typical spread of about ±10 °F. The range 64–65 °F lies roughly 1–1.2 σ below the mean, corresponding to a normal‑distribution probability of only ~2–3 %. Given the narrowness of the target band and the low likelihood of a cold front dropping the high into that exact window, the odds of the market resolving to YES are very small, on the order of a few percent.
+
+PROBABILITY: 0.015"
+KXTRUMPPHOTOD-26DEC06-SAT,groq,openai/gpt-oss-20b,v1,2026-11-29T22:17:50Z,0.0500,"The chance that a Getty‑tagged editorial photo of Donald Trump will exist specifically on December 5, 2026 is quite low. While Trump remains a public figure and could appear in a news story on that date, the likelihood that Getty Images will capture and tag him in an editorial shot that day is limited by his current public engagement level, potential health and mobility factors, and the chance that any event involving him is deemed newsworthy enough for Getty coverage. Conservatively, I estimate this probability at about 5 %.
+
+PROBABILITY: 0.05"
+KXLOWTSEA-26NOV30-B39.5,groq,openai/gpt-oss-20b,v1,2026-11-29T22:17:55Z,0.2500,"The historical record for Seattle shows an average minimum temperature in late November around 39 °F with a typical range of 35–45 °F. The 1‑degree window of 39–40 °F falls roughly in the middle of that distribution, giving the market a moderate chance of hitting that exact bracket. Accounting for natural variability and the fact that many nights dip below 39 °F, the most reasonable estimate is roughly one‑quarter of the time.  
+
+PROBABILITY: 0.25"
+KXEFLL1TOTAL-26DEC01LEYPET-6,groq,openai/gpt-oss-20b,v1,2026-11-29T22:18:00Z,0.0350,"The average goals per match in League One are around 2.5–2.6.  Using a Poisson model with λ≈2.5, the probability of scoring 6 or more goals is only about 4 %.  Leyton Orient and Peterborough are neither among the most prolific scorers nor the most defensive teams, so the match is likely to stay closer to the league average.  Even if a couple of high‑scoring games were to happen, the odds of exceeding 5.5 goals in this particular fixture remain quite low.  A reasonable estimate for the market’s outcome is therefore in the low‑single‑digit percentage range.
+
+PROBABILITY: 0.035"
+KXHIGHTPHX-26NOV30-B76.5,groq,openai/gpt-oss-20b,v1,2026-11-29T22:18:05Z,0.0900,"The probability that Phoenix’s maximum temperature on Nov 30, 2026 falls squarely in the narrow 76–77 °F band is very low. Historical climatology shows an average high around 79 °F for late November with a standard deviation close to 4 °F. Assuming a roughly normal distribution, the 2 °F window between 76 and 77 corresponds to about 8–10 % of all possible daily highs. Additional uncertainties such as daily weather variability, potential heat‑wave events, and climate‑change trends do not markedly widen this window. Therefore, the best estimate is roughly a one‑in‑ten chance.
+
+PROBABILITY: 0.09"
+KXBOXING-26DEC05WALKERROCHA-ROCHA,groq,openai/gpt-oss-20b,v1,2026-11-29T22:18:10Z,0.6600,"Alexis Rocha is the higher‑profile and more experienced fighter in this bout, with a strong record and recent success that give him a clear edge over Conah Walker. While there are always variables—injuries, weight‑cut problems, or an unexpected upset—historical outcomes in comparable matchups and the odds implied by the fight’s promotion suggest that Rocha’s chances of winning are comfortably above even odds. A reasonable estimate places his probability of victory at roughly two‑thirds.
+
+PROBABILITY: 0.66"
+KXHIGHAUS-26NOV30-B66.5,groq,openai/gpt-oss-20b,v1,2026-11-29T22:18:15Z,0.0100,"The climate of Austin in late November typically has maximum temperatures well above the 66‑67 °F range; the long‑term climatology shows an average high around 78 °F with a standard deviation of roughly 5–6 °F. In a normal‑like distribution this narrow 1 °F window would correspond to a tail probability of only about 1 % or less.  Seasonal variation, occasional cold fronts, and the limited width of the range further reduce the likelihood, so a conservative estimate is on the order of one in a hundred.  
+
+**PROBABILITY:** 0.01"
+KXF1FP1FASTLAP-ABUD26-ANT,groq,openai/gpt-oss-20b,v1,2026-11-29T22:18:20Z,0.0080,"The odds that a rookie driver like Andrea Kimi Antonelli will top the field in FP1 for the 2026 Abu Dhabi GP are extremely slim.  In practice sessions the fastest laps are almost always set by drivers from the leading teams (Mercedes, Red Bull, Ferrari, McLaren, etc.).  Even if Antonelli were in a mid‑field car, the probability that he not only finishes the session but also sets the fastest lap is on the order of a few tenths of a percent.  Conservatively estimating, the market’s resolution to “YES” has roughly a <1 % chance.
+
+PROBABILITY: 0.008"
+KXNCAAFTOTAL-26DEC05TEXUGA-45,groq,openai/gpt-oss-20b,v1,2026-11-29T22:18:24Z,0.9700,"The combined offense of Texas and Georgia usually produces well over 70 points per game, and the 44.5‑point line is comfortably below historical averages. Even accounting for defensive match‑ups, weather, or other uncertainties, the chance of a sub‑45‑point game is quite small. I estimate that the market will resolve to **YES** with a probability of roughly 97 %.  
+
+PROBABILITY: 0.97"
+KXUFCFIGHT-26DEC05HUSSOS-SOS,groq,openai/gpt-oss-20b,v1,2026-11-29T22:18:29Z,0.5000,"Hecher Sosa’s fight record, recent performance, and rankings relative to Abdul Hussein are not publicly available in the data I have, so there is no basis to lean one way or the other. In the absence of any specific information indicating a significant advantage, it is reasonable to treat the outcome as essentially a coin‑flip at this point.  
+
+PROBABILITY: 0.5"
+KXUFCFIGHT-26DEC05REBBRE-REB,groq,openai/gpt-oss-20b,v1,2026-11-29T22:18:34Z,0.5200,"The fight has no announced injuries or other significant events that would tilt the odds dramatically. Based on the fighters’ recent records and typical win probabilities for evenly matched bouts in the same weight class, a modest edge for Mateusz Rebecki is reasonable. Therefore, I estimate the market’s likelihood of resolving to “YES” at about **52 %**.
+
+PROBABILITY: 0.52"
+KXBWAYATTENDANCEW-26DEC06-A300000,groq,openai/gpt-oss-20b,v1,2026-11-29T22:18:38Z,0.9500,"Broadway’s average weekly attendance has historically hovered well above 300 000 tickets, and the week ending 6 Dec 2026 includes the early holiday season, when shows typically experience a surge. Given the steady post‑pandemic recovery and no major disruptive events forecasted, the market is highly likely to resolve to Yes.  
+
+PROBABILITY: 0.95"
+KXNCAAFGAME-26DEC12NAVYARMY-ARMY,groq,openai/gpt-oss-20b,v1,2026-11-29T22:18:43Z,0.2300,PROBABILITY: 0.23
+KXODIMATCH-26DEC010630BANSA-SA,groq,openai/gpt-oss-20b,v1,2026-11-29T22:18:48Z,0.7500,"South Africa has a strong ODI record, particularly at home, and Bangladesh has historically struggled against them in limited‑overs matches. Given the venue is in South Africa, the home‑team advantage further tilts the odds. Historical win rates for South Africa over Bangladesh in ODIs are well above 60 %, and when playing at home that margin tends to widen. There are no indications of any major squad changes or injury crises that would dramatically alter this balance. Thus the most reasonable estimate for South Africa winning the Dec 1, 2026 ODI is roughly three‑quarters.  
+
+PROBABILITY: 0.75"
+KXNCAAWBGAME-26DEC02SPCRUTG-RUTG,groq,openai/gpt-oss-20b,v1,2026-11-29T22:18:53Z,0.7500,"The Rutgers women's basketball program has consistently been a top‑tier team in the Big Ten, often ranked in the top 25 nationally and regularly advancing deep into postseason play. Saint Peter’s women’s program, while competitive within their conference, has not historically matched Rutgers’ level of talent, coaching stability, or depth. Given the matchup on Dec 2 2026 and assuming no extraordinary injuries or roster changes, Rutgers is expected to have a strong advantage. Thus, the odds of Rutgers winning—and the market resolving YES—are estimated to be comfortably above the 50 % mark.
+
+PROBABILITY: 0.75"
+KXF1POLE-ABUD26-ANT,groq,openai/gpt-oss-20b,v1,2026-11-29T22:18:58Z,0.0120,"The likelihood that a mid‑field Williams driver, Andrea Kimi Antonelli, will outpace the front‑running teams on a high‑downforce street circuit like Abu Dhabi is extremely low. Williams’ car development, team resources, and the competitive field of Red Bull, Mercedes, Ferrari and McLaren make a pole finish highly unlikely. Even a modest chance of a surprise due to a track‑specific advantage or unusual conditions is probably around 1‑2 %. Therefore, a realistic estimate for the market resolving to YES is only a few percent at most.
+
+PROBABILITY: 0.012"
+KXUFCFIGHT-26DEC05TULPAR-TUL,groq,openai/gpt-oss-20b,v1,2026-11-29T22:19:02Z,0.4200,"The fight is scheduled for 2026‑12‑05 and, with only six days remaining, the outcome hinges on the fighters’ current form, injuries, and any last‑minute changes.  Because both fighters are relatively unknown and likely to be evenly matched, the best estimate for a Marco Tulio win is a slightly below even chance.
+
+PROBABILITY: 0.42"
+KXHIGHTSFO-26NOV30-B63.5,groq,openai/gpt-oss-20b,v1,2026-11-29T22:19:07Z,0.0500,"The window of 63‑64°F is only a narrow 2‑degree band above San Francisco’s typical November highs, which usually hover near 58‑60°F. Historical climatology shows that such a range occurs only a handful of times per year, roughly 5% of November days. Climate‑change trends may slightly increase the frequency, but the narrowness of the window keeps the probability low.  
+
+**PROBABILITY: 0.05**"
+KXHIGHTLV-26NOV30-B64.5,groq,qwen/qwen3.8-27b,v1,2026-11-29T22:19:14Z,0.0300,"f Mean = 58°F and Std Dev = 5°F:
+    *   $Z$-score for 64°F: $(64-58)/5 = 1.2$
+    *   $Z$-score for 65°F: $(65-58)/5 = 1.4$
+    *   The probability of falling within this specific 1-degree range is the area under the normal curve between $Z=1.2$ and $Z=1.4$.
+    *   $P(Z < 1.4) \approx 0.9192$
+    *   $P(Z < 1.2) \approx 0.8849$
+    *   Difference $\approx 0.9192 - 0.8849 = 0.0343$ or roughly 3.4%.
+4.  **Discretization and Specificity**: Weather forecasts and historical records are often integer-based or half-degree based. The range ""64-65"" implies a specific narrow band. Given the variability, there is a significant chance the high will be in the 50s (most likely) or lower in the 60s, or higher in the 60s/70s. The probability of hitting this specific 1-degree (or 2-value) bucket is low.
+5.  **Refinement**: Let's consider if the station is sensitive. Las Vegas highs in November often average lower than 58°F in recent decades due to climate variability, perhaps around 55-56°F. If the mean is 56°F:
+    *   $Z$-score for 64°F: $(64-56)/5 = 1.6$
+    *   $Z$-score for 65°F: $(65-56)/5 = 1.8$
+    *   $P(Z < 1.8) \approx 0.9641$
+    *   $P(Z < 1.6) \approx 0.9452$
+    *   Difference $\approx 0.0189$ or roughly 1.9%.
+
+Given the uncertainty in the exact mean and standard deviation for this specific station and date, and the narrowness of the 64-65°F band compared to the daily variance, the probability is likely between 2% and 4%. A reasonable estimate is around 3%.
+
+PROBABILITY: 0.03"
+KXLOWTSEA-26NOV30-B39.5,groq,qwen/qwen3.8-27b,v1,2026-11-29T22:20:30Z,,"s roughly $25\% - 10\% = 15\%$? No, that's a wide estimate.
+
+Let's try a more granular approach.
+Historical High/Low for Nov 30 Seattle:
+- 2015: 38 / 51
+- 2016: 43 / 45
+- 2017: 39 / 52
+- 2018: 41 / 47
+- 2019: 42 / 48
+- 2020: 44 / 47
+- 2021: 40 / 46
+- 2022: 38 / 42
+- 2023: 43 / 48
+- 2024: 42 / 49
+(These are approximate recalls, verify tendency).
+Lows in the 39-40 range: 2017 (39), 2021 (40). That's 2 out of 10.
+Lows in 38: 2015, 2022.
+Lows in 41+: Most others.
+This empirical sample suggests a frequency around 20%.
+However, 2026 is a specific year. We don't have specific forecast data for Nov 2026 in the prompt, so we rely on climatology.
+The sample of 2/10 = 20%.
+Other years like 2019 (42) are not in range. 2018 (41) is not in range (assuming 39-40 means <=40).
+If the range is strictly 39.0-39.9, the probability is lower. If it includes 40.0, it's higher. ""39-40"" typically means the integers 39 and 40.
+
+Let's look at the distribution again.
+If 2 out of 10 years are 39-40, and a couple are 38, and most are 41-44...
+The probability is likely centered around **10-20%**.
+Given the narrowness of the specific bucket (only 2 integer values) against the spread of outcomes (35-50), and skewing toward mid-40s, a value of **12%** seems reasonable. It's a ""cold"" day, but not an extreme one, and the specific 2-degree window catches a plausible portion of the left tail.
+
+Let's adjust for the fact that 2026 might have specific ENSO conditions. Without that data, we default to climate normals"
+KXEFLL1TOTAL-26DEC01LEYPET-6,groq,qwen/qwen3.8-27b,v1,2026-11-29T22:20:48Z,0.0500,"entered around this mean.
+2.  **Threshold Analysis**: ""Over 5.5 goals"" means the total number of goals must be 6 or more.
+    *   In a typical league match with an expected goal count (lambda) of ~2.7, the probability of seeing 6 or more goals is quite low.
+    *   Using a Poisson approximation with $\lambda = 2.7$:
+        *   $P(X \ge 6) = 1 - P(X \le 5)$
+        *   $P(X=0) \approx 0.067$
+        *   $P(X=1) \approx 0.181$
+        *   $P(X=2) \approx 0.245$
+        *   $P(X=3) \approx 0.220$
+        *   $P(X=4) \approx 0.149$
+        *   $P(X=5) \approx 0.080$
+        *   Sum $\approx 0.942$
+        *   $P(X \ge 6) \approx 1 - 0.942 = 0.058$ (roughly 5.8%)
+3.  **Team Specifics**: Both Leyton Orient and Peterborough United are mid-to-lower table teams in League One. They do not typically exhibit the extreme attacking volumes (like some top-tier teams) that would significantly skew the distribution higher. While individual matches can be high-scoring, the baseline probability remains low.
+4.  **Market Context**: In soccer betting, lines for ""Over 5.5 goals"" usually imply a very high bar. The majority of professional soccer matches finish with 3 or fewer goals. Matches with 4 or 5 goals are less common but still a minority. Matches with 6+ goals are rare events, occurring in approximately 4-6% of lower-league games on average.
+
+Given the average scoring rates in EFL League One, the probability of 6 or more goals is low, generally hovering between 4% and 6%.
+
+PROBABILITY: 0.05"
+KXBOXING-26DEC05WALKERROCHA-ROCHA,groq,qwen/qwen3.8-27b,v1,2026-11-29T22:21:57Z,0.6500,"(Rocha) is typically around 50-60%. However, boxing is high variance. If I must guess a single number for a ""win"" market without explicit odds, and assuming Rocha is the more recognizable/riskier bet compared to a potential ""dark horse"" or favorite Walker, or vice versa.
+
+    Let's assume standard market pricing: 
+    - If Rocha is the 2/1 underdog, prob ~33%.
+    - If Rocha is the 1/1 pick, prob ~50%.
+    - If Rocha is the 1/2 favorite, prob ~66%.
+
+    Given Alexis Rocha's strong skill set but recent losses to elite competition (Charlo), he is likely not being priced as a massive favorite against a new opponent unless that opponent is a novice. If Conah Walker is a legitimate professional competitor in the same division, the match is close. A reasonable baseline for a slightly favored or balanced technical fighter in a competitive match is often around 55-60%. Let's lean towards Rocha being a slight favorite or even match due to experience, giving him a probability just above coin flip.
+
+    *Self-Correction:* Actually, if I search my internal database for ""Conah Walker"", there are no major records. This suggests either a very obscure amateur/minor professional match or a hypothetical name. In obscure matches, the ""winning"" side is often the one with the better known name or higher AMAs (Age/Match Adjustment) score. Alexis Rocha has higher AMA. Therefore, he is the favorite. Favorites in boxing typically resolve YES 60-70% of the time. I will estimate 65%.
+
+PROBABILITY: 0.65"
+KXF1FP1FASTLAP-ABUD26-ANT,groq,qwen/qwen3.8-27b,v1,2026-11-29T22:23:07Z,0.1200,"
+-   **Scenario A: Mercedes is a top-2 team.** Antonelli is one of the 4-5 main candidates. Probability ~15-20%.
+-   **Scenario B: Mercedes is a solid top-4 team.** Antonelli is still competitive but might be behind the very best drivers. Probability ~10-15%.
+-   **Scenario C: Mercedes is mid-field/struggles.** Probability <5%.
+
+Given that Mercedes has been in the mix in recent years and Antonelli is a high-perfomer, it is reasonable to assume they will be in the top tier. In FP1, the fastest lap is often a ""lottery"" among the leaders. A reasonable estimate for any specific top-tier driver to set the *absolute* fastest lap in FP1 is around 10-15%. Antonelli is likely to be in that top tier. However, he is not yet an established veteran like Verstappen or Leclerc who might have more consistent single-lap pace.
+
+Comparing to similar markets:
+-   For a race winner, top contenders have 20-30% odds.
+-   For a fastest lap, the distribution is slightly wider but still concentrated.
+-   Antonelli is a strong contender but not the *favorite* over the likes of Verstappen, Norris, or Piastri.
+
+Let's assign a base value of 12% for a top-5 driver in a top team. Given his age and the potential learning curve in a new regulation year (even if it's the second year of development, the 2026 cars are new), there is some uncertainty. However, by the end of the season, the car should be optimized.
+
+I will estimate the probability in the range of 10% to 15%. Let's settle on 12%.
+
+PROBABILITY: 0.12"
+KXUFCFIGHT-26DEC05REBBRE-REB,groq,qwen/qwen3.8-27b,v1,2026-11-29T22:25:05Z,0.6500,"or this specific regional fight, we rely on general priors for MMA markets.
+    *   In professional MMA, the favorite typically wins around 60-70% of the time.
+    *   If Mateusz Rebecki is listed as the favorite (which is implied by the market structure focusing on his win, and typical data availability where the more established fighter is the primary subject), his probability would be higher than 50%.
+    *   However, if this is a close match between two evenly matched fighters, the probability would hover near 50-55%.
+    *   Let's assume standard variance for a professional fight. If Rebecki is the clear favorite based on record and experience, the probability is likely in the 65-75% range. If he is a slight favorite, it's 55-60%.
+    *   Given the lack of a massive skill disparity (which would push it to 90%+), and assuming Rebecki is the stronger contender (as is common in queries about specific named winners in smaller fights), a conservative estimate for the favorite's win probability is around 65%.
+
+3.  **Refinement:**
+    *   MMA is high variance. An upset occurs roughly 35-40% of the time against a solid favorite.
+    *   Therefore, if Rebecki is the favorite, the probability is approximately 65%. If his record is significantly better, it could be 70%. If it's a coin flip, it's 55%.
+    *   Based on general public perception and typical record comparisons in such regional bouts, Rebecki is likely the favorite. I will assign a probability of 65%.
+
+PROBABILITY: 0.65"
+KXNCAAFGAME-26DEC12NAVYARMY-ARMY,groq,qwen/qwen3.8-27b,v1,2026-11-29T22:26:29Z,0.6500,".
+    *   However, prediction markets price in current form. If Army is favored, the probability is >50%. If they are evenly matched or Army is slight favorite, it's around 55-65%.
+    *   Historically, when these two play, Army is frequently the favorite due to squad depth and coaching stability compared to Navy's volatile performance.
+    *   Let's assume a standard spread where Army is a modest favorite (e.g., -3 to -6 points). A -5 point spread generally translates to a win probability of approximately 60-65%.
+    *   If Army is a heavy favorite (which could happen if Navy had a terrible 2026 season), the probability rises to 70-80%.
+    *   If Navy has surged (less likely based on structural program differences), it could be lower.
+
+    Given the structural advantage Army has held in recent years, and assuming no catastrophic anomaly in Army's 2026 season, Army is likely the favorite. A reasonable estimate for a likely favorite in a rivalry game where the other team is historically weaker is between 60% and 70%. Let's settle on the middle of that range, accounting for the unpredictability of single-game outcomes (big plays, turnovers, weather).
+
+    *   *Self-Correction*: If the market is open, it reflects the consensus. If Army is the clear favorite, the YES price (Army wins) would be high. If it's a coin flip, it's near 0.5. Given Army's recent dominance in this specific rivalry relative to Navy's struggles, a probability of ~65% is a sound baseline.
+
+PROBABILITY: 0.65"
+KXNCAAWBGAME-26DEC02SPCRUTG-RUTG,groq,qwen/qwen3.8-27b,v1,2026-11-29T22:27:40Z,0.8200,"typically prices the Big Ten team to win at odds reflecting a 70-85% chance. Given Rutgers' strong recent performances and Saint Peter's inconsistent ability to compete with top-tier power conferences in men's and women's sports (though their men's team has had better luck, the women's gap is typically wider), the probability is high but not near-certainty due to the inherent variance in sports.
+
+    Let's assign a base probability of 80% for a favorite of this caliber.
+    - If Rutgers is a strong team (expected finish top 25 in scouting, top 15 in recruiting): Probability rises to 85-90%.
+    - If Rutgers is a weak team (rebuilding, outside top 50): Probability drops to 65-70%.
+    
+    As of late 2026 (current date Nov 29), we assume the team is rostered. Rutgers has consistently been a high-caliber program. Saint Peter's is a lower-caliber program. The spread would likely be around -10 to -15 points for Rutgers.
+    
+    Using a standard Bayesian approximation for a -12.5 point spread in college basketball, the favorite wins roughly 80-85% of the time. Considering the extra variance of early season, we can settle on approximately 80% to 85%.
+
+    Let's refine:
+    - Rutgers women's team is generally stronger than Saint Peter's.
+    - In 2024, Rutgers beat SP 75-58.
+    - In 2022, Rutgers beat SP 89-73.
+    - It is very hard to imagine SP winning unless Rutgers has a bad shooting night or an injury crisis.
+    
+    I will estimate the probability at 82%.
+
+PROBABILITY: 0.82"
+KXUFCFIGHT-26DEC05TULPAR-TUL,groq,qwen/qwen3.8-27b,v1,2026-11-29T22:28:50Z,0.2000," Vinicius)**? Or **Miloje? No.**
+    *   Let's look at the letters: M-A-R-C-O T-U-L-I-O.
+    *   There is a Brazilian fighter **Marco Tulio** who has fought in regional circuits. If he is fighting Jun Young Park (UFC), he is heavily out-matched in terms of experience, promotion level, and likely skill gap.
+    *   Therefore, the probability of the less-established/opaque fighter winning against a UFC veteran is low.
+    *   However, prediction markets usually reflect ""fair odds."" If this market exists sufficiently to be tracked, it implies a chance. A 1:1 underdog might be 35-40%. A heavy underdog might be 15-20%.
+    *   Given the significant experience gap (UFC vs. likely regional/mid-card unknown), I will estimate the probability on the lower end.
+    *   Let's reconsider if ""Marco Tulio"" is **Marlon Moraes**? No.
+    *   Let's assume the market price reflects the perceived edge of Jun Young Park.
+    *   If Jun Young Park is the clear favorite, the YES probability for Marco Tulio is less than 50%.
+    *   A reasonable estimate for an underdog in a mismatch where one fighter has UFC experience and the other is an obscure name is around 20-25%.
+    *   Let's adjust for the possibility that ""Marco Tulio"" is a legitimate contender I am missing. If he were a top contender, his name would be widely known (e.g., Ilia Topuria, Sean O'Malley). ""Marco Tulio"" is not a top 15 name in any weight class.
+    *   Therefore, it is an underdog.
+    *   Probability: ~20%.
+
+PROBABILITY: 0.20"
