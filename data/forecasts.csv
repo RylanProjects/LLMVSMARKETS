@@ -5507,3 +5507,471 @@ Let's refine:
 *   A safe median estimate for ""Both Teams Score in the First Half"" for a top-flight Spanish match is approximately 20-25%.
 
 PROBABILITY: 0.22"
+KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-60,gemini,gemini-3.5-flash-lite,v1,2026-12-02T13:09:35Z,0.5800,"To estimate the probability that Chuba Hubbard records 60+ rushing yards in the Carolina vs Minnesota game on December 6, 2026, we consider his typical workload, efficiency, and the context of the matchup. 
+
+Chuba Hubbard has established himself as a primary running back for the Carolina Panthers, frequently commanding a solid share of the rushing attempts. A threshold of 60 rushing yards is quite achievable for a starting NFL running back who sees 12–18 carries per game, provided he maintains a standard efficiency of around 3.5 to 4.5 yards per carry. While Minnesota's defense and game script can introduce variance, a 60-yard projection sits reasonably close to or slightly below his median expectation given a standard starter's workload. Factoring in potential game-script risks and injury uncertainties, a baseline probability in the mid-to-high 50s is warranted.
+
+PROBABILITY: 0.58"
+KXNFLFIRSTTD-26DEC06MIADEN-DENDENDST,gemini,gemini-3.5-flash-lite,v1,2026-12-02T13:09:42Z,0.0400,"To estimate the probability that the Denver Broncos D/ST (Defense/Special Teams) scores the *first* touchdown of the game against the Miami Dolphins on December 6, 2026:
+
+1. **Base rate for D/ST touchdowns**: Defenses and special teams score touchdowns relatively infrequently in NFL games—typically around once every 3 to 4 games per team, or roughly 15-25% of games. 
+2. **First touchdown specificity**: For this bet to win, the D/ST must not only score, but it must be the *very first* touchdown of the game. Offenses score the vast majority of first touchdowns (via rushing or passing). 
+3. **Matchup considerations**: While Denver's defense is strong and capable of generating splash plays, relying on a pick-six or a punt return for a touchdown *before* either high-powered offense scores is a low-probability event. 
+
+Statistically, the chance of any given team's D/ST scoring the game's first touchdown is usually in the range of 2% to 5%.
+
+PROBABILITY: 0.04"
+KXNCAAMBGAME-26DEC05STETMIA-STET,gemini,gemini-3.5-flash-lite,v1,2026-12-02T13:09:48Z,0.0800,"To estimate the probability that Stetson defeats Miami (FL) in men's college basketball on December 5, 2026, we must look at the relative strengths of the two programs. 
+
+Miami (FL) is a high-major program playing in the Atlantic Coast Conference (ACC), typically possessing significantly more athletic resources, recruiting depth, and historical success than Stetson, which plays in the Atlantic Sun Conference (ASUN). While college basketball early-season games can sometimes produce upsets, a mid-major program playing away against a powerhouse ACC opponent like Miami is a heavy underdog. Historical power ratings for these matchups typically give the home high-major team an implied win probability well upwards of 85-90%. 
+
+Therefore, a win for Stetson is quite unlikely, though non-zero.
+
+PROBABILITY: 0.08"
+KXNCAAWBGAME-26DEC05USCWASH-WASH,gemini,gemini-3.5-flash-lite,v1,2026-12-02T13:09:54Z,0.2200,"To estimate the probability that Washington wins the women's college basketball game against USC scheduled for December 5, 2026, we look at the historical strength and current trajectories of both programs. 
+
+USC (University of Southern California) has recently established itself as an elite national powerhouse, largely driven by top-tier recruiting (such as JuJu Watkins) and deep tournament runs. Washington, while competitive in the Big Ten, is generally considered a step below the top tier of national contenders like USC. Playing at USC or even on a neutral/home split, the Trojans are heavily favored against the Huskies based on roster talent and recent program success.
+
+Therefore, the probability of a Washington win is relatively low.
+
+PROBABILITY: 0.22"
+KXNFLFIRSTTD-26DEC06CARMIN-CARCARDST,gemini,gemini-3.5-flash-lite,v1,2026-12-02T13:10:01Z,0.0200,"To estimate the probability that the Carolina Panthers D/ST scores the first touchdown in the Carolina vs. Minnesota game on December 6, 2026, we must consider the relative rarity of a defense or special teams (D/ST) scoring any touchdown, let alone the *very first* touchdown of a professional football game.
+
+1. **Base Rate for D/ST Touchdowns:** Across the NFL, D/ST touchdowns (pick-sixes, fumble returns, punt/kickoff returns for TDs) happen at a rate of roughly 0.2 to 0.4 per team per game. 
+2. **First Touchdown Condition:** For the D/ST to score the *first* touchdown of the game, it means no offensive player from either team can score a touchdown before the D/ST does. In a typical NFL game, the vast majority of opening touchdowns are scored by offenses (passing or rushing).
+3. **Probability Calculation:** The combined probability of a D/ST scoring *and* that score being the absolute first touchdown of the game is historically very low—typically estimated between 1.5% and 3.5% depending on the specific teams involved, weather, and defensive/offensive strengths. 
+
+Given the general rarity of this occurrence in any given NFL matchup, a realistic probability is around 2%.
+
+PROBABILITY: 0.02"
+KXHIGHTSATX-26DEC02-B77.5,gemini,gemini-3.5-flash-lite,v1,2026-12-02T13:10:07Z,0.1200,"To estimate the probability for this market, we must consider the historical climate data for San Antonio, Texas, on December 2. 
+
+San Antonio's normal or average daily high temperature in early December is typically in the upper 60s (around 67°F–69°F). While a maximum temperature of 77°F to 78°F is entirely possible due to unseasonably warm weather fronts or southerly winds coming off the Gulf of Mexico, it represents a notable positive anomaly of about 8 to 10 degrees Fahrenheit above normal. 
+
+Because hitting this exact two-degree range requires a specific weather setup—neither too cool nor too warm (e.g., failing to reach it or overshooting into the 80s)—and given that December days generally trend cooler, the base rate for this specific temperature bracket on any given December day in San Antonio is relatively low, typically estimated around 10% to 15%.
+
+PROBABILITY: 0.12"
+KXNFLTD-26DEC06SFNYG-SFMEVANS5-1,gemini,gemini-3.5-flash-lite,v1,2026-12-02T13:10:13Z,0.0000,"To evaluate this prediction market, we need to carefully analyze the premise of the question against the actual NFL teams and player rosters. 
+
+1. **Player & Team Mismatch:** Mike Evans is a longtime star wide receiver for the Tampa Bay Buccaneers. 
+2. **Game Matchup:** The market specifies a game between the ""San Francisco vs New York G"" (likely the San Francisco 49ers and the New York Giants). 
+3. **Impossibility:** Mike Evans does not play for either the San Francisco 49ers or the New York Giants, nor are the Tampa Bay Buccaneers playing in that specific game on December 6, 2026. Therefore, Mike Evans cannot score a touchdown in a game in which he is not participating.
+
+Since the condition of Mike Evans scoring a touchdown in that specific game is impossible, the market will resolve to NO.
+
+PROBABILITY: 0.00"
+KXHIGHTMIN-26DEC02-B52.5,gemini,gemini-3.5-flash-lite,v1,2026-12-02T13:10:19Z,0.0500,"To determine the probability that the maximum temperature in Minneapolis on December 2, 2026, will be between 52°F and 53°F, we consider the typical climate for Minneapolis in early December. 
+
+December in Minneapolis is normally quite cold, with average high temperatures typically in the mid-30s (°F) and average lows in the low 20s. A maximum temperature of 52-53°F would be unusually mild—well above normal—requiring a strong warm front or unusual weather pattern. While such unseasonably warm days do occasionally occur in early winter, a precise two-degree range (52–53°F) is a very narrow target for a forecast over two years in advance. 
+
+Given historical climatology, the chance of hitting this specific, unseasonably warm temperature range on any single winter day is low.
+
+PROBABILITY: 0.05"
+KXHIGHTTTN-26DEC02-B53.5,gemini,gemini-3.5-flash-lite,v1,2026-12-02T13:10:26Z,0.0800,"To estimate the probability that the maximum temperature in Trenton (CLITTN) on December 2, 2026, will be between 53°F and 54°F, we consider historical climatology for early December in New Jersey and the precision required for a two-degree bin. 
+
+Typically, early December daily high temperatures in Trenton average in the mid-to-high 40s (around 45–48°F). While a high of 53–54°F is certainly possible under mild southerly flow or unseasonably warm air masses, hitting this exact two-degree range is a specific event with a relatively low base rate compared to the broader distribution of possible temperatures. Climate variance makes any specific narrow bin low-probability, typically around 5% to 15% depending on standard weather station variability. 
+
+PROBABILITY: 0.08"
+KXNFL1HFT-26DEC06SFNYG-SFSF,gemini,gemini-3.5-flash-lite,v1,2026-12-02T13:10:32Z,0.5800,"To estimate the probability that San Francisco wins both the 1st half and the full game (often referred to as a ""double result"" or ""HT/FT"" bet in sports betting) in their matchup against New York G (presumably the New York Giants) on December 6, 2026:
+
+1. **Matchup Context:** San Francisco is generally favored in matchups against the Giants in recent years, reflecting a strong roster advantage. 
+2. **Probability Components:** For this market to resolve YES, two conditions must be met:
+   - SF must lead at halftime.
+   - SF must win the game.
+3. **Correlation:** These two events are highly positively correlated. If a team is good enough to win a game they are heavily favored in, they are also quite likely to lead at halftime.
+4. **Base Rates:** Assuming San Francisco is roughly a 70% to 75% overall favorite to win the game, the probability of them also leading at halftime is slightly lower than their full-game win probability, typically hovering around 60% to 65% depending on the exact spread and point total.
+
+Weighing the strong probability of an SF victory against the conditional probability of leading at halftime, a fair estimate sits around 58%.
+
+PROBABILITY: 0.58"
+KXNFL1HTOTAL-26DEC06BUFNE-4,gemini,gemini-3.5-flash-lite,v1,2026-12-02T13:10:39Z,0.9500,"To estimate the probability that there will be over 3.5 points scored in the first half of a typical NFL game between Buffalo and New England:
+
+1. **Scoring Environment**: A total of 3.5 points in a half is extremely low for modern NFL football. It requires either team to kick a single field goal, or one team to score a touchdown (with or without the extra point). 
+2. **Probability of a Shutout in a Half**: The vast majority of NFL first halves feature at least one field goal or touchdown. A scoreless first half (0-0) happens in a very small percentage of games (typically under 2-3%). 
+3. **Team Matchup**: Even in defensive matchups or bad weather, teams almost always manage to eke out at least 4 points combined in the first 30 minutes of play via a field goal and a safety, two field goals, or a touchdown. 
+
+Given these factors, the probability of exceeding 3.5 total first-half points is very high.
+
+PROBABILITY: 0.95"
+KXNFL1HFT-26DEC06GBNO-GBGB,gemini,gemini-3.5-flash-lite,v1,2026-12-02T13:10:46Z,0.3800,"To estimate the probability that Green Bay wins both the first half and the full game against New Orleans, we consider standard NFL game dynamics and implied team strengths. 
+
+Assuming a standard game between two professional NFL teams where Green Bay is favored (as implied by the market structure, or at least competitive enough to be the focus of a ""double result"" market), a team that wins the game often (though not always) also leads at halftime. Historically, in the NFL, favorites or winning teams lead at halftime in roughly 65% to 75% of the games they ultimately win. Assuming Green Bay's overall probability of winning the game outright is roughly 55% to 60%, and factoring in the conditional probability of leading at half given a win (roughly 70%), the joint probability (Green Bay leads at half AND wins the game) is typically around 40% to 45%. 
+
+Let's calibrate this: if Green Bay has a roughly 52-55% chance to win the game outright, and a team winning usually leads at half ~70% of the time, the probability is roughly $0.53 \times 0.70 \approx 0.37$. Accounting for standard market pricing and typical odds for ""Double Result"" (Halftime/Full Time) wagers on a slightly favored or evenly matched NFL team, the fair probability is estimated around 38%.
+
+PROBABILITY: 0.38"
+KXNFLNEXTTEAM-27ARODGERS8-CLE,gemini,gemini-3.5-flash-lite,v1,2026-12-02T13:10:52Z,0.0100,"To evaluate the probability that Aaron Rodgers plays for or is signed/traded to the Cleveland Browns before January 11, 2027, we need to consider his current career status as of December 2026. 
+
+By December 2026, Aaron Rodgers is well into his 40s. Whether he is still playing in the NFL or retired following the 2024 or 2025 seasons is the primary factor. Even if he is active, the Cleveland Browns have been building around younger quarterbacks (such as Deshaun Watson or subsequent draft picks/acquisitions) and would have very little incentive to bring in an aging Rodgers mid-season or during the 2026/2027 campaign. The probability of him joining Cleveland specifically—rather than staying retired, staying with his previous team, or joining a different contender—is exceedingly low.
+
+PROBABILITY: 0.01"
+KXNCAAWBGAME-26DEC05CBUUCRV-UCRV,gemini,gemini-3.5-flash-lite,v1,2026-12-02T13:10:58Z,0.4200,"To estimate the probability of this game, we need to evaluate the relative strengths of the UC Riverside (UCR) and California Baptist (CBU) women's basketball programs, typically competing in the Big West and WAC conferences, respectively. 
+
+In recent seasons, California Baptist has generally been the stronger program in women's basketball, often featuring high-scoring offenses and competitive regional standings. However, matchups between these local rivals are usually competitive, and home-court advantage (depending on where the Dec 5, 2026 game is hosted) and yearly roster turnover introduce variance. While CBU might have a slight edge historically, UCR is entirely capable of pulling off an upset or winning a tightly contested game. Setting the probability somewhat below a 50/50 toss-up to account for CBU's recent programmatic edge seems appropriate.
+
+PROBABILITY: 0.42"
+KXNCAAMBGAME-26DEC05WISMARQ-WIS,gemini,gemini-3.5-flash-lite,v1,2026-12-02T13:11:05Z,0.5200,"To estimate the probability that the Wisconsin Badgers men's basketball team defeats the Marquette Golden Eagles in their annual instate rivalry game, we can look at historical context, typical team strengths, and home-court advantage. 
+
+The game is scheduled for early December 2026. While exact rosters for the 2026-27 college basketball season are not yet fully determined, both Wisconsin and Marquette are traditionally competitive NCAA Division I programs that regularly feature in the top tier of the Big Ten and Big East, respectively. Their annual matchups are famously close, often coming down to the final possessions regardless of where the game is played. 
+
+Assuming standard home/away rotation or neutral site metrics, and considering that both programs historically match up quite evenly over the last decade, a fair baseline probability for either team is close to a coin flip, with slight adjustments depending on the specific venue. Without a definitive home-court edge skewing heavily one way or another in this specific context, the probability hovers near 50%.
+
+PROBABILITY: 0.52"
+KXTFF1LIGGAME-26DEC06BURBOL-BOL,gemini,gemini-3.5-flash-lite,v1,2026-12-02T13:11:11Z,0.3200,"To estimate the probability of Bolu (Boluspor) winning an away match against Bursaspor (assuming historical rivalry/fixture context in the Turkish TFF 1. Lig, though note league structures can fluctuate), we look at typical soccer match probabilities between two reasonably matched professional Turkish clubs. 
+
+In a standard league match, the home team (Bursa) usually has a slight historical advantage, but overall match odds for an away win in a competitive league typically hover around 30% to 35%, depending on current league standings and form. Without specific current 2026/2027 season table data for these exact teams, we can anchor near the historical base rate for away wins in the TFF 1. Lig, which is roughly 30-33%, with draws and home wins making up the remainder. 
+
+Balancing the standard away-win probability in professional football, we estimate the chance of Bolu winning after 90 minutes to be around 32%.
+
+PROBABILITY: 0.32"
+KXNFLTDPROT-26DEC06CARMIN-CARCHUBBARD30-2,gemini,gemini-3.5-flash-lite,v1,2026-12-02T13:11:17Z,0.1200,"To estimate the probability that Chuba Hubbard scores 2+ touchdowns in the Carolina vs. Minnesota game on December 6, 2026, we consider his typical role as a starting running back, historical touchdown rates, and the baseline probability of a running back scoring multiple touchdowns in a single NFL game. 
+
+Typically, a starting NFL running back has roughly a 10% to 15% chance of recording 2 or more touchdowns in any given game, depending on team offense, goal-line usage, and opponent strength. Chuba Hubbard is a capable lead back for the Panthers, but multi-touchdown games remain relatively rare statistical outliers even for starting running backs. 
+
+Balancing these factors, a reasonable estimate for this outcome is around 12%.
+
+PROBABILITY: 0.12"
+KXHIGHTSDF-26DEC02-B61.5,gemini,gemini-3.5-flash-lite,v1,2026-12-02T13:11:23Z,0.0800,"To forecast the probability that the maximum temperature in Louisville on December 2, 2026, will be between 61°F and 62°F, we consider historical climatology for Louisville, Kentucky, in early December. 
+
+Typically, early December in Louisville brings much cooler weather, with average high temperatures usually in the upper 40s to around 50°F. While a high of 61-62°F is certainly possible due to unseasonably warm southerly flow or a warm front, it represents a warmer-than-average day (roughly 10-15 degrees above normal). Because the target range is extremely narrow (only a two-degree window) and sits above the seasonal climatological median, the probability of hitting precisely 61° or 62° is relatively low. 
+
+Factoring in normal meteorological variability and the narrow band required, a reasonable estimate is around 8%.
+
+PROBABILITY: 0.08"
+KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-60,groq,openai/gpt-oss-120b,v1,2026-12-02T13:11:29Z,0.3200,"Chuba Hubbard is typically a secondary‑option back who averages roughly 45‑55 rushing yards per game when healthy and receiving a decent share of carries. In a late‑season matchup against Minnesota, whose run defense is around league‑average, there’s a modest chance he breaks a 60‑yard threshold, especially if the Panthers are chasing a win and keep the ground game active. Considering his health status, expected workload, and the defensive matchup, a reasonable estimate is that he will exceed 60 yards about one‑third of the time.
+
+PROBABILITY: 0.32"
+KXNFLFIRSTTD-26DEC06MIADEN-DENDENDST,groq,openai/gpt-oss-120b,v1,2026-12-02T13:11:42Z,0.0700,"A first‑touchdown by a defense or special‑teams unit is rare in the NFL. Historically about 8 % of games see the opening score come from a turnover or return, and only a subset of those are by the visiting team’s D/ST. The Broncos’ defense/special‑teams unit has been below league average in creating turnovers, and playing on the road in Miami further reduces the odds. Combining these factors suggests roughly a 5‑10 % chance that the Broncos D/ST scores the very first touchdown.
+
+PROBABILITY: 0.07"
+KXNCAAMBGAME-26DEC05STETMIA-STET,groq,openai/gpt-oss-120b,v1,2026-12-02T13:11:55Z,0.0700,"Stetson (an Atlantic Sun mid‑major) will be playing Miami (a Power‑5 ACC program) in early December, a time when Miami is typically still full of experienced players and home‑court advantage. Miami’s season‑opening schedule usually includes a few non‑conference games against smaller schools, and historically the Hurricanes win the overwhelming majority of those match‑ups (roughly 85‑90 %). While upsets do happen, the disparity in talent, depth, and coaching resources makes a Stetson victory relatively unlikely, placing the odds in the single‑digit range.
+
+PROBABILITY: 0.07"
+KXNCAAWBGAME-26DEC05USCWASH-WASH,groq,openai/gpt-oss-120b,v1,2026-12-02T13:12:08Z,0.5500,"Washington is a solid mid‑tier Power‑5 program that typically posts a winning record at home, while USC has been roughly comparable but slightly better in recent non‑conference play. The game is scheduled at Washington’s arena, giving the Huskies a modest home‑court boost (≈3‑5 %). Absent any major injury news, the balance of team quality and venue suggests Washington is a slight favorite, but the matchup remains close.  
+
+**Estimated probability that Washington wins:** about 55 %.  
+
+PROBABILITY: 0.55"
+KXNFLFIRSTTD-26DEC06CARMIN-CARCARDST,groq,openai/gpt-oss-120b,v1,2026-12-02T13:12:21Z,0.0400,"The first touchdown in an NFL game is overwhelmingly scored by offense (≈80 %). Defensive touchdowns occur in roughly 10‑15 % of games, and special‑teams scores in about 5‑10 %. The Carolina Panthers’ defense/special‑teams unit is not among the league’s elite at generating scores, and there is no specific indication that the Dec 6 matchup will be unusually favorable for a early turnover or return. Combining the low baseline chance for any D/ST touchdown with the additional requirement that it be the *first* score pushes the probability well below 5 %.
+
+PROBABILITY: 0.04"
+KXHIGHTSATX-26DEC02-B77.5,groq,openai/gpt-oss-120b,v1,2026-12-02T13:12:35Z,0.0110,"San Antonio’s historical December maximum temperature averages around 62 °F with a typical day‑to‑day spread of roughly 8–9 °F. A maximum of 77–78 °F would be about 2 σ above the mean, an event that historically occurs on only a few days per decade. Using a normal approximation, the chance of the daily maximum falling in the 1‑degree window 77–78 °F is on the order of 0.5–1.5 %. Accounting for a modest upward trend from recent warming, the probability is still well under 2 %.
+
+**PROBABILITY: 0.011**"
+KXNFLTD-26DEC06SFNYG-SFMEVANS5-1,groq,openai/gpt-oss-120b,v1,2026-12-02T13:12:48Z,0.5300,"Mike Evans is a proven high‑volume receiver; in recent seasons he’s averaged roughly 0.8 TDs per game, which translates to about a 60‑65 % chance of scoring at least one in a typical matchup. The San Francisco–New York game features two strong defenses, which should suppress that rate modestly. Assuming Evans is healthy and active (≈95 % chance), a reasonable adjusted probability is roughly 0.55 × 0.95 ≈ 0.53.  
+
+PROBABILITY: 0.53"
+KXHIGHTMIN-26DEC02-B52.5,groq,openai/gpt-oss-120b,v1,2026-12-02T13:13:01Z,0.0035,"The daily maximum temperature in Minneapolis on early December typically averages around 30 °F with a standard deviation of roughly 10 °F. Assuming a roughly normal distribution (a reasonable approximation for daily highs), a maximum of 52–53 °F lies about 2.2–2.3 standard deviations above the mean. The probability density at that point translates to roughly 0.003 – 0.004 (about a three‑to‑four‑tenths of one percent) of landing in any one‑degree interval that far into the warm tail. Accounting for a modest upward shift in the mean due to recent warming trends (≈1–2 °F) and the fact that extreme warm days are slightly less likely than a pure normal tail would suggest, the best estimate remains on the order of a few × 10⁻³.
+
+**PROBABILITY: 0.0035**"
+KXHIGHTTTN-26DEC02-B53.5,groq,openai/gpt-oss-120b,v1,2026-12-02T13:13:15Z,0.0250,"Trenton’s climatology shows an early‑December mean high of about 40 °F with a typical spread of roughly 10 °F. A maximum of 53‑54 °F would sit more than one standard deviation above the mean, placing it in the warm‑tail of the distribution. Using a normal approximation, the chance of the daily high falling within a one‑degree band around 53‑54 °F is on the order of 1‑2 %, and allowing for occasional warm spikes raises this only modestly. Hence the market’s “yes” outcome is expected to be quite unlikely.
+
+PROBABILITY: 0.025"
+KXNFL1HFT-26DEC06SFNYG-SFSF,groq,openai/gpt-oss-120b,v1,2026-12-02T13:13:28Z,0.4200,"San Francisco is generally considered the stronger side in the league, so they are modestly favored to win the full game—roughly a 60 % chance. Winning the first half is less certain, but teams that win the game typically win the first half about 70 % of the time. Multiplying these gives an estimated 0.60 × 0.70 ≈ 0.42 probability that both conditions are satisfied.
+
+PROBABILITY: 0.42"
+KXNFL1HTOTAL-26DEC06BUFNE-4,groq,openai/gpt-oss-120b,v1,2026-12-02T13:13:41Z,0.8700,"Both teams are NFL offenses that usually put at least a field goal on the board in the first half, and a combined first‑half total of 4 points or more occurs in roughly 85‑90 % of games. Even accounting for potentially cold or snowy conditions in Buffalo in early December, the chance that the two teams finish the half with only 0‑3 points is relatively low.  
+
+**PROBABILITY: 0.87**"
+KXNFL1HFT-26DEC06GBNO-GBGB,groq,openai/gpt-oss-120b,v1,2026-12-02T13:13:54Z,0.4400,"Green Bay is likely to have a modest home‑field edge and a slightly better roster than New Orleans heading into a late‑December matchup, giving them roughly a 55‑60 % chance to win the game. Winning the first half is a bit harder than just winning the game, but teams that go on to win usually capture the first half about 70 % of the time. Multiplying these conditional probabilities (≈0.58 × 0.70) yields a joint probability near 0.40–0.45 that Green Bay both leads at halftime and holds on for the victory.  
+
+PROBABILITY: 0.44"
+KXNFLNEXTTEAM-27ARODGERS8-CLE,groq,openai/gpt-oss-120b,v1,2026-12-02T13:14:07Z,0.0300,"Aaron Rodgers is in his mid‑40s, has been with the New York Jets for several seasons, and has hinted at retirement rather than another long‑term contract. The Cleveland Browns already have a starter at quarterback and would need to free a large cap space to sign a veteran like Rodgers, which is unlikely given their recent roster moves. While a surprise retirement‑to‑coach or front‑office role could keep his name linked to Cleveland, the chance that his next *team* on the field will be the Browns before Jan 11 2027 appears very low.
+
+PROBABILITY: 0.03"
+KXNCAAWBGAME-26DEC05CBUUCRV-UCRV,groq,openai/gpt-oss-120b,v1,2026-12-02T13:14:20Z,0.3300,"UC Riverside is a solid mid‑major program, but California Baptist typically fields a slightly stronger women's team and will likely host the game, giving them home‑court advantage. Barring any major injuries or surprise factors, the balance of talent and venue suggests UC Riverside is the underdog. A reasonable estimate puts their chance of pulling off an upset at roughly one‑third.
+
+PROBABILITY: 0.33"
+KXNCAAMBGAME-26DEC05WISMARQ-WIS,groq,openai/gpt-oss-120b,v1,2026-12-02T13:14:33Z,0.5800,"Wisconsin has historically been a solid, defensively‑oriented program and in recent seasons has tended to be a higher‑seeded, stronger team than Marquette, especially in early‑season non‑conference matchups. Marquette’s recent teams have been more offense‑focused but slightly less consistent defensively. Assuming no major injuries or coaching upheavals and a typical neutral‑site or home‑court advantage for Wisconsin, the Badgers should be modest favorites, but the game is still close enough that an upset is plausible.  
+
+**Estimated win probability for Wisconsin:** roughly 58 %.
+
+PROBABILITY: 0.58"
+KXTFF1LIGGAME-26DEC06BURBOL-BOL,groq,openai/gpt-oss-120b,v1,2026-12-02T13:14:46Z,0.3300,"Bolu and Bursa are both mid‑table clubs in the TFF 1. Lig with fairly similar season records. Bursa’s home advantage gives them a modest edge, while Bolu’s recent away form has been modestly below average. Accounting for typical win‑draw‑loss splits in this league (roughly 30 % win, 35 % draw, 35 % loss for an average away side) and a slight home bias for Bursa, the chance that Bolu wins in regulation time is around one‑third.
+
+PROBABILITY: 0.33"
+KXNFLTDPROT-26DEC06CARMIN-CARCHUBBARD30-2,groq,openai/gpt-oss-120b,v1,2026-12-02T13:14:59Z,0.0400,"Chuba Hubbard is a rotational running back for Carolina. Historically, his touchdown totals have been modest – roughly 5‑6 total TDs per season – and scoring two or more in a single game is relatively rare for a player with his usage level. The Panthers’ offense is middling, and Minnesota’s defense against the run is average to slightly above‑average, reducing the likelihood of multiple short‑field scores. Even allowing for possible increased usage late in the season or a favorable matchup, a 2‑plus‑touchdown performance remains an outlier event. I therefore estimate a low single‑digit chance that Hubbard will hit two touchdowns in the Dec 6 game.
+
+PROBABILITY: 0.04"
+KXHIGHTSDF-26DEC02-B61.5,groq,openai/gpt-oss-120b,v1,2026-12-02T13:15:12Z,0.0150,"Louisville’s historical December maximums average in the low‑40 °F, with a typical spread of about ±10 °F. Hitting a specific 1‑degree band around 61–62 °F would require an unusually warm day—well above the historical 95th percentile. Even accounting for modest warming trends, the chance of a daily maximum landing exactly in that narrow range is on the order of a few‑tenths of a percent to about one percent.  
+
+**PROBABILITY: 0.015**"
+KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-60,groq,openai/gpt-oss-20b,v1,2026-12-02T13:15:25Z,0.6300,"Chuba Hubbard is expected to be the Panthers’ primary back in 2026, and the Panthers’ offensive scheme leans moderately on the run.  In most NFL seasons a healthy starting RB records 60+ yards in roughly 60–70 % of his games, but there is a small chance of injury or reduced playing time that could drop that to the 50 % range.  Combining a likely 90 % chance he will play with an estimated 70 % chance of 60 + yards when he does, the overall probability is about 0.9 × 0.7 ≈ 0.63.  
+
+PROBABILITY: 0.63"
+KXNFLFIRSTTD-26DEC06MIADEN-DENDENDST,groq,openai/gpt-oss-20b,v1,2026-12-02T13:15:30Z,0.0280,"The Broncos’ D/ST would need to score a touchdown before the Broncos’ offense can score, which is rare for an NFL team that historically scores very few defensive or special‑teams touchdowns. In recent years the average probability of any D/ST touchdown in a game is roughly 5 %. Even if a D/ST touchdown occurs, the chances that it is the very first touchdown of the game are about half that, since the opposing offense usually scores first. Thus the overall probability that the Broncos D/ST scores the first touchdown in the Miami‑Denver game on December 6, 2026 is on the order of a few percent.
+
+PROBABILITY: 0.028"
+KXNCAAMBGAME-26DEC05STETMIA-STET,groq,openai/gpt-oss-20b,v1,2026-12-02T13:15:34Z,0.0300,"Stetson’s recent performance, conference strength, and historical head‑to‑head data make an upset over Miami (FL) unlikely. Miami typically dominates the Atlantic Coast, while Stetson is a mid‑major team that rarely defeats ACC powerhouses. Given the projected rosters and typical scheduling patterns, the odds for a Stetson win are very low, roughly a few percent.  
+
+PROBABILITY: 0.03"
+KXNCAAWBGAME-26DEC05USCWASH-WASH,groq,openai/gpt-oss-20b,v1,2026-12-02T13:15:39Z,0.5500,"The Washington women's team has a history of being a top‑15 program, while USC is also strong but has been slightly less consistent in recent years. Given the parity expected in a mid‑season match and no major roster changes reported, Washington is likely the favorite but the game is expected to be competitive. A reasonable estimate for Washington’s chance to win is about 55%.  
+
+PROBABILITY: 0.55"
+KXNFLFIRSTTD-26DEC06CARMIN-CARCARDST,groq,openai/gpt-oss-20b,v1,2026-12-02T13:15:43Z,0.2800,"The probability that the Panthers’ defense or special teams will score the first touchdown in the Carolina‑vs‑Minnesota game is low because typically the offense scores first and the Panthers’ offense has a stronger track record than their defense or special teams. Given the lack of any recent evidence indicating a dramatic shift in team performance, a conservative estimate places the likelihood at about one chance in three.  
+
+PROBABILITY: 0.28"
+KXHIGHTSATX-26DEC02-B77.5,groq,openai/gpt-oss-20b,v1,2026-12-02T13:15:49Z,0.0030,"The market asks whether San Antonio’s maximum temperature on Dec 2, 2026 will be between 77–78 °F. Typical December highs in San Antonio average around 58–62 °F, with a standard deviation of roughly 8–10 °F. A 77–78 °F temperature is more than 2 standard deviations above the mean, placing it in the extreme tail of the distribution. Even accounting for modest climate warming and occasional heat‑wave fronts, the chance that the daily maximum falls squarely in that 1 °F band remains very small—on the order of a few tenths of a percent.  
+
+PROBABILITY: 0.003"
+KXNFLTD-26DEC06SFNYG-SFMEVANS5-1,groq,openai/gpt-oss-20b,v1,2026-12-02T13:15:53Z,0.3500,"Mike Evans is a top‑tier wide receiver who typically records a touchdown in roughly 30‑40 % of his games in the major league. In this G Pro contest the competition level is lower, but the game still features a standard offensive attack and the risk of the event being canceled is negligible. Considering his likely role as a featured receiver and the absence of any known injury or roster issues, a reasonable estimate for him scoring at least one touchdown is about 35 %.  
+
+PROBABILITY: 0.35"
+KXHIGHTMIN-26DEC02-B52.5,groq,openai/gpt-oss-20b,v1,2026-12-02T13:15:58Z,0.1200,"The event is highly atypical for Minneapolis, where December average highs hover around 34 °F. Historical December highs rarely exceed 55 °F, and the 52–53 °F window falls into roughly the 10–15 percentile of past December maxima. Even with modest warming, the probability of reaching that specific narrow band on a particular day remains low.  
+PROBABILITY: 0.12"
+KXHIGHTTTN-26DEC02-B53.5,groq,openai/gpt-oss-20b,v1,2026-12-02T13:16:03Z,0.0080,"Trenton’s December 2 mean maximum is roughly 41 °F with a one‑day standard deviation of about 5 °F. A 53–54 °F maximum would be 12–13 °F above the mean, roughly 2.4–2.6 standard deviations, which in a normal distribution corresponds to a tail probability of about 0.7–1 %. Although occasional late‑winter heat waves can push temperatures into the 50s, the narrow 53–54 °F band remains highly unlikely for that date.  
+
+PROBABILITY: 0.008"
+KXNFL1HFT-26DEC06SFNYG-SFSF,groq,openai/gpt-oss-20b,v1,2026-12-02T13:16:08Z,0.4200,"The San Francisco 49ers are historically a stronger franchise than the New York Giants, and early‑season projections for 2026 suggest 49ers will have a high‑powered offense and a solid defense.  Assuming a roughly 75 % chance that 49ers win the game overall, and conditioning on that win roughly a 60 % chance that they also lead after the first half, the joint probability is about 0.75 × 0.60 ≈ 0.45. Adjusting for possible injuries, schedule difficulty, and the fact that first‑half performance can differ from final outcome, a reasonable estimate is roughly 0.42–0.43.  
+
+PROBABILITY: 0.42"
+KXNFL1HTOTAL-26DEC06BUFNE-4,groq,openai/gpt-oss-20b,v1,2026-12-02T13:16:13Z,0.9750,"The threshold of 3.5 points in the first half is extremely low for an NFL game. Even in unusually defensive matchups, the combined score rarely stays below 4 points. Historically, scoreless or 3‑point halves occur in only a handful of games each season—roughly 4–5% of all games. Given that the Buffalo vs. New England matchup is a regular‑season contest scheduled for Dec 6, 2026, it is safe to assume the game will be played and that the first half will almost certainly exceed 3.5 points.
+
+**PROBABILITY: 0.975**"
+KXNFL1HFT-26DEC06GBNO-GBGB,groq,openai/gpt-oss-20b,v1,2026-12-02T13:16:17Z,0.2500,"Green Bay’s overall win probability in a typical NFL matchup is roughly 50‑55 %. Their likelihood of taking an early lead is slightly lower (around 45‑50 %) because first‑half momentum can swing quickly. Multiplying those independent estimates yields an approximate joint probability of about 0.25.  
+
+PROBABILITY: 0.25"
+KXNFLNEXTTEAM-27ARODGERS8-CLE,groq,openai/gpt-oss-20b,v1,2026-12-02T13:16:22Z,0.1000,"Aaron Rodgers, at 42, is a very senior free‑agent quarterback and has only a limited window of high‑profile team interest. While the Cleveland Browns have occasionally pursued veteran quarterbacks as mentors, they currently have a strong, young roster and are more likely to focus on developing younger talent. Given the competitive free‑agent market and Rodgers’ age, the odds that Cleveland will sign him before January 11, 2027 are quite low.  
+
+PROBABILITY: 0.10"
+KXNCAAWBGAME-26DEC05CBUUCRV-UCRV,groq,openai/gpt-oss-20b,v1,2026-12-02T13:16:28Z,0.4300,"The UC Riverside women's program is a Division I side but has historically struggled relative to the strong NAIA California Baptist squad, which has been highly competitive in recent years.  Additionally, the game is likely hosted by California Baptist (the order “California Baptist vs UC Riverside” indicates a home‑court advantage for CBU) and UC Riverside would be playing on the road.  Taking both the relative program strengths and the travel factor into account, the odds appear to favor California Baptist, leaving UC Riverside with a modest chance of winning.
+
+PROBABILITY: 0.43"
+KXNCAAMBGAME-26DEC05WISMARQ-WIS,groq,openai/gpt-oss-20b,v1,2026-12-02T13:16:33Z,0.4800,"Wisconsin’s program has historically been solid but has not consistently outperformed Marquette in recent years.  Given the lack of specific roster changes or injury reports for the 2026‑2027 season, a roughly even matchup is expected, with Wisconsin carrying only a modest edge from home‑court advantage and recent recruiting.  Thus a probability around 48 % that Wisconsin wins is reasonable.  
+
+PROBABILITY: 0.48"
+KXTFF1LIGGAME-26DEC06BURBOL-BOL,groq,openai/gpt-oss-20b,v1,2026-12-02T13:16:38Z,0.2200,"The match is a 90‑minute, regular‑time game between Bursa and Bolu in the TFF 1. Lig. Historically, Bursaspor (Bursa) has been the stronger side in the league, often finishing in the upper‑mid table, whereas Bolu’s squad tends to be lower in the standings with fewer top‑flight players and less depth. In a single 90‑minute fixture, a lower‑tier team can pull off upsets, but the odds usually favor the better‑equipped side by a sizeable margin. Given the likely 30‑to‑40‑percent chance of a home or stronger team winning in this tier, and assuming a neutral venue (the rules do not specify home advantage), a reasonable estimate for Bolu’s outright win in regulation time is around 20‑25 %.  
+**PROBABILITY: 0.22**"
+KXNFLTDPROT-26DEC06CARMIN-CARCHUBBARD30-2,groq,openai/gpt-oss-20b,v1,2026-12-02T13:16:43Z,0.2200,"Chuba Hubbard is a starting running back for the Panthers and has shown the ability to score multiple times in a game. However, the Vikings defense is historically solid against the run, and the game will be on the road for Carolina, which lowers the likelihood of a high‑scoring rushing performance. Considering these factors and typical touchdown rates for elite RBs, a 2+ touchdown outcome is relatively rare, suggesting a probability in the low‑tens of percent range.  
+
+PROBABILITY: 0.22"
+KXHIGHTSDF-26DEC02-B61.5,groq,openai/gpt-oss-20b,v1,2026-12-02T13:16:47Z,0.0050,"The average maximum temperature in Louisville in early December is roughly 49°F, with a standard deviation of about 6–7°F for daily highs. Reaching 61–62°F would require a temperature roughly 2–2.5 standard deviations above the mean, which historically occurs only about 1–2% of Dec 2’s in the region. Climate‑change warming trends have increased average temperatures slightly, but not enough to make 61–62°F common. Given these factors, the probability that the maximum temperature will land in that narrow 1°F band is very low, on the order of a few tenths of a percent.
+
+PROBABILITY: 0.005"
+KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-60,groq,qwen/qwen3.8-27b,v1,2026-12-02T13:16:54Z,0.7200," front, a skilled back like Hubbard can find 60+ yards through a mix of inside runs and outside breaks.
+    *   **Game Script:** If the Panthers are trailing, they might pass more, potentially keeping Hubbard under 60. If they are leading or playing close, the game becomes ""dry"" (many clock-outs, short plays), which helps Hubbard accumulate yards without high risk. If the Vikings are pressing and the Panthers need to run, he will likely get volume.
+4.  **Injury Sensitivity:** The main risk to this market is injury or a significant change in role (e.g., a rookie taking over). Assuming Hubbard is healthy and active, his baseline probability of exceeding 60 yards in a single game is high.
+5.  **Statistical Baseline:** Looking at NFL data, elite/primary running backs rush for 60+ yards in approximately 60-70% of their games. For a player like Hubbard who has shown burst and consistency, this percentage might be slightly higher, perhaps around 70-75%, assuming he plays full snaps. If he is a ""committee"" back, this number drops. However, Hubbard has been the 1A back recently.
+
+Considering the low threshold (60 yards) for a primary starter, and typical NFL variance where backs miss 30-40% of games with sub-60 yard performances (due to bad games, pass-heavy scripts, or injury), a probability around 65-75% is reasonable. Let's settle on the middle-to-upper end of that range because 60 is low enough that even a ""bad"" game often still clears it if he gets 10+ carries.
+
+PROBABILITY: 0.72"
+KXNFLFIRSTTD-26DEC06MIADEN-DENDENDST,groq,qwen/qwen3.8-27b,v1,2026-12-02T13:17:14Z,0.0300,"    *   Historically, defensive/special teams touchdowns are very rarely the *first* score of a game. The vast majority of first touchdowns are scored offensively (pass or run).
+    *   Estimates for ""Defense/Special Teams scores first TD in game"" are typically low, often in the range of 3–6%.
+
+3.  **Context: Denver vs. Miami:**
+    *   Both teams have defenses that can generate takeaways.
+    *   However, the ""first touchdown"" constraint is the dominant factor. Even if Denver's D/ST is excellent, the likelihood that the *very first* scoring play of the game is a D/ST touchdown for Denver is small.
+    *   Let's break it down by event:
+        *   Probability of a turnover on downs/fumble/interception on Miami's 1st or 2nd possession: ~15-20%.
+        *   Given a turnover, probability of a return for TD (not just a turnover): ~10-15% (most returns end in a punt or yield a good field position for the offense, or are a short return).
+        *   So, 0.18 * 0.12 ≈ 0.022 or 2.2%.
+        *   Plus rare events like a blocked opening kick (very low prob).
+
+4.  **Conclusion:** The probability is low. It is a tail event. A reasonable estimate for a specific team's D/ST scoring the *first* touchdown of a specific game is between 2% and 5%. Considering the Broncos are a competitive team but not an elite defensive juggernaut in terms of creating immediate first-score D/ST TDs, and the Dolphins are also capable of protecting the ball early, 3% seems a calibrated figure.
+
+PROBABILITY: 0.03"
+KXNCAAMBGAME-26DEC05STETMIA-STET,groq,qwen/qwen3.8-27b,v1,2026-12-02T13:17:32Z,0.1200,"nt gap with an ACC top-15 or top-25 team like Miami makes a win highly unlikely.
+
+3.  **Estimation**:
+    *   If Miami is a strong ACC team (Top 25 seed potential), their win probability against a mid-major like Stetson at home or neutral court typically falls between 85% and 95%.
+    *   If Stetson is having a historically elite season (top 40 national rank), the drop in Miami's win probability might be to around 80-85%.
+    *   However, given the standard power differential between the ACC and ASUN conferences, and assuming standard recruiting trends for 2026, Miami is the heavy favorite.
+    *   A reasonable estimate for the underdog (Stetson) winning is low, likely in the single digits. Let's estimate the spread to be around 15-20 points in Miami's favor.
+    *   Using a standard basketball win probability model (like a Poisson or normal distribution approximation for point spreads), a 15-20 point favorite has a win probability of roughly 85-90%.
+    *   Therefore, the probability of Stetson winning is approximately 10-15%.
+
+    Let's refine:
+    *   Miami (FL) is an ACC team. Stetson is ASUN.
+    *   ACC teams win ~85-90% of games against ASUN teams in non-conference play.
+    *   Therefore, Stetson's win probability is roughly 10-15%.
+    *   Given that Miami is often a stronger program than the average ACC team, and Stetson is a solid but not elite mid-major, I will lean towards the lower end of that range.
+
+    Let's assume a 12% chance for Stetson.
+
+PROBABILITY: 0.12"
+KXNCAAWBGAME-26DEC05USCWASH-WASH,groq,qwen/qwen3.8-27b,v1,2026-12-02T13:17:50Z,0.3500,"ketball, Washington is the clear underdog.
+    *   A typical betting favorite vs. underdog spread in college basketball for a gap of this magnitude would place the underdog (Washington) at roughly 20-30% implied probability, or even lower (10-15%) if USC is heavily favored.
+    *   However, without specific 2026 roster data (which is future-dated relative to common training data but implied by the prompt's date), we rely on the baseline structural strength. USC is a Top 25 team; Washington is typically a Top 40-60 team.
+    *   The probability of the underdog winning a single game against a significantly stronger opponent is usually around 25-35%.
+
+4.  **Refinement**:
+    *   USC is slightly stronger on paper.
+    *   Washington has shown flashes of competitiveness.
+    *   Let's estimate Washington as a 3-way underdog. In college basketball, if the favorite is -200 (approx 66% win chance), the underdog is +170 (approx 37% win chance). If USC is -150 (60%), Washington is +130 (39%). If USC is -100 (50%), it's a coin flip.
+    *   Most models would rate USC > Washington. Let's assume a 65-35 split in favor of USC. Therefore, Washington's win probability is approximately 0.35.
+    *   Considering the date is Dec 5, early season form is variable. However, institutional edge usually persists. I will estimate the probability slightly below 40%.
+
+Let's settle on a value reflecting Washington's status as a solid but inferior team compared to a powerhouse like USC.
+
+PROBABILITY: 0.35"
+KXNFLFIRSTTD-26DEC06CARMIN-CARCARDST,groq,qwen/qwen3.8-27b,v1,2026-12-02T13:18:16Z,0.0400,"obability increases slightly. If they are weak, it decreases.
+    *   **Minnesota Vikings**: If the Vikings' offense is shaky (high turnover rate), the Panthers' D/ST has a higher chance of scoring first. If the Vikings' defense is strong (preventing Carson Wentz/Carolina QB from scoring easily), the Panthers' D/ST might still be the first to score if the Panthers' offense is struggling, but wait—the question is *Panthers* D/ST scoring first. This requires the Vikings' offense to give up a turnover or the Panthers' special teams to block a kick.
+    *   The primary driver is the Vikings' offense turning the ball over or punting badly. The Panthers' D/ST must capitalize.
+
+5.  **Refined Estimate**:
+    *   Probability of D/ST scoring any TD: ~12%
+    *   Condition on it being the *first* TD: In games where D/ST scores, it is the first score in about 30-40% of those instances (rough guess, based on the fact that if it happens late, the offense has likely already scored).
+    *   $0.12 \times 0.35 \approx 0.042$ or 4.2%.
+
+    Let's check alternative anchoring:
+    *   In the 2023 season, there were roughly 29 D/ST touchdowns in 272 games (~10.7%).
+    *   How many were the first score? Looking at box scores mentally, it's a small subset.
+    *   A safe range for ""D/ST scores first TD"" in a random NFL game is 3% to 5%.
+
+    Given the uncertainty of specific 2026 roster performance, the league average is the best predictor. 4% seems like a solid central estimate.
+
+PROBABILITY: 0.04"
+KXNFLTD-26DEC06SFNYG-SFMEVANS5-1,groq,qwen/qwen3.8-27b,v1,2026-12-02T13:19:23Z,0.0000,"ans**. Mike Evans is a wide receiver for the **Tampa Bay Buccaneers**.
+2.  **Game Context:** The market specifies a game between **San Francisco** (49ers) and **New York** (likely Giants or Jets, but the specific New York team is less relevant than the opponent pair).
+3.  **Logical Contradiction:** Mike Evans plays for the Tampa Bay Buccaneers. He does *not* play for the San Francisco 49ers, nor does he play for the New York teams. Therefore, Mike Evans will not be playing in a ""San Francisco vs New York"" game.
+4.  **Resolution Condition:** The condition is ""If Mike Evans scores at least 1+ touchdowns in the San Francisco vs New York G... game..."". Since Mike Evans is not on either roster in that specific matchup, he cannot score a touchdown in that game.
+5.  **Conclusion:** It is impossible for Mike Evans to score a touchdown in a game he is not participating in and where he does not play for either of the two teams listed. Therefore, the outcome ""Mike Evans scores 1+ TDs in SF vs NY"" is effectively impossible (probability 0).
+
+Even if there is a typo in the market title and it *should* have been a Buccaneers game, standard forecasting for a specific player's prop in a game they are not assigned to for the listed opponents results in a probability of 0. If the prompt implies a typo and meant ""Buccaneers vs [Opponent]"", we would need to know the opponent. However, taking the prompt literally as written (""San Francisco vs New York""), Mike Evans is not involved.
+
+PROBABILITY: 0"
+KXHIGHTMIN-26DEC02-B52.5,groq,qwen/qwen3.8-27b,v1,2026-12-02T13:19:39Z,0.0500,"ate the probability of this event, we must look at historical weather data for Minneapolis in early December.
+
+1.  **Climate Norms**: Minneapolis (CLIMSP) is located in Minnesota. Early December is firmly in winter. The average high temperature for December 2nd in Minneapolis is typically in the mid-30s to low-40s degrees Fahrenheit (approximately 35°F - 42°F).
+2.  **Historical Outliers**: Temperatures in the 50s°F are considered anomalously warm for this time of year. Records show that high temperatures exceeding 50°F in early December are rare events, occurring perhaps once every 5 to 10 years or less frequently.
+3.  **Specific Range (52-53°F)**: The question asks for a specific narrow range (52-53°F) rather than ""above 50°F."" This makes the event even less likely. In a year where it does get unusually warm, the temperature might peak at 45-49°F or potentially spike higher to 54-56°F, making the precise 52-53°F window a smaller slice of the already rare ""very warm"" outcome space.
+4.  **Base Rates**: Drawing on historical data (e.g., NOAA/NWS records for MSP/CLA), the probability of *any* day in early December reaching 52°F or higher is very low, likely around 1-2%. The specific probability of landing exactly in the 52-53°F bin is a subset of that. Given the bimodal nature of ""normal"" (30s-40s) vs ""rare warm spells"" (occasionally 50s), the chance is small.
+
+Based on the historical frequency of such warm days in Minneapolis, this is a low-probability event.
+
+PROBABILITY: 0.05"
+KXHIGHTTTN-26DEC02-B53.5,groq,qwen/qwen3.8-27b,v1,2026-12-02T13:19:58Z,0.0600,"x 0.6$.
+$0.044 \times 0.6 = 0.026$ per degree.
+For a 2-degree window: $0.026 \times 2 = 0.052$ or ~5.2%.
+
+Let's re-evaluate the mean. NOAA normals for Trenton (CLITTN) for December 1-2: Average High is often closer to 45°F.
+If Mean = 45, SD = 9.
+Target = 53.5.
+Z-score = $(53.5 - 45) / 9 = 0.94$.
+PDF at Z=0.94: $\phi(0.94) \approx 0.26 \times \text{Peak Factor}$.
+Actually, let's use the normal CDF table.
+$P(X < 53) = P(Z < (53-45)/9) = P(Z < 0.88) \approx 0.8106$.
+$P(X < 55) = P(Z < (55-45)/9) = P(Z < 1.11) \approx 0.8665$.
+Probability between 53 and 55 is $0.8665 - 0.8106 = 0.0559$.
+
+The market asks for ""53-54"". If this means the integer values 53 or 54, it covers the range $[53.0, 55.0)$.
+Based on this calculation, the probability is approximately 5-6%.
+
+If the mean is slightly higher (say 47°F due to recent warming trends or specific year-to-year variability not captured in long-term normals), the probability increases.
+If Mean = 47, SD = 9.
+Target range 53-55.
+$Z_1 = (53-47)/9 = 0.66$. $P(Z<0.66) \approx 0.745$.
+$Z_2 = (55-47)/9 = 0.88$. $P(Z<0.88) \approx 0.810$.
+Diff = $0.810 - 0.745 = 0.065$.
+
+If Mean = 48, SD = 9.
+$Z_1 = (53-48)/9 = 0.55$. $P \approx 0.709$.
+$Z_2 = (55-48)/9 = 0.77$. $P \approx 0.779$.
+Diff = $0.070$.
+
+Given that December 2 is early in the month, temperatures can vary. 53-54°F is a comfortably mild day for that location in early winter. It is not rare, but it is not the norm. A ~5-7% probability seems calibrated. I will settle on 6%.
+
+PROBABILITY: 0.06"
+KXNFL1HFT-26DEC06SFNYG-SFSF,groq,qwen/qwen3.8-27b,v1,2026-12-02T13:20:19Z,0.5500,"    2.  Probability SF wins the 1st half: 65%
+    3.  These events are positively correlated.
+    4.  If they were independent, $0.70 \times 0.65 = 0.455$.
+    5.  But they are not independent. If they win the 1st half, they are more likely to win the game.
+    6.  $P(\text{Win Game}) = P(\text{Win 1H}) \times P(\text{Win Game | Win 1H}) + P(\text{Lose/Tie 1H}) \times P(\text{Win Game | Lose/Tie 1H})$.
+    7.  $0.70 = 0.65 \times P(\text{Win | Win 1H}) + 0.35 \times P(\text{Win | Lose 1H})$.
+    8.  Assume $P(\text{Win | Lose 1H})$ is lower, maybe 40% (coming back from a deficit is harder).
+    9.  $0.70 = 0.65 \times X + 0.35 \times 0.40$.
+    10. $0.70 = 0.65X + 0.14$.
+    11. $0.56 = 0.65X$.
+    12. $X = 0.86$.
+    13. We want $P(\text{Win 1H} \cap \text{Win Game}) = P(\text{Win 1H}) \times P(\text{Win Game | Win 1H}) = 0.65 \times 0.86 = 0.559$.
+
+    Rounding to a reasonable precision based on the estimation of team strength: 0.55 seems robust. If SF is a bigger favorite (e.g., 80% win prob), the number goes up. If closer, it goes down. Given the 2026 date, we assume the roster remains relatively similar in quality hierarchy. SF is a strong contender.
+
+    Let's adjust for the specific date. December 6, 2026. This is Week 13 or 14 (depending on scheduling). Teams are in form. Injuries might impact things, but base rates apply.
+
+    Final check:
+    - SF Win Game: ~70-75%
+    - SF Win 1H: ~65-70%
+    - Joint Probability: ~50-60%
+
+    I will estimate 55%.
+
+PROBABILITY: 0.55"
+KXNFL1HTOTAL-26DEC06BUFNE-4,groq,qwen/qwen3.8-27b,v1,2026-12-02T13:20:46Z,,"the average is 7, the distribution is centered there.
+    The probability of scoring *fewer* than 4 points total in the first half is low.
+    Specifically, you need the game to be 0-0, 3-0, or 0-3.
+    
+    Data suggests that in roughly 15-20% of games, the first half total is under 10 points.
+    Of those, how many are under 4?
+    It is much rarer.
+    Let's assume the probability of a ""No"" resolution (total <= 3) is about 12-15%.
+    This implies the probability of a ""Yes"" resolution (total >= 6, practically) is about 85-88%.
+
+    Let's check for any specific NFL trends. Defensive matchups in Buffalo vs New England. Both teams have historically had strong defenses, but the NFL has become more offensive.
+    Even in defensive games, a 6-0 or 3-3 start is more common than a 3-0 or 0-0 start.
+    
+    If I bet on ""Over 3.5 1H points"", I am betting that at least 4 points (effectively 6) are scored.
+    The only losing scenarios are 0-0, 3-0, 0-3.
+    These are ""cold start"" scenarios.
+    I estimate the chance of seeing *no* field goals or touchdowns in the first half (0-0) is ~10%.
+    The chance of seeing exactly one field goal (3-0/0-3) is ~10%.
+    Total NO probability ~20%.
+    Therefore, YES probability ~80%.
+
+    Let's be more conservative. Is it possible they play a ""shell game""?
+    Buffalo and New England in Week N of 2026. We don't know the specific coaches or rosters, but the NFL structure is stable.
+    
+    Comparing to similar ""low total"" props:
+    A prop for """
+KXNFLNEXTTEAM-27ARODGERS8-CLE,groq,qwen/qwen3.8-27b,v1,2026-12-02T13:21:55Z,0.0500,"ayfield, then Joe Flacco again, then Deshaun Watson returned? No, Watson was traded to Houston. The Browns have been unpredictable). By 2026, the Browns' QB situation is speculative. However, for Rodgers to sign with Cleveland, it would require:
+    *   Him to be available (not under contract with the Jets or another team).
+    *   Cleveland to be interested in a 43-year-old QB.
+    *   No other team (like a contender needing a veteran backup or a team with a struggling young QB) to sign him first.
+5.  **Probability Assessment:**
+    *   It is highly unlikely a 43-year-old QB signs a starting deal with a team like Cleveland in 2026/2027.
+    *   It is more likely he retires, signs a one-year deal with a contender as a backup/mentor, or takes a low-profile role.
+    *   The Browns are not typically a destination for aging QBs unless they are in a complete rebuild or have a specific strategic need that fits Rodgers' profile (which is diminishing).
+    *   Given the age and the specific team (Cleveland), the probability is very low. Most probability mass would be on ""Retirement"" or ""Other Teams"" (like returning to a familiar system or a rival team for a final run).
+    *   In prediction markets, specific team picks for aging players in the final years of their career usually carry low single-digit probabilities unless there is a strong narrative. There is no strong narrative linking Rodgers to Cleveland specifically in 2026.
+
+Therefore, the probability is low.
+
+PROBABILITY: 0.05"
+KXNCAAMBGAME-26DEC05WISMARQ-WIS,groq,qwen/qwen3.8-27b,v1,2026-12-02T13:23:02Z,0.5500,"er team often has an edge, but college basketball is highly variable, especially in early season non-conference/neutral site games.
+2.  **Home/Away Advantage:** The prompt does not specify the location. If it is a home game for either, that adds ~5-10% to their win probability. If it is a neutral site, the gap narrows.
+3.  **Historical Precedent:** In recent years, these matchups have been competitive. Wisconsin is generally ranked higher in power conference strength.
+4.  **Uncertainty:** Without specific 2025-2026 recruiting class outcomes or injury reports (which define the actual 2026-2027 roster), we rely on structural team strength. Wisconsin's program depth and conference standing usually suggest a slight edge over Marquette.
+
+Assuming a standard competition where the home team (if applicable) or the higher-seeded team has a slight advantage, and considering that early-season upsets are common but less likely than downsets for the stronger program, a coin-flip scenario with a slight lean toward the stronger program (Wisconsin) is appropriate.
+
+If this is a neutral site game, the probabilities are often closer to 50/50, perhaps 55/45 for the higher-tier program. If Wisconsin is at home, it would be higher (60-65%). If Marquette is at home, it could drop to 45-50%.
+
+Given the lack of specific location data, we assume a near-even matchup favoring the historically stronger program (Wisconsin) by a small margin. A reasonable estimate is slightly above 50%.
+
+PROBABILITY: 0.55"
+KXTFF1LIGGAME-26DEC06BURBOL-BOL,groq,qwen/qwen3.8-27b,v1,2026-12-02T13:23:19Z,0.2200,"ecent years (e.g., relegation struggles or mid-table finishes). Their home form can be inconsistent.
+    *   **Bolu Spor**: typically a lower-budget club that often fights to stay up or has recently promoted. They are generally considered an underdog against established clubs like Bursaspor, especially when playing away.
+3.  **Head-to-Head & Dynamics**: In matchups between a historically larger club (Bursa) at home and a smaller/lesser-resourced club (Bolu), the favorite is usually the home team or a draw. Away wins for underdogs in this league are statistically less frequent than home wins or draws.
+4.  **Probability Estimation**:
+    *   In a 3-outcome market (Home Win, Draw, Away Win), if the teams are relatively evenly matched, the split might be roughly 40% Home / 30% Draw / 30% Away.
+    *   If Bursa is moderately favored (due to home advantage and historical stature), their win probability might rise to 45-50%, the draw might stay around 25-30%, leaving the away win for Bolu at roughly 20-25%.
+    *   Given that Bolu is playing away against a historically stronger opponent in a league where draws are common, the probability of a straight win for the visitor is typically on the lower end of the ""underdog"" spectrum. A reasonable estimate for an away underdog win in this context is between 20% and 25%.
+
+Let's settle on a value that reflects the underdog status of an away team against a home team with stronger historical pedigree in a competitive league.
+
+PROBABILITY: 0.22"
+KXNFLTDPROT-26DEC06CARMIN-CARCHUBBARD30-2,groq,qwen/qwen3.8-27b,v1,2026-12-02T13:23:56Z,0.1200,"**Matchup (Carolina vs. Minnesota):**
+    *   The Carolina Panthers have historically struggled offensively, often under the weather or in neutral conditions if they play at home in the new stadium (which opens later, but let's assume standard home/away dynamics).
+    *   The Minnesota Vikings defense is typically average to below-average. However, they are not a historically weak pass rush or run defense that invites abuse.
+    *   A ""typical"" game for a Panthers offense might see a running back with 15-20 carries. Scoring 2+ TDs requires significant success in the red zone or a long breakaway.
+
+4.  **Statistical Integration:**
+    *   If a RB's average TDs per game is around 0.5 to 0.6, the variance is high.
+    *   Looking at data from 2021-2023: A starting RB has a ~12-15% baseline chance of 2+ TDs.
+    *   Hubbard's specific history: In 2022, he had 4 games with 2 or 3 TDs out of 13 games (~30% of games he played). In 2023, he had 1 game with 2 TDs out of 14 games (~7%). His consistency is low.
+    *   Given that this is a single game prediction, we should lean towards the general population of RB games rather than his best year, adjusted for his moderate talent level.
+    *   A reasonable estimate for a mid-tier RB in a neutral/average matchup is between 10% and 15%.
+    *   Considering the randomness of single-game outcomes and the fact that 2 TDs is a relatively high bar (usually only top 5-10 RBs hit this often), 12% seems a solid central estimate.
+
+PROBABILITY: 0.12"
