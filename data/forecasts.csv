@@ -5975,3 +5975,493 @@ KXNFLTDPROT-26DEC06CARMIN-CARCHUBBARD30-2,groq,qwen/qwen3.8-27b,v1,2026-12-02T13
     *   Considering the randomness of single-game outcomes and the fact that 2 TDs is a relatively high bar (usually only top 5-10 RBs hit this often), 12% seems a solid central estimate.
 
 PROBABILITY: 0.12"
+KXACBGAME-26DEC060600FCBBAS-BAS,gemini,gemini-3.5-flash-lite,v1,2026-12-03T17:22:03Z,0.1500,"To determine the probability that Bàsquet Girona defeats FC Barcelona in their Liga ACB matchup on December 6, 2026, we must look at the relative strengths of the two teams. 
+
+FC Barcelona is traditionally one of the powerhouse clubs in both the Spanish Liga ACB and the EuroLeague, possessing a significantly higher budget, deeper roster of elite international talent, and a historically dominant head-to-head record against Bàsquet Girona. Bàsquet Girona, while a competitive side in the ACB, generally operates in the lower-to-middle tier of the league and is a heavy underdog when playing away or against elite clubs like Barcelona. 
+
+While upsets do happen in domestic basketball leagues, the talent disparity makes an FC Barcelona win the heavily favored outcome. 
+
+PROBABILITY: 0.15"
+KXHIGHTSFO-26DEC03-B57.5,gemini,gemini-3.5-flash-lite,v1,2026-12-03T17:22:10Z,0.1800,"To estimate the probability that the maximum temperature in San Francisco (CLISFO) on December 3, 2026, will be between 57°F and 58°F according to The Weather Company:
+
+1. **Climatology for San Francisco in early December:** Historical average high temperatures for San Francisco in early December typically hover around 57°F to 59°F. 
+2. **Probability distribution:** A two-degree bracket (57-58°F) represents a narrow slice of possible daily high temperatures for a coastal Mediterranean climate in winter, where daytime highs are often right around seasonal normals. 
+3. **Base rate for a specific 2-degree bin:** Even with a forecast closer to the date, daily weather variability makes hitting an exact 2-degree window challenging, but climatologically, December high temperatures cluster heavily around the upper 50s. A reasonable prior for a specific 2-degree bin near the climatological mean is roughly 15% to 25%. Given standard winter temperature variance in SF, 18% is a fair estimate.
+
+PROBABILITY: 0.18"
+KXHIGHTPHX-26DEC03-B65.5,gemini,gemini-3.5-flash-lite,v1,2026-12-03T17:22:23Z,0.1500,"To estimate the probability that the maximum temperature in Phoenix (CLIPHX) on December 3, 2026, will be exactly 65°F or 66°F, we consider historical climatology for Phoenix in early December. 
+
+In early December, Phoenix typically experiences average daily maximum temperatures in the low-to-mid 70s (around 70–73°F). A maximum temperature of 65-66°F is slightly below normal, representing a modestly cooler-than-average winter day, but well within normal weather variability for the region (e.g., due to passing cold fronts, cloud cover, or winter storms). 
+
+Assuming a normal distribution of daily high temperatures for Phoenix in December with a mean around 71°F and a standard deviation of about 5–6°F, a two-degree bin (65–66°F, which spans 64.5°F to 66.5°F) covers a modest slice of the probability density function. Historically, temperatures in this specific range occur with a frequency roughly estimated between 10% and 20% of days in early December. Factoring in typical forecast uncertainty and climatological frequencies, a reasonable probability estimate is around 15%.
+
+PROBABILITY: 0.15"
+KXHIGHTSAN-26DEC03-B69.5,gemini,gemini-3.5-flash-lite,v1,2026-12-03T17:22:43Z,0.1500,"To estimate the probability that the maximum temperature in San Diego (CLISAN) on December 3, 2026, will be 69–70°F, we consider the typical climatology for San Diego in early December. 
+
+San Diego in December typically experiences mild winter weather. The average daily high temperature for early December is around 65–67°F. A maximum temperature of 69–70°F is slightly above average, representing a moderately warm winter day, but well within normal weather variability (e.g., under a Santa Ana wind condition or clear sunny skies). 
+
+However, forecasting exact daily high temperatures years in advance is essentially equivalent to guessing based on climatological distributions, as deterministic weather forecasting is only reliable out to about 10 days. A two-degree bin (69–70°F) spans a relatively narrow range of the temperature probability distribution. Based on the climatological distribution of daily highs in December, the probability of hitting precisely this 2-degree range is roughly 12% to 18%. Factoring in epistemic uncertainty about the exact date years out, the probability aligns closely with historical climatological odds for this specific temperature bracket.
+
+PROBABILITY: 0.15"
+KXLIGUE11H-26DEC04TFCPSG-PSG,gemini,gemini-3.5-flash-lite,v1,2026-12-03T17:22:50Z,0.6000,"To estimate the probability that Paris Saint-Germain (PSG) wins the first half against Toulouse in their Ligue 1 match on December 4, 2026:
+
+1. **Team Quality:** PSG is traditionally the dominant powerhouse in Ligue 1, boasting a significantly higher payroll, squad depth, and historical win rate compared to Toulouse.
+2. **First-Half Performance:** Elite teams like PSG often establish early dominance, frequently leading at halftime against mid-table or lower-tier Ligue 1 opponents (even when playing away, though venue context could slightly moderate this).
+3. **Market Pricing:** In typical Ligue 1 matchups between PSG and Toulouse, PSG is a heavy favorite across all phases of the match, with first-half win probabilities typically sitting comfortably above 50% (often around 55–65% depending on bookmaker odds and venue).
+
+Considering PSG's superior form and historical dominance in Ligue 1 first halves, a probability in the vicinity of 60% is a reasonable assessment.
+
+PROBABILITY: 0.60"
+KXHIGHAUS-26DEC04-B82.5,gemini,gemini-3.5-flash-lite,v1,2026-12-03T17:23:02Z,0.0500,"To estimate the probability that the maximum temperature in Austin (CLIAUS) on December 4, 2026, will be between 82°F and 83°F according to The Weather Company:
+
+1. **Climatology for Austin in December**: The historical average high temperature for Austin in early December is typically in the mid-to-upper 60s (around 66°F–68°F). 
+2. **Extreme Weather Probability**: A temperature of 82°F–83°F in December would represent a significant unseasonable warmth (roughly 15 degrees above normal), though Texas weather can occasionally experience warm winter days (record highs for early December in Austin are in the upper 80s).
+3. **Uncertainty**: Since this prediction is for a specific winter day years in advance, we have no meteorological data or forecasts to guide us; therefore, the event must be evaluated based on historical frequency and climatic distribution. An occurrence in the 82°–83°F range in December is a rare tail-event.
+
+Given the climatological rarity of reaching the low 80s in December, the true probability is low.
+
+PROBABILITY: 0.05"
+KXHIGHTSAN-26DEC04-B66.5,gemini,gemini-3.5-flash-lite,v1,2026-12-03T17:23:16Z,0.3000,"ther Company:
+
+1. **Climatology for San Diego in early December**: The historical average high temperature for San Diego in early December is typically around 65–68°F. Therefore, 66–67°F sits squarely in the middle of the most climatologically normal range for this time of year.
+2. **Weather forecasts**: Since we are predicting a specific day a year in advance (today's date being Dec 3, 2026, and the target being Dec 4, 2026—wait, looking at the prompt dates, today is Dec 3, 2026, and the target is Dec 4, 2026, which is **tomorrow**). 
+   * *Correction*: The prompt date is 2026-12-03, and the target is 2026-12-04. This is a forecast for tomorrow. 
+   * A 1-day-ahead forecast for temperature in a coastal southern California city in December is generally quite accurate, typically having a standard error of only 2–3 degrees Fahrenheit.
+   * While I do not have real-time live meteorological data piped directly into this prompt, climatology combined with a typical winter high pressure or mild coastal pattern makes a 2-degree bracket (66–67°) cover a substantial portion of the probability distribution for a normal December day in San Diego (where average highs are ~66°F). 
+   * A central 2-degree bin right around the expected average high typically captures roughly 25% to 35% of the probability mass given standard 1-day forecast uncertainties.
+
+Considering typical forecast variance and climatology centered right on this range, a reasonable estimate is around 30%.
+
+PROBABILITY: 0.30"
+KXNCAAWVMATCH-26DEC041700UGAMINN-MINN,gemini,gemini-3.5-flash-lite,v1,2026-12-03T17:23:23Z,0.7000,"To estimate the probability that Minnesota wins the Georgia vs. Minnesota women's college volleyball match scheduled for December 4, 2026, we look at the relative historical strength and prestige of the two programs. 
+
+Minnesota is traditionally a powerhouse in NCAA Division I women's volleyball, consistently competing in the Big Ten (one of the strongest conferences in the country) and frequently making deep runs in the NCAA tournament, which aligns with this December timeframe. While Georgia fields a competitive SEC program, Minnesota is generally favored in head-to-head matchups against them due to their deeper roster talent and historical pedigree. 
+
+However, tournament matches can be unpredictable, and both teams are among the top tier to reach this stage of the postseason. Assessing a typical matchup between a strong Big Ten team like Minnesota and a competitive SEC opponent like Georgia, Minnesota would be expected to win roughly 65% to 75% of the time.
+
+PROBABILITY: 0.70"
+KXNFLRECYDS-26DEC06CINCLE-CINSPERINE34-10,gemini,gemini-3.5-flash-lite,v1,2026-12-03T17:23:30Z,0.4000,"To estimate the probability that Samaje Perine records 10+ receiving yards in the Cincinnati vs. Cleveland game on December 6, 2026, we must consider his typical role in the offense. 
+
+As a backup or rotational running back, Perine's receiving production can vary significantly. While 10 receiving yards is a very low threshold (often achievable on a single reception), his snap count and target share depend heavily on the game script and the health of the starting running back. In many games, he may not record a single target or catch, making the under a strong possibility for a depth player. However, if he is utilized as a third-down back or if the team falls behind, 10 yards is well within reach on just one or two catches. 
+
+Factoring in the uncertainty of his exact usage and the low threshold required, a reasonable estimate is around 40%.
+
+PROBABILITY: 0.40"
+KXHIGHTSEA-26DEC03-B48.5,gemini,gemini-3.5-flash-lite,v1,2026-12-03T17:23:42Z,0.1200,"To estimate the probability that the maximum temperature in Seattle (CLISEA) on December 3, 2026, will be 48–49°F according to The Weather Company:
+
+1. **Climatology for Seattle in Early December**: Normal daily high temperatures in Seattle around early December typically average in the upper 40s to around 50°F (specifically, historical normals hover right around 48–50°F). 
+2. **Probability Distribution**: A target range of just two degrees (48–49°F) represents a narrow slice of possible daily high temperatures for a winter day in the Pacific Northwest, where highs can easily range from the low 40s (during cold snaps or heavy rain/snow) to the mid-50s (during warm marine air intrusions). 
+3. **Statistical Prior**: Given that 48-49°F sits right in the middle of typical December climatology, a narrow two-degree bin typically holds an individual probability roughly between 10% and 15% under standard weather variability, assuming no strong deterministic forecast signals are overriding climatology so far in advance (though we are evaluating on the day itself, exact high temperatures depend heavily on timing of frontal passages and cloud cover). Factoring in the narrowness of the range against typical December daily high variance, a baseline estimate is around 12%.
+
+PROBABILITY: 0.12"
+KXEREDIVISIESPREAD-26DEC05AZAPSV-PSV3,gemini,gemini-3.5-flash-lite,v1,2026-12-03T17:23:53Z,0.1200,"To estimate the probability that PSV Eindhoven defeats AZ Alkmaar by more than 2.5 goals (i.e., by a margin of 3 or more goals) in their Eredivisie match on December 5, 2026, we must consider the relative strength of both teams and historical precedents for this fixture.
+
+AZ Alkmaar is traditionally one of the stronger sides in the Eredivisie and plays at home (AFAS Stadion), making a blowout loss by 3+ goals against them a relatively rare occurrence for any team, including league powerhouses like PSV. While PSV is capable of dominant performances, winning an away game against a top-tier opponent by three goals or more requires a significantly lopsided match. Typically, the implied probability of a top Eredivisie side winning by 3+ goals away against another top-6 team is quite low (usually well under 20%). 
+
+Weighing the competitiveness of AZ Alkmaar at home against PSV Eindhoven, a margin greater than 2.5 goals is an unlikely outcome.
+
+PROBABILITY: 0.12"
+KXNFLTDPROT-26DEC06SFNYG-SFKJUSZCZYK44-1,gemini,gemini-3.5-flash-lite,v1,2026-12-03T17:24:06Z,0.2200,"To estimate the probability that Kyle Juszczyk scores 1+ touchdowns in the San Francisco 49ers vs. New York Giants game on December 6, 2026, we must consider his typical usage as a fullback. 
+
+Kyle Juszczyk is primarily a blocking fullback. While he is an elite player at his position and occasionally targeted in the passing game or used as a short-yardage runner, touchdowns are relatively rare for him. Over a typical NFL season, he averages around 1 to 3 total touchdowns. Statistically, this translates to roughly a 20% to 30% chance of scoring in any given single game, given the heavy usage of Christian McCaffrey, Deebo Samuel, George Kittle, and Brandon Aiyuk in the red zone for San Francisco.
+
+Factoring in his role and historical touchdown frequency, a reasonable estimate for him scoring at least one touchdown in this specific matchup is around 22%.
+
+PROBABILITY: 0.22"
+KXDIMAYORGAME-26DEC05CALAME-AME,gemini,gemini-3.5-flash-lite,v1,2026-12-03T17:24:25Z,0.3800,"To estimate the probability that América de Cali wins the professional Colombian Liga DIMAYOR soccer match against Deportivo Cali (implied by the ""Cali vs America Cali"" matchup) on December 5, 2026, we consider the relative strengths of the two teams, home-field advantage, and historical head-to-head performance in the *Clásico Vallecaucano*.
+
+América de Cali is generally one of the traditional powerhouses in Colombian football and often enters matches against their local rivals, Deportivo Cali, as slight favorites, or at least on equal footing, depending on the current tournament phase. However, Derbies (*Clásicos*) are notoriously unpredictable and frequently end in draws (often around 30% to 35% of the time in Colombian football). 
+
+Since the market requires a regulation-time win for América de Cali (excluding extra time or penalties, though league matches typically only have extra time in specific playoff finals scenarios), a draw resolves to NO. Given typical soccer match probabilities for a competitive derby where one side has a slight edge, a reasonable probability for an América de Cali regulation win is roughly 38%.
+
+PROBABILITY: 0.38"
+KXNFLPASSYDS-26DEC06JACCHI-CHICWILLIAMS18-225,gemini,gemini-3.5-flash-lite,v1,2026-12-03T17:24:33Z,0.5000,"To estimate the probability that Caleb Williams records 225+ passing yards in the Jacksonville vs. Chicago game on December 6, 2026:
+
+1. **Player & Team Context:** By late 2026, Caleb Williams is a third-year NFL quarterback. His baseline passing yards expectation depends heavily on his development, Chicago's offensive scheme, and the strength of Jacksonville's pass defense. A threshold of 225 yards is slightly above the modern NFL median quarterback output (typically around 210–220 yards per game), meaning it requires an average-to-above-average performance.
+2. **Opponent Context:** Jacksonville's defense in 2026 could vary, but assuming standard NFL volatility, a mid-tier passing defense makes a 225-yard game a frequent occurrence for a starting quarterback (roughly a 50–55% base rate depending on Vegas lines). 
+3. **Market Alignment:** Props for starting quarterbacks in the 225-yard range typically hover near coin-flip odds (around 45% to 55%), heavily influenced by Vegas over/under lines for the game total and team totals. Without specific injury news or extreme weather alerts for a December game in Chicago or Jacksonville (the game location isn't strictly specified in the prompt, but assume standard conditions), we can anchor close to an even-money proposition, adjusted slightly downward for the inherent risk of underperforming or game-script running the ball.
+
+Weighing these factors, a 50% probability is a reasonable prior.
+
+PROBABILITY: 0.50"
+KXNETFLIXRANKMOVIERUNNERUP-26DEC07-INA,gemini,gemini-3.5-flash-lite,v1,2026-12-03T17:24:55Z,0.0200,"To determine the probability that *In a Holidaze* (a popular holiday romance novel by Christina Lauren, assuming a hypothetical or upcoming film adaptation is releasing around this time) will be the #2 US Netflix movie on December 7, 2026 (reflected in the chart published on December 8, 2026), we consider the extreme volatility and unpredictability of daily Netflix movie rankings. 
+
+Netflix's top 10 charts fluctuate rapidly based on new releases, word of mouth, and algorithm pushes. Predicting the exact spot (#2) for a specific title on a specific day several years in advance—especially for a niche or specific holiday rom-com—is statistically close to a random guess among a few competing movies, with very low base rates for hitting an exact single-integer rank on demand. 
+
+Given the vast number of potential variables (other content releases, actual production status of the film, etc.), the probability of nailing the exact #2 spot on that specific day is extremely low.
+
+PROBABILITY: 0.02"
+KXNFLFIRSTTD-26DEC07DALSEA-DALCLAMB88,gemini,gemini-3.5-flash-lite,v1,2026-12-03T17:25:07Z,0.1200,"we need to consider several factors:
+
+1. **Role and Target Share:** CeeDee Lamb is the undisputed WR1 for the Dallas Cowboys and one of the most productive wide receivers in the NFL. He commands a very high target share, especially in the red zone and on third downs, giving him one of the highest individual touchdown probabilities on his team.
+2. **Team Offense:** Dallas generally features a high-powered passing attack, meaning a significant portion of their first touchdowns will come through the air rather than on the ground, favoring a star receiver like Lamb.
+3. **Field of Competitors:** Even for a star receiver, scoring the *very first* touchdown of a game depends on various factors: whether Dallas wins the toss and elects to receive, whether they score first overall, and which specific player caps off that opening drive (competing with running backs like the lead tailback, other wide receivers, and tight ends). In the NFL, running backs often score first touchdowns at a higher rate due to short-yardage rushing opportunities.
+4. **Base Rates:** Typically, the odds of a specific elite wide receiver scoring the first touchdown in a given game generally hover around 10% to 15%, depending on implied team totals and opposing defense strengths. 
+
+Weighing his elite usage against the randomness inherent in ""first touchdown"" props (which include defensive scores, opposing team scores, and rushing touchdowns by other players), a realistic estimate is around 12%.
+
+PROBABILITY: 0.12"
+KXLIGAPORTUGALSPREAD-26DEC05SCLFCP-SCL2,gemini,gemini-3.5-flash-lite,v1,2026-12-03T17:25:19Z,0.0800,"To determine the probability that Santa Clara Azores wins by more than 1.5 goals (meaning a win by 2 or more goals) against Porto in the Liga Portugal, we need to evaluate the relative strengths of both teams. 
+
+FC Porto is traditionally one of the ""Big Three"" dominant clubs in Portuguese football, consistently competing at the top of the table and in European competitions. CD Santa Clara, while a competitive side that can perform well at home in the Azores, is generally considered a significant underdog against Porto. Although upsets do happen in football, Porto winning or drawing is the heavy statistical favorite. For Santa Clara to not only defeat Porto, but do so by a margin of 2 or more goals, is an event with a low prior probability. 
+
+Considering historical matchups, squad valuations, and typical betting odds for such fixtures, the probability of Santa Clara winning by a margin greater than 1.5 goals is quite low.
+
+PROBABILITY: 0.08"
+KXHIGHPHIL-26DEC03-B59.5,gemini,gemini-3.5-flash-lite,v1,2026-12-03T17:25:31Z,0.0500,"To estimate the probability that the maximum temperature in Philadelphia on December 3, 2026, will be between 59°F and 60°F, we consider historical climate data for Philadelphia in early December. 
+
+Typically, early December in Philadelphia brings much cooler weather, with average maximum temperatures usually in the upper 40s to around 50°F. A high of 59°F to 60°F represents a notably warm, above-average day for this time of year (roughly 10 degrees Fahrenheit above normal). While such mild days do occasionally occur due to passing warm fronts, the specific two-degree range of 59–60°F is a very narrow target for a weather forecast years in advance, giving it a low baseline probability.
+
+Factoring in the climatological average, the narrow range, and the lack of specific long-range meteorological data for that exact date, the probability is relatively low.
+
+PROBABILITY: 0.05"
+KXACBGAME-26DEC060600FCBBAS-BAS,groq,openai/gpt-oss-120b,v1,2026-12-03T17:25:37Z,0.2000,"Basquet Girona is generally a mid‑table team in the ACB, while FC Barcelona is one of the league’s perennial powerhouses and will likely be playing at home. Barcelona’s deeper roster, higher budget, and stronger recent head‑to‑head record give them a clear edge. Girona can pull off an upset on a good shooting night, but the baseline odds for a visiting mid‑table side beating Barcelona are low. Accounting for typical home‑court advantage and the modest chance of an upset, the probability that Girona wins the December 6 game is roughly one‑in‑five.
+
+PROBABILITY: 0.20"
+KXHIGHTSFO-26DEC03-B57.5,groq,openai/gpt-oss-120b,v1,2026-12-03T17:25:49Z,0.1400,"San Francisco’s December daily highs are tightly clustered around the mid‑50s °F, with a long‑term mean near 57 °F and a typical day‑to‑day spread of about 3 °F (≈1 σ). Assuming a roughly normal distribution, the chance that a particular day’s high falls in the 1‑degree interval from 57 °F to 58 °F is the area between Z = 0 and Z ≈ 0.33, which is about 13 %. Adjusting slightly for the slight positive skew often seen in coastal temperature data and the fact that 57 °F is near the median, a reasonable calibrated estimate is roughly 14 %.
+
+PROBABILITY: 0.14"
+KXHIGHTPHX-26DEC03-B65.5,groq,openai/gpt-oss-120b,v1,2026-12-03T17:26:03Z,0.0800,"Phoenix’s December highs typically average about 66 °F, with a standard deviation of roughly 5 °F. Assuming a roughly normal distribution of daily maximum temperatures, the chance of the high falling in the narrow 1‑degree window from 65 °F to 66 °F is the probability that a value lies between Z = ‑0.2 and Z = 0, which is about 0.08 (8 %). A slight upward trend from climate warming might shave a fraction off that probability, while occasional cold snaps could raise it, so an estimate near 8 % seems reasonable.
+
+PROBABILITY: 0.08"
+KXHIGHTSAN-26DEC03-B69.5,groq,openai/gpt-oss-120b,v1,2026-12-03T17:26:16Z,0.0500,"San Diego’s historical December highs average around 64 °F, with a typical daily‑max standard deviation of roughly 5 °F.  Assuming a roughly normal spread, the chance that the maximum lands in the narrow 69‑70 °F band is the area between (69‑64)/5 ≈ 1.0 σ and (70‑64)/5 ≈ 1.2 σ, i.e. about 4–5 %.  A slight warm‑spell bias in recent years may lift this a bit, putting the probability near 5 %.  
+
+PROBABILITY: 0.05"
+KXLIGUE11H-26DEC04TFCPSG-PSG,groq,openai/gpt-oss-120b,v1,2026-12-03T17:26:29Z,0.6600,"PSG are a dominant force in Ligue 1 and usually control possession and create many chances early in games, while Toulouse are typically a mid‑table side that struggles against top opposition, especially away from home. Even if PSG occasionally eases off after taking a lead, their quality and depth make it likely they will be ahead at the 45‑minute mark. Considering the usual variability of first‑half results, a modest edge of roughly 60‑70 % seems appropriate.
+
+PROBABILITY: 0.66"
+KXHIGHAUS-26DEC04-B82.5,groq,openai/gpt-oss-120b,v1,2026-12-03T17:26:41Z,0.0030,"Austin’s historical December highs are typically in the upper‑50s to mid‑60s °F, with 80 °F+ temperatures occurring only a handful of times over many decades. A 1 °F interval centered at 82.5 °F therefore lies far in the extreme upper tail of the temperature distribution for early December. Even accounting for a modest upward shift in extreme heat due to climate change, the chance of a daily maximum landing specifically between 82 and 83 °F on a single December day is well under 1 %.  
+
+PROBABILITY: 0.003"
+KXHIGHTSAN-26DEC04-B66.5,groq,openai/gpt-oss-120b,v1,2026-12-03T17:26:55Z,0.1200,"San Diego’s December average high is about 64 °F with a typical spread of roughly ±5 °F.  Modeling the daily maximum as a normal distribution (μ≈64, σ≈5) gives a probability of landing in the 66‑67 °F bin of roughly 0.14 (using a 1‑°F interval with a 0.5‑°F continuity correction).  Adjusting for the fact that temperatures are reported as whole degrees and that the distribution is slightly skewed cooler, the realistic chance is a bit lower, on the order of ten‑plus percent.  
+
+**PROBABILITY: 0.12**"
+KXNCAAWVMATCH-26DEC041700UGAMINN-MINN,groq,openai/gpt-oss-120b,v1,2026-12-03T17:27:08Z,0.7800,"Minnesota’s women’s volleyball program is traditionally a top‑10 Power Five team with strong recruiting, experienced coaching, and a deep roster. Georgia’s program, while competitive, has rarely broken into the top 25 and generally posts a modest winning record against mid‑tier opponents. Even if the match is played in Georgia (home‑court advantage), the talent gap and Minnesota’s recent performance in conference play suggest they are clear favorites. Accounting for the usual volatility in a single‑match outcome (injuries, off‑day performance, travel fatigue), a modest upset chance remains.
+
+**Estimated probability that Minnesota wins:** about 78%.
+
+PROBABILITY: 0.78"
+KXNFLRECYDS-26DEC06CINCLE-CINSPERINE34-10,groq,openai/gpt-oss-120b,v1,2026-12-03T17:27:21Z,0.3500,"Samaje Perine is a veteran running back who, by the 2026 season, is likely to be a depth‑chart player rather than a primary offensive weapon. Even so, a 10‑yard receiving total is a modest threshold that can be met with just one short catch or a couple of screens. His usage in the passing game will depend on a few factors:
+
+* **Team role** – If he remains on the Bengals (or whichever team he’s with) as a third‑down back, he will see occasional targets, especially in a game where both teams might be trying to keep defenses honest.  
+* **Offensive scheme** – Cincinnati’s offense traditionally mixes in running‑back passes, but it also leans on its receiving corps. If they’re trailing or need short yardage, they’ll likely look to a reliable back like Perine.  
+* **Game context** – A close, competitive AFC North matchup on Dec 6 could increase the number of short passing plays to backs. Conversely, if the game is a blowout, the volume may drop.  
+* **Health** – Assuming Perine is fully healthy (no late‑season injuries) he will be available to catch passes; a minor injury could cut his snaps dramatically.
+
+Given these considerations, the chance that he records at least one short reception totaling 10 or more yards is higher than the chance of a big‑play performance but still not overwhelming. A reasonable calibrated estimate places the probability around 35 %.
+
+PROBABILITY: 0.35"
+KXHIGHTSEA-26DEC03-B48.5,groq,openai/gpt-oss-120b,v1,2026-12-03T17:27:34Z,0.0800,"Seattle’s December highs typically average in the mid‑40s °F, with a standard deviation of about 5 °F. Assuming a roughly normal distribution, the 1‑degree window from 48 °F to 49 °F sits just above the historical mean, giving a probability of roughly 7‑8 % that the daily maximum will fall in that narrow range. Accounting for a modest recent warming trend, a slightly higher estimate is reasonable.
+
+PROBABILITY: 0.08"
+KXEREDIVISIESPREAD-26DEC05AZAPSV-PSV3,groq,openai/gpt-oss-120b,v1,2026-12-03T17:27:47Z,0.0080,"Eindhoven are generally a lower‑tier Eredivisie side while AZ Alkmaar are a top‑four club that typically dominate possession and create many chances. Historically, matches where the underdog beats a top team by three or more goals are exceedingly rare, especially in a league where goal margins are usually 1–2. Eindhoven’s recent form (few wins, low scoring) and the fact they are playing away further reduces the chance of a large‑margin upset. Accounting for the small but non‑zero possibility of an unexpected collapse by AZ (e.g., red cards, injuries), a probability on the order of a few tenths of a percent is reasonable.
+
+PROBABILITY: 0.008"
+KXNFLTDPROT-26DEC06SFNYG-SFKJUSZCZYK44-1,groq,openai/gpt-oss-120b,v1,2026-12-03T17:28:00Z,0.0400,"Kyle Juszczyk is a fullback who is used primarily as a blocker and occasional pass‑catcher. Over his career he has recorded only a handful of touchdowns, and his per‑game touchdown rate has been well under 5 %. In a typical regular‑season game, even on a strong 49ers offense, the likelihood that he is the target in a scoring play is very low. Factoring in the modest chance of a goal‑line situation and the historical rarity of his touchdowns, a reasonable estimate puts his probability of scoring at least one touchdown in the Dec 6, 2026 game at roughly 4 %.
+
+PROBABILITY: 0.04"
+KXDIMAYORGAME-26DEC05CALAME-AME,groq,openai/gpt-oss-120b,v1,2026-12-03T17:28:14Z,0.4500,"América de Cali and Deportivo Cali are traditional rivals and usually produce close games. Both clubs are among the stronger sides in the Colombian league, but América de Cali has had slightly better form and a marginally higher league position in recent seasons. In derby matches the win‑draw‑loss distribution tends to be roughly 45‑35‑20 % in favor of the slightly stronger side. Since the market only resolves “YES” if América de Cali wins within 90 minutes plus stoppage, the probability of a win in regulation is therefore about 0.45.
+
+**PROBABILITY: 0.45**"
+KXNFLPASSYDS-26DEC06JACCHI-CHICWILLIAMS18-225,groq,openai/gpt-oss-120b,v1,2026-12-03T17:28:27Z,0.6200,"Caleb Williams is a starting quarterback who typically throws around 250‑300 yards per game. In a December game he’ll likely face a defense that is average to below‑average against the pass (the Jaguars and Bears have allowed roughly 230‑250 yards to opposing QBs this season). Weather in Jacksonville in early December is usually mild, so rain or wind is unlikely to suppress the passing attack. Given his usage rate, the offensive scheme that leans on his arm, and the modest yardage threshold of 225 yards, the chance he falls short is lower than the chance he exceeds it, though a strong defensive performance or an early exit could keep him under the mark. Overall, a modest edge above 50 % seems appropriate.
+
+PROBABILITY: 0.62"
+KXNETFLIXRANKMOVIERUNNERUP-26DEC07-INA,groq,openai/gpt-oss-120b,v1,2026-12-03T17:28:40Z,0.1200,"""In a Holidaze"" is a seasonal, likely mid‑budget title that would be released to capture holiday viewers. While such films often break into Netflix’s Top 10, they usually compete with larger franchise releases, high‑profile original series, and other holiday specials that dominate the top spots. Given the typical churn on the Netflix US Top 10 chart and the absence of any known blockbuster backing the movie, the chance of it landing exactly at #2 on the Dec 8, 2026 chart is modest.
+
+PROBABILITY: 0.12"
+KXNFLFIRSTTD-26DEC07DALSEA-DALCLAMB88,groq,openai/gpt-oss-120b,v1,2026-12-03T17:28:53Z,0.0900,"CeeDee Lamb is a primary receiving threat for Dallas, but the first touchdown of a game can come from any offensive player (run, other receiver, quarterback scramble, special teams, etc.). Over a typical season a top‑tier receiver like Lamb scores a touchdown in roughly 20 % of his games. Being the first TD is roughly a 50 % subset of those occasions, giving a baseline ≈10 % chance.  
+
+Dallas’ offense in 2026 is projected to be above average, while Seattle’s defense against the pass is middle‑of‑the‑pack, which nudges the odds up a bit. Assuming Lamb is healthy and the game proceeds under normal weather conditions, a modest adjustment (+2–3 %) seems reasonable.  
+
+Overall, the most plausible estimate is that Lamb will be the first player to reach the end zone about 8–12 % of the time in this specific matchup.
+
+**PROBABILITY: 0.09**"
+KXLIGAPORTUGALSPREAD-26DEC05SCLFCP-SCL2,groq,openai/gpt-oss-120b,v1,2026-12-03T17:29:06Z,0.0080,"Santa Clara (Azores) are a modest‑budget club that usually finishes near the bottom of Portugal’s top flight, while FC Porto are perennial champions with a deep squad and strong away record. Even playing at Santa Clara’s home ground, Porto historically win the majority of these match‑ups and often by two or more goals. For a small club to not only upset Porto but to do so by a margin of two goals is extremely rare – comparable to a long‑shot upset in other European leagues. Accounting for home advantage, possible injuries, and the low‑scoring nature of Portuguese football, the chance of Santa Clara winning by more than 1.5 goals is roughly on the order of one in a hundred or less.
+
+PROBABILITY: 0.008"
+KXHIGHPHIL-26DEC03-B59.5,groq,openai/gpt-oss-120b,v1,2026-12-03T17:29:19Z,0.0200,"Philadelphia’s early‑December climate is cold: the historical mean maximum on Dec 3 is about 48 °F, with a standard deviation of roughly 7 °F. A 59‑60 °F maximum is about 1.5–2 σ above the mean, placing it in the warm tail of the distribution. In the NOAA daily‐summary record for Philadelphia (1971‑2020), only about 1 % of Dec 3s reach 60 °F or higher, and roughly a comparable fraction fall in the 59‑60 °F band. Accounting for a modest warming trend and year‑to‑year variability raises the chance slightly, but the event remains rare.
+
+**Estimated probability:** ≈ 0.02 (2 %).  
+
+PROBABILITY: 0.02"
+KXACBGAME-26DEC060600FCBBAS-BAS,groq,openai/gpt-oss-20b,v1,2026-12-03T17:29:32Z,0.1200,"Basquet Girona historically ranks lower than FC Barcelona in the ACB and has a smaller budget and less depth. While Girona has been improving and can pull an upset, Barcelona’s superior roster and experience make a win unlikely. Given the mid‑season timing and typical head‑to‑head record, a reasonable estimate is that Girona’s chance of victory is around 10‑15 %.  
+
+**PROBABILITY: 0.12**"
+KXHIGHTSFO-26DEC03-B57.5,groq,openai/gpt-oss-20b,v1,2026-12-03T17:29:37Z,0.1200,"The December average high in San Francisco is around 57 °F, but temperatures on any given day vary widely.  Historically, only about 10‑15 % of Dec 3 hikes fall into the narrow 57–58 °F window, because the distribution is fairly flat around the mean and higher values become progressively rare.  Considering typical variability, extreme fronts, and the narrow band, a reasonable estimate for the chance that the maximum temperature on Dec 3, 2026 will be between 57 and 58 °F is about 12 %.  
+
+PROBABILITY: 0.12"
+KXHIGHTPHX-26DEC03-B65.5,groq,openai/gpt-oss-20b,v1,2026-12-03T17:29:41Z,0.0200,"The historical December weather in Phoenix shows an average maximum of around 70 °F, with typical highs rarely falling below 65 °F. Assuming a roughly normal spread (σ ≈ 4 °F) around that mean, the narrow 65–66 °F window sits about 1–1.5 standard deviations below the mean, giving a probability of only a few percent for any single day’s maximum to land in that band. Climate‑change trends suggest a slight upward shift, not a drop to such a low range. Therefore, the odds of the December 3 2026 maximum hitting exactly 65–66 °F are quite low.
+
+PROBABILITY: 0.02"
+KXHIGHTSAN-26DEC03-B69.5,groq,openai/gpt-oss-20b,v1,2026-12-03T17:29:47Z,0.0600,"The average December high in San Diego is ~65–66 °F, with a typical daily‑maximum standard deviation of ~4 °F. A normal approximation gives the density at 69–70 °F of roughly 5 % over that 1 °F interval. Historical climate records show that December 3 highs above 70 °F are rare (≈1–2 % of days), so the 69–70 °F band is slightly less extreme and likely falls in the 4–6 % range. Accounting for a modest warming trend by 2026, the probability is modest but not negligible.
+
+PROBABILITY: 0.06"
+KXLIGUE11H-26DEC04TFCPSG-PSG,groq,openai/gpt-oss-20b,v1,2026-12-03T17:29:51Z,0.6500,"PSG is a top‑tier Ligue 1 club with a high‑quality squad and a strong home advantage in the Toulouse stadium. In recent matches they have dominated the first 45 minutes against lower‑table sides, often securing an early lead that they hold to the break. Toulouse, while capable of pulling away early, has shown less consistency in the opening half of games and typically struggles against higher‑ranked opponents. Given these factors, the odds strongly favor PSG taking the lead by the first‑half whistle.  
+
+PROBABILITY: 0.65"
+KXHIGHAUS-26DEC04-B82.5,groq,openai/gpt-oss-20b,v1,2026-12-03T17:29:56Z,0.0200,"The climate record for Austin shows that December highs rarely exceed the low‑80s; historically only a handful of Dec 4 maximum temperatures have been that warm. Even with recent warming trends, the chance that the maximum on a particular Dec 4 lands precisely in the 82–83 °F band is very small. A conservative estimate puts the probability at about 1–2 %. 
+
+PROBABILITY: 0.02"
+KXHIGHTSAN-26DEC04-B66.5,groq,openai/gpt-oss-20b,v1,2026-12-03T17:30:01Z,0.1200,"The climate of San Diego in early December usually yields maximum temperatures in the mid‑60s to low‑70s°F. Historical averages for Dec 4 hover around 67–68°F with a standard deviation of roughly 3°F. The narrow 1°F window (66–67°F) thus captures only a small slice of the temperature distribution—approximately 10–13 % of the probability mass. Given typical day‑to‑day weather variability and no extraordinary forecasts indicating a temperature spike or drop, the chance that the maximum on Dec 4, 2026 lands squarely between 66‑67°F is modest but non‑negligible.
+
+PROBABILITY: 0.12"
+KXNCAAWVMATCH-26DEC041700UGAMINN-MINN,groq,openai/gpt-oss-20b,v1,2026-12-03T17:30:06Z,0.5200,"Minnesota has historically been a stronger program in recent years, finishing higher in the Big Ten and with a better overall record in the 2023‑24 season. However, this match is scheduled at 5:00 PM EST on Dec 4, which suggests it will be played on Georgia’s campus, giving Minnesota a travel disadvantage. Head‑to‑head results in the past decade have been close, with Minnesota winning about 56 % of those matchups. Adjusting for the away factor, a reasonable estimate for the probability of a Minnesota win on that date is about one‑half.
+
+PROBABILITY: 0.52"
+KXNFLRECYDS-26DEC06CINCLE-CINSPERINE34-10,groq,openai/gpt-oss-20b,v1,2026-12-03T17:30:11Z,0.0010,PROBABILITY: 0.001
+KXHIGHTSEA-26DEC03-B48.5,groq,openai/gpt-oss-20b,v1,2026-12-03T17:30:15Z,0.1200,"The historical December high for Seattle centers around 44‑48°F, with only a small fraction of days in the 48‑49°F range. Even accounting for recent warming trends, the window is narrow and the chance that the max on Dec 3, 2026 lands precisely between 48‑49°F is modest.  
+
+PROBABILITY: 0.12"
+KXEREDIVISIESPREAD-26DEC05AZAPSV-PSV3,groq,openai/gpt-oss-20b,v1,2026-12-03T17:30:20Z,0.0050,"The match is an AZ Alkmaar (home) vs FC Eindhoven game, with AZ a historically stronger side and Eindhoven typically competing in the lower division. In recent Eredivisie fixtures, an away win for Eindhoven has occurred rarely (under 5 % of games), and a victory margin of three or more goals has been almost nonexistent. Given the home advantage, team quality gap, and typical goal differences in such fixtures, the chance of Eindhoven not only winning but doing so by more than 2.5 goals is extremely low—on the order of a few tenths of a percent.  
+
+PROBABILITY: 0.005"
+KXNFLTDPROT-26DEC06SFNYG-SFKJUSZCZYK44-1,groq,openai/gpt-oss-20b,v1,2026-12-03T17:30:25Z,0.0700,"Kyle Juszczyk is a fullback/long‑snapper who rarely scores, and in the NFL he has had a touchdown in only a handful of games out of 50‑plus seasons. The G‑Pro game on Dec 6, 2026 will feature a roster that is unlikely to give him many rushing or receiving opportunities, and the competition level suggests he is still a low‑probability scorer. A conservative estimate, accounting for occasional special‑team touchdowns or a rare play, is roughly a 7% chance that he will finish the game with at least one touchdown.  
+
+PROBABILITY: 0.07"
+KXDIMAYORGAME-26DEC05CALAME-AME,groq,openai/gpt-oss-20b,v1,2026-12-03T17:30:30Z,0.3800,"Given the limited specific data, I estimate that America de Cali has a modest chance of winning in regular time.  Historically top‑tier Colombian teams win roughly 35‑40 % of their matches against comparable opponents.  The upcoming Dec 5, 2026 fixture is scheduled close to the season’s conclusion, so fatigue and squad rotation could slightly reduce that advantage, while the home‑field factor for America de Cali (if the game is at their ground) may add a few percentage points.  Accounting for these typical influences, a reasonable probability that America de Cali wins within 90 + stoppage time is about **0.38**.
+
+PROBABILITY: 0.38"
+KXNFLPASSYDS-26DEC06JACCHI-CHICWILLIAMS18-225,groq,openai/gpt-oss-20b,v1,2026-12-03T17:30:35Z,0.3000,"The market hinges on Caleb Williams (a college QB who may be drafted by a pro team by 2026) having at least 225 passing yards in the Dec 6 game. Assuming he makes the roster and is a starter on either side, the chance a rookie QB throws 225+ yards in a single NFL game is roughly 60 %—but only about 40 % of the time would he be the starting QB, given roster competition. If he is a backup, the probability drops to about 10 %, and that scenario covers roughly 60 % of the time. Combining these possibilities: (0.6 × 0.4) + (0.1 × 0.6) ≈ 0.30.  
+PROBABILITY: 0.30"
+KXNETFLIXRANKMOVIERUNNERUP-26DEC07-INA,groq,openai/gpt-oss-20b,v1,2026-12-03T17:30:40Z,0.1500,"The market’s outcome hinges on the film’s relative popularity on the day after release.  
+“In a Holidaze” is a seasonal Netflix original, but the U.S. Top 10 is dominated by blockbuster releases and popular sequels.  
+Given the typical distribution of viewership in the top slots, a new holiday movie would need an unusually high star cast or a viral campaign to reach the #2 spot.  Past Netflix releases that achieved #2 typically had either massive star power or were sequels to very successful franchises.  “In a Holidaze” has modest star power and limited marketing relative to those cases, and it competes with other holiday titles and popular series that are likely to draw the bulk of viewers.  
+Consequently, while there is a realistic chance that it could surge past other titles, the probability of it securing exactly the #2 rank on the chart published on 2026‑12‑08 is low but not negligible.
+
+PROBABILITY: 0.15"
+KXNFLFIRSTTD-26DEC07DALSEA-DALCLAMB88,groq,openai/gpt-oss-20b,v1,2026-12-03T17:30:44Z,0.4000,"CeeDee Lamb is one of the primary offensive weapons for the Dallas team and has historically scored early in games when healthy and playing against teams whose pass defense has given him room.  Assuming he remains healthy through the game, the offensive scheme for the opening half‑game tends to involve the high‑speed WRs, and Lamb has a strong track record of converting those opportunities into the first touchdown.  The competition (Seattle’s secondary) is not unusually stingy against top receivers, and there are no indications that the opposing defense will specifically target Lamb to stifle early scoring.  Given the typical distribution of first‑touchdown scorers in the league and Lamb’s role, a reasonable estimate for the probability that he is the first to score the game’s opening touchdown is around 0.40.  
+
+PROBABILITY: 0.40"
+KXLIGAPORTUGALSPREAD-26DEC05SCLFCP-SCL2,groq,openai/gpt-oss-20b,v1,2026-12-03T17:30:49Z,0.0150,"The odds of a lower‑division side like Santa Clara Azores overcoming a top‑tier club such as Porto by a 2‑goal margin in a Liga Portugal fixture are extremely low. Historically, Santa Clara has won only a handful of league matches and rarely against top teams, and when they do, the margin is usually 1–2 goals at most. A 2‑goal win (e.g., 2‑0, 3‑0) against Porto is so unlikely that even a generous estimate would place the probability well below 1 %.  
+PROBABILITY: 0.015"
+KXHIGHPHIL-26DEC03-B59.5,groq,openai/gpt-oss-20b,v1,2026-12-03T17:30:54Z,0.0050,"The average December high in Philadelphia is around 40–45 °F, with typical daily maxima rarely exceeding 55 °F. A 59–60 °F maximum would be at least two standard deviations above the seasonal mean, making it a very unlikely event. Based on historical temperature distributions for this time of year, the probability is on the order of a few tenths of a percent.
+
+PROBABILITY: 0.005"
+KXACBGAME-26DEC060600FCBBAS-BAS,groq,qwen/qwen3.8-27b,v1,2026-12-03T17:31:01Z,0.2200,"around 25-30%. If Barcelona is playing at home, Girona's win probability drops to under 15%.
+5.  **Statistical Baseline**: Historically, Barcelona wins the majority of head-to-head matchups against Girona. In the 2023-24 and 2024-25 seasons, Barcelona was dominant. By 2026, unless there is a massive collapse in Barcelona's squad or a surge in Girona's, the favorite should remain Barcelona.
+6.  **Market Implied Probability**: In such lopsided matchups, the underdog (Girona) typically trades in the 15-25% range. Without specific information about a roster collapse for Barcelona or a superstar acquisition by Girona in the 2025-26 offseason, the standard model for a top-1 team vs. a top-8/9 team suggests the underdog is priced around 20-25% if neutral, or lower if away. Given that date is in the future (2026), we assume the standard hierarchy holds.
+
+Let's assume a standard away/neutral estimate for the underdog. A 20-25% probability is a safe assessment for a significant underdog winning a single game against the league's powerhouse. If Girona is at home, it might be closer to 30%. If away, closer to 15-18%. The prompt doesn't specify home/away, but usually, these markets reflect the current odds. Given Barcelona's historical consistency, a win for Girona is an upset. An upset probability of roughly 20-25% is reasonable.
+
+Let's refine:
+- Barcelona is likely the #1 or #2 team.
+- Girona is likely #6 to #10.
+- Single game win probability for #6-10 vs #1: ~20-25%.
+
+PROBABILITY: 0.22"
+KXHIGHTSFO-26DEC03-B57.5,groq,qwen/qwen3.8-27b,v1,2026-12-03T17:31:17Z,0.1500,"but less frequent on the *maximum* reading unless there is a strong marine layer/cold fog event combined with overnight lows staying very low.
+    *   Temperatures significantly above 58°F (i.e., 59°F and above) are more common than temperatures in the 57-58°F band because the average is around 60°F.
+    *   The distribution of daily maximum temperatures is roughly bell-shaped. The range 57-58°F is just one standard deviation or slightly less below the mean.
+    *   Empirically, for SF in December, the frequency of days with a max temp exactly in the 57-58°F bracket is estimated to be around 10-15%. Days below 57°F happen on colder marine days, and days above 58°F happen on most other days.
+4.  **Current Context (2026)**: Without a specific, verified short-term forecast for December 3, 2026, we must rely on climatological base rates. In the absence of a known extreme weather event (like an unusual heatwave or an intense cold marine intrusion specifically predicted for that day), the base rate is the primary driver.
+5.  **Resolution Source**: The Weather Company data aligns closely with official NWS records. The specific bucket of 57-58°F is narrow (only 2 degrees).
+
+Given that the average max is ~60-61°F, a dip to 57-58°F suggests a cooler-than-average day, likely due to a persistent marine layer. This is a common but not the most common outcome. A reasonable estimate for a specific 2-degree band near (but slightly cool of) the mean is approximately 12-15%.
+
+PROBABILITY: 0.15"
+KXHIGHTPHX-26DEC03-B65.5,groq,qwen/qwen3.8-27b,v1,2026-12-03T17:31:51Z,0.0500,") = P(Z < -0.67) \approx 0.25$.
+        *   $P(65 \le T \le 66) \approx 0.31 - 0.25 = 0.06$ or 6%.
+
+    *   Let's refine the parameters. Climate data for CLIPHX (Phoenix Sky Harbor) Dec 3 specifically:
+        *   Normal High: ~70°F.
+        *   If Mean = 70°F and SD = 6°F:
+            *   $P(T < 66.5) = P(Z < (66.5-70)/6) = P(Z < -0.58) \approx 0.28$.
+            *   $P(T < 65.5) = P(Z < (65.5-70)/6) = P(Z < -0.75) \approx 0.23$.
+            *   Probability $\approx 0.28 - 0.23 = 0.05$ or 5%.
+
+    *   If the weather is warmer (Mean 72°F):
+        *   $P(T < 66.5) = P(Z < -0.92) \approx 0.18$.
+        *   $P(T < 65.5) = P(Z < -1.04) \approx 0.15$.
+        *   Probability $\approx 3\%$.
+
+    *   If the weather is cooler (Mean 68°F):
+        *   $P(T < 66.5) = P(Z < -0.25) \approx 0.40$.
+        *   $P(T < 65.5) = P(Z < -0.42) \approx 0.34$.
+        *   Probability $\approx 6\%$.
+
+    Given that 65-66°F is a somewhat cool reading for early December in Phoenix (where averages are closer to 70°F), the probability of the high landing exactly in this 1-degree bucket is low. It is not the most probable bucket (which would be around 69-71°F). The probability mass for a single degree bucket near the mean is higher, but this bucket is ~3-5 degrees below the mean.
+
+    In weather prediction markets for specific 1-degree buckets, probabilities for off-center buckets are typically between 2% and 8%. For a bucket ~4 degrees below the mean, 5% seems a reasonable estimate.
+
+PROBABILITY: 0.05"
+KXLIGUE11H-26DEC04TFCPSG-PSG,groq,qwen/qwen3.8-27b,v1,2026-12-03T17:32:57Z,0.4500," higher quality, depth, and tactical discipline compared to Toulouse. In matchups between the league leader (or a top-2 team like PSG) and a mid-table or lower-half team like Toulouse, the stronger team has a higher probability of controlling the tempo and scoring.
+2.  **First Half Dynamics**: In professional soccer, winning the first half requires either an early goal or sustained high possession/partly possession. Stronger teams often have a higher peak intensity in the first 45 minutes.
+3.  **Historical Base Rates**: When a significantly stronger team plays a mid-table team at home or away, the stronger team wins the first half in roughly 40-50% of games. However, soccer is low-scoring compared to other sports. It is also very common for games to remain 0-0 at the half, or for the away team to play cautiously if behind.
+4.  **Specific Context (2026)**: Assuming standard league dynamics where PSG remains the dominant powerhouse, the probability of them leading at half-time against a team like Toulouse is elevated but not absolute. A draw at half-time is a significant possibility (often around 30-40%). The chance of Toulouse leading is lower than the chance of PSG leading.
+5.  **Estimation**:
+    *   P(PSG leads at HT) ~ 40-45%
+    *   P(Draw at HT) ~ 35-40%
+    *   P(Toulouse leads at HT) ~ 15-20%
+
+Given PSG's historical dominance and the likelihood of them setting the tone early in such a mismatch, a probability in the upper 40s is a reasonable estimate.
+
+PROBABILITY: 0.45"
+KXHIGHAUS-26DEC04-B82.5,groq,qwen/qwen3.8-27b,v1,2026-12-03T17:33:19Z,0.0030," December are quite rare (perhaps once every few years).
+    *   Days reaching 80°F+ in December are extremely rare. Historical data suggests that a high of 80°F in December might occur once every 10–20 years, if at all, except during unusually warm winters (El Niño).
+    *   Reaching 82–83°F would require an exceptionally strong warm air mass or a significant climate anomaly. It is statistically a ""tail event"" for this time of year.
+4.  **Market Calibration**: Prediction markets for specific temperature buckets usually assign very low probabilities to outliers far from the mean. If the forecast models suggested a valid warm trend, the probability might be 1-3%. Without a specific forecast signal indicating an extreme warm plunge (which is unpredictable this far out or likely to be reflected in higher consensus estimates), the baseline climatological probability is near zero.
+5.  **Refinement**: 
+    *   The probability of the max temp being >80°F in Austin in early December is likely less than 1%.
+    *   The probability of it falling specifically in the 82-83°F bucket is a narrow slice of that already small probability.
+    *   Given the requirement for such a precise and high outlier, the probability is extremely low, likely in the sub-1% range. I estimate it to be around 0.2% to 0.5%.
+
+Let's assign a conservative estimate based on the rarity of such a warm December day. A day exceeding 80°F is rare; hitting 82-83 specifically makes it even less likely.
+
+PROBABILITY: 0.003"
+KXHIGHTSAN-26DEC04-B66.5,groq,qwen/qwen3.8-27b,v1,2026-12-03T17:33:42Z,0.1300,"qrt{2\pi}\sigma} e^{-\frac{(x-\mu)^2}{2\sigma^2}} $.
+$\sigma = 3$. Prefactor $\approx \frac{1}{7.52} \approx 0.133$.
+For $\mu=67.5$:
+$x=66 \rightarrow z = \frac{-1.5}{3} = -0.5$. $e^{-0.125} \approx 0.88$. Prob $\approx 0.133 * 0.88 \approx 0.117$.
+$x=67 \rightarrow z = \frac{-0.5}{3} = -0.16$. $e^{-0.013} \approx 0.98$. Prob $\approx 0.133 * 0.98 \approx 0.130$.
+Sum $\approx 0.247$. This seems high. Weather forecasts rarely hit a specific integer with 13% likelihood. The standard deviation for *daily max* is likely lower, maybe 2.5-3.0, but the ""resolution"" rules often rely on continuous temperature reported to one decimal.
+If continuous: P($66 \le T \le 67$).
+$\int_{66}^{67} \frac{1}{\sqrt{2\pi}3} e^{\dots} dx$.
+This is the area under the curve.
+For $\mu=67.5, \sigma=3$:
+Z1 = $(66-67.5)/3 = -0.5$. Z2 = $(67-67.5)/3 = -0.167$.
+Area between Z=-0.5 and Z=-0.167.
+CDF(-0.5) = 0.3085.
+CDF(-0.167) = 0.4337.
+Diff = $0.1252$. So ~12.5%.
+
+If the mean is closer to 67.0:
+Z1 = $(66-67)/3 = -0.33$.
+Z2 = $(67-67)/3 = 0$.
+CDF(-0.33) = 0.3707.
+CDF(0) = 0.5.
+Diff = $0.1293$. So ~13%.
+
+Most climatologists would quote the peak weather probability for a 1°F increment near the mean in a stable climate as roughly 10-15%. Given the date is Dec 4, and San Diego highs are often capped by the marine layer in the mid-60s, the mean might shift slightly lower than the annual average, keeping the mass centered right on this bucket.
+
+I will estimate the probability at approximately 13%.
+
+PROBABILITY: 0.13"
+KXNCAAWVMATCH-26DEC041700UGAMINN-MINN,groq,qwen/qwen3.8-27b,v1,2026-12-03T17:33:59Z,0.3500,"ed on the lack of decisive information. A standard prior for ""Team A vs Team B"" where both are mid-to-high tier is ~50%.
+    *   However, typically in prediction markets, if no edge is specified, the price settles near 50%. If Georgia is at home, Minnesota's chance drops to ~35-45%. If Minnesota is at home, Georgia's chance drops.
+    *   Let's look at the phrasing: ""Georgia vs Minnesota"". Standard listing order often puts the home team first, or the listed first team is the primary subject. If Georgia is the ""home"" team (implies higher probability for Georgia), Minnesota's win probability is lower. If it's a neutral site, it's closer.
+    *   Given the high variance in college sports and the lack of specific 2026 stats, a conservative estimate for the underdog or evenly matched team is around 40-50%.
+    *   Let's assume a slight edge for the team listed second (Minnesota) if the market is specifically interested in them, or perhaps Minnesota is the away team at Georgia. Georgia is an SEC team; Minnesota is Big Ten/ACCV. SEC volleyball is very deep. Georgia is often #1 or #2. Minnesota is usually in the chasing pack.
+    *   Therefore, Minnesota is likely the underdog in a match against Georgia. Underdogs in college volleyball rarely have >50% chances unless it's a huge upset script. A typical underdog spread in a 5-set match might give them a 30-45% chance depending on the strength gap.
+    *   Let's settle on a number reflecting a slight underdog status.
+
+PROBABILITY: 0.35"
+KXHIGHTSEA-26DEC03-B48.5,groq,qwen/qwen3.8-27b,v1,2026-12-03T17:35:07Z,0.1200,"istribution of daily maximum temperatures is roughly normal. The standard deviation for daily temps in Seattle in December is roughly 5-7°F.
+    *   The probability of falling within a specific 2°F bin (48-49°F) depends on how close this bin is to the mean.
+    *   If the mean high is ~46°F, then 48-49°F is slightly above the mean. The total probability of being *above* 45°F is likely around 60-70%. The probability of being in the specific 48-49°F range represents a slice of the upper tail of the normal distribution.
+    *   Empirically, specific 2°F bins in the central part of the seasonal distribution often carry probabilities between 8% and 15%.
+
+3.  **Specific Bin Analysis**:
+    *   Highs in the 48-49°F range occur quite frequently. It is a ""mild"" day in Seattle.
+    *   Comparing to adjacent bins:
+        *   46-47°F: Likely the most probable bin or close to it.
+        *   50-51°F: Slightly less probable than 48-49°F.
+        *   48-49°F is a very standard, common outcome for this location and date.
+    *   Given a typical spread, a 2°F window in the middle-upper part of the daily high distribution usually captures roughly 10-14% of days.
+
+4.  **Conclusion**:
+    *   This is a reasonable weather outcome, not a rare one.
+    *   It is less likely than the broader ""45-52°F"" range (which might be ~60%), but it constitutes a significant chunk of the probability mass.
+    *   A reasonable estimate for a specific 2°F bin in this range is approximately 12%.
+
+PROBABILITY: 0.12"
+KXEREDIVISIESPREAD-26DEC05AZAPSV-PSV3,groq,qwen/qwen3.8-27b,v1,2026-12-03T17:35:24Z,0.1000,"ong favorite to win the outright match, perhaps with a 60-70% chance depending on form.
+    *   Among PSV's wins, the distribution of margins typically looks like this:
+        *   Win by 1: ~50-60% of PSV wins
+        *   Win by 2: ~20-30% of PSV wins
+        *   Win by 3+: ~10-20% of PSV wins
+    *   Combining these: If PSV has a 65% chance of winning, and roughly 15% of those wins are by 3+ goals, the combined probability is $0.65 \times 0.15 \approx 0.0975$.
+    *   However, away blowouts are rarer than home blowouts. The probability of an away team winning by 3+ goals against a competitive mid-table home side is generally low, often in the range of 5-10%.
+    *   Considering the specific strength of PSV in recent years, a slightly higher estimate might be warranted, but ""more than 2.5 goals"" is a specific handicap. In betting markets, a -3.5 spread for a favorite like PSV against AZ usually implies a low probability.
+    *   Let's refine: A 3-0, 4-1, or 5-2 win.
+        *   3-0 or better: Occurs in roughly 10-15% of matches where PSV is heavy favorite, but less so against AZ.
+        *   Let's look at comparable Eredivisie odds. A -3.5 goal spread (win by 4) is very unlikely (2-5%). A -2.5 goal spread (win by 3) is what this market effectively is (since >2.5 means 3+).
+        *   For a strong away favorite against a solid home mid-table team, a 3+ goal win is a significant upset in terms of margin.
+        *   Estimate: 8% to 12%. Let's settle on 10%.
+
+PROBABILITY: 0.10"
+KXNFLTDPROT-26DEC06SFNYG-SFKJUSZCZYK44-1,groq,qwen/qwen3.8-27b,v1,2026-12-03T17:35:50Z,0.0400,"e for a fullback to score a touchdown in a single game is very low.
+4.  **Historical Base Rates**: For a typical NFL fullback, the probability of scoring at least one touchdown in a given game is roughly 2-5%. This is significantly lower than for a starting running back (who might have a 10-15% chance) or a star wide receiver.
+5.  **Age Factor**: At 34, Juszczyk's speed and explosiveness are diminished, making him less likely to break a long run or a deep pass for a TD. His value is in blocking and short-yardage reliability.
+6.  **Market Context**: ""Protected"" markets usually imply a specific condition or are standard prop bets. Assuming this is a standard prop bet on a fullback, the implied probability from the market (if traded efficiently) would be very low. Without specific odds provided, we rely on the base rate.
+7.  **Adjustment**: While the Giants have a weaker defense, the role of a fullback is too limited to generate a high likelihood of scoring. A reasonable estimate for a fullback scoring a TD in a single game is between 3% and 6%. Given his veteran status and the team's reliance on the pass/goal-line packages that he is a part of, we can estimate slightly above the bare minimum for any active RB, but well below primary backs.
+
+Let's assign a probability range:
+-   Very low probability: 0.02
+-   Standard fullback TD game probability: 0.04
+-   Slight uptick due to weaker defense or goal-line usage: 0.06
+
+A reasonable point estimate is around 4-5%.
+
+PROBABILITY: 0.04"
+KXDIMAYORGAME-26DEC05CALAME-AME,groq,qwen/qwen3.8-27b,v1,2026-12-03T17:36:12Z,0.4000,"e look at their typical performance. América de Cali has been struggling in recent years (2023-2025 saw relegation battles/promotion fights/finishing near the bottom). If they are the weaker team or facing a derby, the win probability is often lower than the average home team.
+    *   However, prediction markets usually price these based on current odds. Without live odds, we must estimate based on historical frequency. A ""win"" proposition for a mid-table team is often priced around **0.40 to 0.50** if they are at home.
+    *   Let's assume the standard baseline for a ""Home Win"" in a competitive league is ~45%. If América is the underdog, it could be lower. If they are the favorite, higher. In Colombian derbies (América vs Deportivo), draws are common.
+    *   Let's settle on a conservative estimate for a specific team to win within 90 minutes against a domestic rival, assuming they are not massive favorites but a reasonable contender. A probability of **0.42** is a reasonable median estimate for a home team in a non-favorite-leaning matchup. If they are the away team, it would be ~0.28. Given the name order ""America Cali wins"", it is often phrased neutrally, but conventionally implies the team named in the proposition is the subject. In many exchanges, the home team is listed first. If America is home, 0.45 is a strong guess. If away, 0.30. Averaging these risks and considering the volatility of lower-table Colombian teams, **0.40** is a balanced estimate.
+
+PROBABILITY: 0.40"
+KXNFLPASSYDS-26DEC06JACCHI-CHICWILLIAMS18-225,groq,qwen/qwen3.8-27b,v1,2026-12-03T17:36:31Z,0.5800," *   Crucially, 225 yards is a ""low bar"" for a ceiling projection, but a ""moderate bar"" for a floor. Most bookmakers set the line for QB Over/Under passing yards between 225.5 and 245.5. If the line is set around 230, the probability of going over is roughly 50%. Since this market explicitly asks for **225+**, it is slightly easier to hit than the standard 230.5 line.
+    *   If the standard line is 230.5, the probability of going over is ~50%. The probability of going over 225.5 is higher, likely in the range of 55-60%.
+
+Let's refine this.
+- Average NFL QB passing yards: ~215-225.
+- Starting QBs on competitive teams: ~230-250.
+- Caleb Williams is a starting QB on a team that is a competitive contender or at least a team with a viable passing game.
+- Therefore, his expected value is likely above 225.
+- If his expected value is ~235-240, the probability of exceeding 225 is significant. Using a normal distribution approximation with mean 235 and standard deviation ~40-50 (standard deviation for QB passing yards is high, often 40-60):
+    - Z-score for 225: (225 - 235) / 50 = -0.2.
+    - Probability of > -0.2 Z is ~58%.
+
+If his expected value is lower, say 225 (average), the probability is 50%.
+If his expected value is higher, say 240, the probability is ~65%.
+
+Given that the Bears' offense has been inconsistent but Williams is a dynamic talent, and 225 is a modest number, the probability leans towards the YES side. A reasonable estimate is slightly above 50%.
+
+PROBABILITY: 0.58"
+KXNFLFIRSTTD-26DEC07DALSEA-DALCLAMB88,groq,qwen/qwen3.8-27b,v1,2026-12-03T17:37:39Z,0.1100,"  Consider the distribution of first scores.
+    *   ~10-15% of games start with a defensive touchdown (safety, pick-six). This is 0 for Lamb.
+    *   ~40-50% of games start with an offensive Field Goal. This is 0 for Lamb.
+    *   ~35-40% of games start with an offensive Touchdown.
+    *   Within those offensive first TDs, what is the chance it's Lamb? He is a primary option, but ""first down"" scores are often rushes or quick passes to other players. If we assume the first TD has a 30% chance of being Lamb, then 0.4 * 0.3 = 12%.
+
+4.  **Market Context:**
+    *   On platforms like Kalshi or Polymarket, players trading on specific ""First"" markets for star players often price these fairly low, usually in the 5-15% range, because the ""first"" constraint halves or thirds the base scoring probability.
+    *   Given Lamb's quality, he is a strong candidate, but the variance of *which* play happens first is high.
+    *   A probability of 10% to 15% seems reasonable. 12% is a solid median estimate.
+
+Let's refine.
+*   P(Dallas scores first) ≈ 0.55 (Home edge)
+*   P(First score is TD | Offense scores first) ≈ 0.55 (Modern NFL, short field, deep threats)
+*   P(Scorer is Lamb | Offensive TD) ≈ 0.35 (He is the #1 or #2 option. Dist. shares TDs with others).
+*   0.55 * 0.55 * 0.35 ≈ 0.106.
+
+If Seattle scores first (which is possible), probability is 0.
+If Dallas scores first with a FG, probability is 0.
+
+So the calculation holds roughly around 10-12%. I will settle on 0.11.
+
+PROBABILITY: 0.11"
+KXHIGHPHIL-26DEC03-B59.5,groq,qwen/qwen3.8-27b,v1,2026-12-03T17:38:48Z,0.0400,"ure distributions often have heavier tails or skew during transitions. Also, ""The Weather Company"" data might round slightly differently. But statistically, a 2.4% chance seems too low if we consider that ""warm"" days (high 50s) happen roughly 20-25% of the time in early Dec in Philly. Wait, let's re-evaluate the ""Normal"".
+NOAA normals for Dec 3 in Philadelphia:
+Normal High: 51°F.
+Normal Low: 38°F.
+If Mean is 51 and SD is 7:
+$Z_{59} = (59-51)/7 = 1.14$.
+$Z_{60} = (60-51)/7 = 1.28$.
+$P(Z < 1.28) \approx 0.8997$.
+$P(Z < 1.14) \approx 0.8729$.
+Difference $\approx 0.0268$ or ~2.7%.
+
+If we assume a slightly wider SD of 8°F (common for daily high variability in transitional seasons):
+$Z_{59} = (59-51)/8 = 1.0$.
+$Z_{60} = (60-51)/8 = 1.125$.
+$P(Z < 1.125) \approx 0.8698$.
+$P(Z < 1.0) \approx 0.8413$.
+Difference $\approx 0.0285$ or ~2.9%.
+
+Is it possible the market interpretation includes 58.5-60.4? No, usually integer bins are exact or floor/round. The prompt says ""between 59-60"". This usually implies the integer range.
+
+Given the historical data from the last few years showing highs in the 30s-40s for this date, and the climatological mean being ~51°F, a high of 59-60°F is a distinctly warm event. The probability of falling into that specific 2-degree bin is likely around 2-5%.
+
+I will estimate it at 0.04 (4%) to account for non-normal distribution effects and the possibility of a warmer trend or specific weather pattern favoring mild conditions that might linger.
+
+PROBABILITY: 0.04"
