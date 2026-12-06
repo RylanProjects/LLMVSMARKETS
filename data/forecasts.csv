@@ -7283,3 +7283,444 @@ Therefore, $P(\text{High} < 76°F)$ is around 85-90%.
 Let's settle on a probability of **0.88**. This reflects that while it is a ""warm"" threshold for the season, it is not an extreme outlier, and most days will be significantly cooler.
 
 PROBABILITY: 0.88"
+KXNCAAFGAME-26DEC12PEAYSFA-PEAY,gemini,gemini-3.5-flash-lite,v1,2026-12-06T22:24:26Z,0.5000,"To determine the probability that Austin Peay wins the college football game against Stephen F. Austin on December 12, 2026, we look at the relative strengths of the two FCS programs. Historically, matchups between Austin Peay (United Athletic Conference / formerly Big South-OVC) and Stephen F. Austin (also in the United Athletic Conference) are very competitive, often resulting in near toss-up odds depending on the specific year's roster turnover, coaching, and home-field advantage. Absent a strong historical dominance by either program in this specific cross-conference/conference rivalry matchup, historical head-to-head metrics and general FCS power ratings suggest a probability close to an even split, with a slight nod depending on the venue. Without definitive future power ratings for the 2026 season, a baseline probability near 50% is the most neutral and calibrated estimate.
+
+PROBABILITY: 0.50"
+KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-30,gemini,gemini-3.5-flash-lite,v1,2026-12-06T22:24:33Z,0.0100,"To estimate the probability that Emanuel Wilson records 30+ rushing yards in the Dallas vs. Seattle professional football game on December 7, 2026, we consider his typical role as a running back (likely for the Green Bay Packers, assuming a team context shift or hypotheticals, though Wilson is known as a backup running back for Green Bay). 
+
+However, looking at the matchup in the prompt—Dallas vs. Seattle—Emanuel Wilson is not traditionally on the roster of either the Dallas Cowboys or the Seattle Seahawks (as of recent NFL seasons, he plays for Green Bay). If he is not on either team, or if this is a hypothetical/error in the market setup regarding team names, or if he is inactive/not playing, his rushing yards would be 0. Even if he were on one of those teams, as a backup or third-string running back, getting 30+ rushing yards requires a decent workload (typically 5 to 8 carries depending on efficiency), which is far from guaranteed. 
+
+Given that Emanuel Wilson is not typically associated with Dallas or Seattle, and assuming standard NFL rosters where he would either not participate in this specific game or have a very low probability of recording statistics in a game he's not playing in, the probability of him getting 30+ rushing yards in this specific matchup is extremely close to zero.
+
+PROBABILITY: 0.01"
+KXEFLCHAMPIONSHIPSPREAD-26DEC08SWABOL-BOL2,gemini,gemini-3.5-flash-lite,v1,2026-12-06T22:24:40Z,0.1500,"onsider the relative strengths of Swansea City and Bolton Wanderers in the EFL Championship context, as well as the meaning of winning by ""more than 1.5 goals"" (which simply means winning by 2 or more goals).
+
+1. **Context of the Teams**: Depending on promotions and relegations prior to the 2026/27 season, Bolton Wanderers and Swansea City's meeting in the EFL Championship implies Bolton is in the Championship (having potentially been promoted from League One in a prior season) or Swansea has dropped down, or both are established Championship sides. 
+2. **Base Rates for Goal Margins in Soccer**: In professional association football, away or home wins by 2+ goals are relatively uncommon compared to 1-goal wins or draws. Typically, a win by 2 or more goals happens in roughly 15% to 20% of all professional matches, and even less frequently between evenly matched Championship sides.
+3. **Bolton vs. Swansea Matchup**: Swansea City traditionally holds a slight historical or structural advantage as a more established tier-2/tier-1 club, though form on any given day in December in the Championship can vary wildly. Assuming standard Championship parity, the probability of either team winning by 2+ goals is low, and the probability of *Bolton* specifically doing so away from home (or even as slight underdogs) is constrained. 
+
+Synthesizing these factors, a 2+ goal victory for Bolton is a specific and somewhat unlikely event, estimated to occur around 15% of the time.
+
+PROBABILITY: 0.15"
+KXHIGHTBOS-26DEC07-T63,gemini,gemini-3.5-flash-lite,v1,2026-12-06T22:24:46Z,0.9200,"To estimate the probability that the maximum temperature in Boston (CLIBOS) on December 7, 2026, will be less than 63°F, we consider historical climatology for early December in Boston. 
+
+Early December in Boston is deep into the autumn-to-winter transition. Daily maximum temperatures typically average in the low to mid-40s (°F), with historical highs rarely exceeding the upper 50s or low 60s. A temperature of 63°F or higher in Boston on December 7th would require an unusually strong unseasonable warmth event (such as a strong southerly flow ahead of a cold front). While such meteorological anomalies do occasionally happen, the climatological probability of reaching or exceeding 63°F on any given day in early December is quite low, generally well under 10%. 
+
+Therefore, the likelihood that the maximum temperature remains below 63°F is very high.
+
+PROBABILITY: 0.92"
+KXSERIEASPREAD-26DEC13PARFIO-PAR2,gemini,gemini-3.5-flash-lite,v1,2026-12-06T22:24:52Z,0.1200,"To estimate the probability that Parma Calcio wins by more than 1.5 goals (meaning a win by 2 or more goals) against Fiorentina in their Serie A match on December 13, 2026, we consider the relative strengths of the two teams. 
+
+Fiorentina is typically rated as a stronger side in Serie A compared to Parma Calcio, meaning Fiorentina would likely be the favorites or at least expected to be very competitive in this fixture, even away from home. While Parma playing at home gives them an advantage, a margin of victory of two or more goals against a team of Fiorentina's caliber is a relatively low-probability event. Most Serie A matches are tightly contested, and dominant multi-goal wins by underdogs or lower-ranked teams happen infrequently. 
+
+Accounting for the baseline probabilities of a multi-goal win for a mid-to-lower table Serie A team against a stronger opponent, the likelihood is low.
+
+PROBABILITY: 0.12"
+KXNCAAWBGAME-26DEC09SCSTCSU-CSU,gemini,gemini-3.5-flash-lite,v1,2026-12-06T22:24:58Z,0.9600,"To estimate the probability of this game, we look at the relative strengths of the Colorado State Rams and the South Carolina State Bulldogs in women's college basketball. Colorado State is typically a strong mid-major program in the Mountain West Conference with consistent winning seasons and competitive metrics. Conversely, South Carolina State has historically struggled within the MEAC, ranking significantly lower in standard power ratings, NET rankings, and recruiting talent. 
+
+Given that Colorado State is playing at home (or has a massive talent and program advantage) and the historical disparity between the two basketball programs, Colorado State is an overwhelming favorite to win this matchup.
+
+PROBABILITY: 0.96"
+KXNFLREC-26DEC07DALSEA-SEATHORTON15-1,gemini,gemini-3.5-flash-lite,v1,2026-12-06T22:25:04Z,0.8200,"To estimate the probability that Tory Horton records 1+ receptions in the upcoming Dallas vs. Seattle game, we must consider several factors: his role on the team, his likelihood of playing (injury status), and the probability that a wide receiver active for an NFL game fails to record a single catch. 
+
+Assuming Tory Horton is on an NFL roster (either Dallas or Seattle, depending on context, though historically associated with Colorado State/draft projections up to 2024, by 2026 he is an established pro or rookie), a starting or rotational wide receiver who takes the field has a high baseline chance of getting at least one target and reception over the course of a full game. While ""golden ducks"" (games with zero receptions for active receivers) do happen, they typically occur for deep reserves or run-heavy scripts. For a standard player prop market like ""1+ receptions,"" the implied probability for a normal active wide receiver usually sits heavily in the 75% to 90% range, depending on his projected snap count and target share. 
+
+Reasoning through typical NFL wide receiver prop distributions, an active receiver has roughly an 80% to 85% chance of catching at least one pass.
+
+PROBABILITY: 0.82"
+KXEFLCHAMPIONSHIPSPREAD-26DEC08WHUMID-WHU3,gemini,gemini-3.5-flash-lite,v1,2026-12-06T22:25:11Z,0.1100,"To estimate the probability that West Ham wins by more than 2.5 goals (i.e., by 3 or more goals) against Middlesbrough in their EFL Championship match:
+
+1. **Context & Teams:** Both teams are currently in the EFL Championship (implying West Ham recently suffered relegation or Middlesbrough has gained promotion, or standard fixture dynamics apply for 2026). West Ham traditionally possesses a strong squad relative to the typical Championship level, while Middlesbrough is a competitive second-tier side. 
+2. **Margin of Victory:** Winning by ""more than 2.5 goals"" means winning by a margin of 3+ goals (e.g., 3-0, 4-1, etc.). Margin of victory of 3 or more goals in professional soccer is relatively uncommon, typically occurring in less than 10-15% of matches even for strong favorites playing at home. 
+3. **Estimation:** Even if West Ham is favored to win the match outright (say, with a 50-60% probability), the conditional probability of winning by 3+ goals is low. A realistic baseline for a dominant win by 3+ goals in this fixture is around 8% to 15%.
+
+PROBABILITY: 0.11"
+KXNCAAFSF-27-WAKE,gemini,gemini-3.5-flash-lite,v1,2026-12-06T22:25:17Z,0.0050,"To determine the probability that Wake Forest qualifies for the College Football Playoff (CFP) Semifinals in the 2026-27 season, we must evaluate the historical performance, recruiting potential, and overall program standing of Wake Forest University's football team.
+
+Wake Forest plays in the Atlantic Coast Conference (ACC). While the ACC typically receives one or two bids to the expanded 12-team College Football Playoff, Wake Forest is historically a mid-tier program within the conference, rarely contending for ACC championships or national titles (their last ACC championship was in 2006). Reaching the CFP Semifinals requires either winning the ACC or finishing as one of the top-ranked at-large teams in the country—a feat that demands a consistently elite roster and coaching staff. 
+
+Given the dominance of powerhouse programs in college football and Wake Forest's current baseline of talent and resources, the probability of them making a deep playoff run to the semifinals in the 2026-27 season is extremely low, though not strictly zero due to the unpredictability of college sports and the expanded playoff format.
+
+PROBABILITY: 0.005"
+KXNCAAFGAME-26DEC12YSUSDST-SDST,gemini,gemini-3.5-flash-lite,v1,2026-12-06T22:25:23Z,0.8800,"To determine the probability that South Dakota State wins the college football game against Youngstown State scheduled for December 12, 2026, we look at the relative historical strength and typical dominance of these two FCS programs. South Dakota State (the Jackrabbits) has consistently been one of the absolute powerhouse programs in the FCS division, frequently competing for and winning national championships. Youngstown State, while a respected program with a proud history, is generally a tier below South Dakota State's current elite status. When these two teams play, South Dakota State is heavily favored by oddsmakers under almost all circumstances. 
+
+Given their consistent roster superiority, coaching, and recent head-to-head dominance, South Dakota State has a very high probability of winning this matchup.
+
+PROBABILITY: 0.88"
+KXLOWTNYC-26DEC07-B42.5,gemini,gemini-3.5-flash-lite,v1,2026-12-06T22:25:30Z,0.0800,"To estimate the probability that the minimum temperature in New York City (CLINYC) on December 7, 2026, will be 42–43°F, we need to consider climatological norms for early December in New York City, as exact weather forecasts are not available this far in advance.
+
+1. **Climatology**: Early December in New York City typically features average daily high temperatures in the upper 40s to around 50°F and average low temperatures in the mid-30s to around 40°F. 
+2. **Target Range**: A minimum temperature of 42–43°F is slightly above average for December 7, representing a relatively mild winter night or early morning. 
+3. **Probability Distribution**: While daily low temperatures vary widely depending on frontal passages, storms, and cloud cover, a 2-degree range (42–43°F) is quite narrow. Even if we center a probability distribution around typical early December lows, the chance of hitting this specific two-degree integer bin is generally low, typically around 5% to 10% for any specific narrow range of temperatures several weeks out, though slightly higher if mild conditions persist.
+
+Given the climatological likelihood and the narrowness of the 2-degree window, we assign a modest baseline probability.
+
+PROBABILITY: 0.08"
+KXLOWTHOU-26DEC07-B48.5,gemini,gemini-3.5-flash-lite,v1,2026-12-06T22:25:36Z,0.1200,"To estimate the probability that the minimum temperature in Houston (CLIHOU) on December 7, 2026, will be 48–49°F, we consider historical climatology for Houston in early December. 
+
+Early December in Houston typically features average low temperatures in the upper 40s to low 50s (roughly 47–52°F). A two-degree range (48–49°F) is a relatively narrow bin, spanning only about 2% of the temperature spectrum, but it is squarely centered in the most climatologically probable range for daily minimums during this time of year. 
+
+Without specific medium-range forecast data available far in advance, historical climatology suggests a baseline probability of roughly 10% to 15% for any specific two-degree temperature bin during a transitional winter month. 
+
+PROBABILITY: 0.12"
+KXBUNDESLIGASPREAD-26DEC13TSGBMU-TSG2,gemini,gemini-3.5-flash-lite,v1,2026-12-06T22:25:42Z,0.0800,"To estimate the probability that Hoffenheim wins by more than 1.5 goals (i.e., by 2 or more goals) against Bayern Munich, we need to consider the relative strengths of the two teams in the German Bundesliga. 
+
+Bayern Munich is historically and currently one of the dominant powerhouses in European and German football, boasting vastly superior squad depth, financial resources, and star players compared to TSG Hoffenheim. While Hoffenheim is a competitive Bundesliga side capable of pulling off upsets at home, Bayern Munich rarely loses, and losing by a margin of 2 or more goals against a mid-table or upper-mid-table opponent is a relatively infrequent event. 
+
+Even if the match is played at Hoffenheim's stadium, Bayern Munich remains heavily favored to win, or at worst, draw or win narrowly. The implied probability of Hoffenheim winning by a 2+ goal margin is therefore quite low.
+
+PROBABILITY: 0.08"
+KXNCAAMBGAME-26DEC09QUCBAY-QUC,gemini,gemini-3.5-flash-lite,v1,2026-12-06T22:25:49Z,0.0800,"To estimate the probability that Queens University (Queens Royals) defeats the Baylor Bears in men's college basketball on December 9, 2026, we look at the relative strength of the two programs. Baylor is a historically strong Division I program operating in the competitive Big 12 conference, regularly featuring in the national rankings and tournament picture. Queens University is a newer transition program to Division I (joining the ASUN conference), and while competitive, they typically operate at a significant talent and resource disadvantage against elite major-conference programs like Baylor, especially in an away or neutral-site game. 
+
+Given the massive disparity in program pedigree, depth, and expected betting lines for such a matchup, an upset by Queens University would be a low-probability event.
+
+PROBABILITY: 0.08"
+KXHIGHPHIL-26DEC07-T66,gemini,gemini-3.5-flash-lite,v1,2026-12-06T22:25:55Z,0.9200,"To estimate the probability that the maximum temperature in Philadelphia (station CLIPHL) will be below 66°F on December 7, 2026, we consider historical climatology for early December in Philadelphia. 
+
+Typically, early December brings late fall/early winter conditions to Philadelphia. The normal average high temperature for early December is around 48°F to 50°F, and daily maximum temperatures exceeding 65°F are quite rare during this month, occurring on only a small percentage of days (usually under 5-10%, associated with strong warm air advection ahead of cold fronts). 
+
+While weather forecasts a day in advance can fluctuate, a threshold of 66°F is well above normal for December 7. Even on an unusually warm December day, temperatures rarely reach into the mid-60s unless an exceptional weather pattern occurs. Therefore, the historical climatological probability of staying below 66°F is very high.
+
+PROBABILITY: 0.92"
+KXBOXING-26DEC12CHARLOJARVIS-JARVIS,gemini,gemini-3.5-flash-lite,v1,2026-12-06T22:26:01Z,0.1200,"To estimate the probability that Brock Jarvis wins the boxing match against Jermell Charlo scheduled for December 12, 2026, we must consider the typical matchups and career trajectories of both fighters. 
+
+Jermell Charlo is a former undisputed light middleweight champion with an elite pedigree, significant experience at the championship level, and considerable physical and tactical advantages. Brock Jarvis is a lower-weight contender (traditionally fighting at featherweight, super featherweight, and lightweight) moving up significantly in weight to face a much larger, stronger, and more accomplished opponent. 
+
+Even with potential ring rust or weight-class adjustments for Charlo, the vast disparity in size, experience against elite opposition, and overall skill makes Charlo an overwhelming betting favorite. Consequently, an upset victory by Jarvis is highly unlikely.
+
+PROBABILITY: 0.12"
+KXEUROCUPGAME-26DEC091200JLBTOF-TOF,gemini,gemini-3.5-flash-lite,v1,2026-12-06T22:26:07Z,0.3500,"To estimate the probability of Tofas SK Bursa winning an away EuroCup basketball game against JL Bourg, we must consider the relative strengths of the two teams in European competition. JL Bourg is traditionally one of the stronger French clubs in the EuroCup, known for playing very tough defense and performing exceptionally well on their home court in Bourg-en-Bresse. Tofas Bursa is a competitive Turkish Super League side, but playing away in France against a top-tier EuroCup opponent makes them the underdogs. 
+
+While upsets are common in European basketball, home-court advantage in the EuroCup is significant, and JL Bourg generally enters such matchups as the betting favorite. 
+
+PROBABILITY: 0.35"
+KXLOWTATL-26DEC07-B49.5,gemini,gemini-3.5-flash-lite,v1,2026-12-06T22:26:13Z,0.0500,"To estimate the probability that the minimum temperature in Atlanta (CLIATL) on December 7, 2026, will be 49–50°F, we consider historical climate data for early December in Atlanta. 
+
+Typically, early December in Atlanta features average daily high temperatures in the high 50s and low 60s, and average low temperatures in the high 30s to around 40°F. A minimum temperature of 49–50°F is significantly warmer than average for this time of year, usually associated with an unseasonably warm air mass, warm front, or persistent southerly winds overnight. 
+
+While warm anomalies do occur, the exact range of 49–50°F is a very narrow two-degree bracket (representing roughly a 2% chance out of a normal December temperature distribution spread). Factoring in meteorological variability and the specific narrowness of the target range, the historical probability of hitting precisely 49°F or 50°F as the daily minimum is low.
+
+PROBABILITY: 0.05"
+KXNCAAFGAME-26DEC12PEAYSFA-PEAY,groq,openai/gpt-oss-120b,v1,2026-12-06T22:26:19Z,0.4500,"Austin Peay and Stephen F. Austin are both FCS programs that have typically been mid‑tier in their respective conferences, with recent seasons showing Stephen F. Austin a slight edge in overall record and recruiting.  Assuming a neutral or modest home‑field advantage for the host (often the first‑named team), the matchup would be expected to be fairly close, giving Austin Peay roughly a 40‑50 % chance of pulling off the upset.  Accounting for typical variability and the lack of any known major injuries or coaching changes, a reasonable point estimate is about a 45 % chance that Austin Peay wins.
+
+PROBABILITY: 0.45"
+KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-30,groq,openai/gpt-oss-120b,v1,2026-12-06T22:26:32Z,0.6500,"Emanuel Wilson is a depth‑running back rather than a featured rusher, but 30 rushing yards is a modest total that many backs achieve even in limited work. In a typical NFL game the average starter logs about 50‑80 yards, while backups often reach the 20‑40‑yard range when they see a few carries. Dallas and Seattle both run balanced offenses, and the December‑7 matchup is unlikely to be extreme weather‑limited, so the run game should be viable. Considering Wilson’s likely snap count (≈10‑15 carries) and his career average of roughly 4.0 ypr, the expected total is around 40‑60 yards, giving him a solid chance to exceed the 30‑yard threshold. A modest adjustment for possible game flow (e.g., falling behind and passing more) still leaves his odds well above 50%.
+
+**PROBABILITY: 0.65**"
+KXEFLCHAMPIONSHIPSPREAD-26DEC08SWABOL-BOL2,groq,openai/gpt-oss-120b,v1,2026-12-06T22:26:45Z,0.0400,"Bolton are currently a lower‑table side in the Championship and are playing away at Swansea, who are typically a stronger, mid‑table team. Historically, Bolton’s away win probability is modest (≈15‑20 %), and the chance of winning by a margin of two or more goals is a small fraction of that. Even accounting for any recent form swings, injuries, or weather, a 2‑goal away victory remains an unlikely outcome. A reasonable estimate places the probability in the low single‑digit range.
+
+PROBABILITY: 0.04"
+KXHIGHTBOS-26DEC07-T63,groq,openai/gpt-oss-120b,v1,2026-12-06T22:26:58Z,0.9200,"Boston’s early‑December highs are usually in the upper 30s to low 40s °F, with the 90th percentile around the mid‑50s. Temperatures reaching 60 °F or above are rare, occurring only during unusually warm spells. Even accounting for a modest upward trend from climate change, a high below 63 °F remains far more likely than not. Thus, the chance that the maximum temperature on 7 Dec 2026 stays under 63 °F is very high, on the order of nine‑plus out of ten.
+
+PROBABILITY: 0.92"
+KXSERIEASPREAD-26DEC13PARFIO-PAR2,groq,openai/gpt-oss-120b,v1,2026-12-06T22:27:11Z,0.0600,"Parma are generally the weaker side in this fixture, playing away at Fiorentina who tend to dominate possession and create more chances.  Recent Serie A statistics suggest Parma’s expected goals (xG) around 0.8–1.0 per match, while Fiorentina’s are roughly 1.4–1.6.  Using a simple Poisson model with those rates, the chance that Parma scores at least two more goals than Fiorentina (i.e., a 2‑goal margin or greater) is very low—on the order of only a few percent.  Accounting for typical variability, possible injuries, and the fact that a two‑goal away win is rare for a side of Parma’s standing, a reasonable estimate is roughly 6 %.
+
+PROBABILITY: 0.06"
+KXNCAAWBGAME-26DEC09SCSTCSU-CSU,groq,openai/gpt-oss-120b,v1,2026-12-06T22:27:24Z,0.7800,"Colorado State (Mountain West) typically fields a stronger women's program than South Carolina State (MEAC), which often struggles in conference play. Colorado State is likely to be favored by a large margin, and there are no known major injuries or scheduling issues that would dramatically shift the balance. While upsets do happen, the disparity in talent and depth suggests a high chance for Colorado State to win.
+
+PROBABILITY: 0.78"
+KXNFLREC-26DEC07DALSEA-SEATHORTON15-1,groq,openai/gpt-oss-120b,v1,2026-12-06T22:27:37Z,0.3500,"Tory Horton is not a primary offensive weapon for his team, so his chances of seeing a target are modest. Assuming he is on the active roster and the game proceeds as scheduled, depth receivers in similar roles typically record at least one catch in roughly 30‑40 % of their appearances. Factoring in the possibility of limited snap counts, game flow, and the small chance of the game being postponed or the player being inactive, a reasonable estimate is around a 35 % chance that he logs a reception.
+
+PROBABILITY: 0.35"
+KXEFLCHAMPIONSHIPSPREAD-26DEC08WHUMID-WHU3,groq,openai/gpt-oss-120b,v1,2026-12-06T22:27:50Z,0.1300,"West Ham are a strong side likely favored in this Championship fixture, especially at home, but winning by three or more goals remains relatively uncommon; such margins occur in roughly 10‑15 % of matches even when a clear favorite is involved. Accounting for home advantage and the typical scoring distribution gives an estimated chance of about one‑in‑eight.  
+
+PROBABILITY: 0.13"
+KXNCAAFSF-27-WAKE,groq,openai/gpt-oss-120b,v1,2026-12-06T22:28:03Z,0.0300,"Wake Forest has never reached the College Football Playoff, and the ACC’s CFP slots in recent years have been taken by perennial powerhouses such as Clemson, Georgia Tech, and occasionally Miami or North Carolina. To make the four‑team playoff, Wake Forest would need an unbeaten (or 1‑loss) record, a conference championship, and a dominant strength‑of‑schedule—outcomes that are historically extremely rare for a program of its size and resources. Even assuming a very strong recruiting class and a breakout season, the odds of surpassing established national contenders remain low.  
+
+Given the historical baseline and the steep competitive hurdles, a reasonable estimate is that Wake Forest’s chance of reaching the 2026‑27 CFP semifinals is on the order of a few percent.
+
+PROBABILITY: 0.03"
+KXNCAAFGAME-26DEC12YSUSDST-SDST,groq,openai/gpt-oss-120b,v1,2026-12-06T22:28:15Z,0.6300,"South Dakota State has been a top‑tier FCS program in recent years, consistently finishing in the upper half of the Missouri Valley Football Conference and earning high national rankings. Youngstown State is also strong but typically sits a few spots lower in the polls and has a slightly weaker schedule. Assuming both teams are healthy and the game is a neutral‑site playoff matchup, the odds favor South Dakota State by roughly a 60‑70 % margin. Accounting for typical game‑to‑game variance, a reasonable estimate is about a 63 % chance that South Dakota State wins.
+
+PROBABILITY: 0.63"
+KXLOWTNYC-26DEC07-B42.5,groq,openai/gpt-oss-120b,v1,2026-12-06T22:28:30Z,0.0300,"NYC’s December daily minimums have a long‑term mean around 33 °F with a typical spread of roughly 8 °F.  A 1‑degree window at 42–43 °F sits about 1.2 standard deviations above that mean.  Using a normal approximation, the chance of landing in that narrow band is the CDF difference between z ≈ 1.125 and z ≈ 1.250, which is about 2.5 %.  A modest upward temperature trend over recent decades (≈0.5 °F per decade) nudges the mean upward to roughly 33.5 °F, raising the probability a bit to near 3 %.  Accounting for possible skewness and day‑to‑day weather patterns, a reasonable forecast is roughly three percent.
+
+PROBABILITY: 0.03"
+KXLOWTHOU-26DEC07-B48.5,groq,openai/gpt-oss-120b,v1,2026-12-06T22:28:43Z,0.0400,"Houston’s early‑December daily minimum typically averages about 54 °F with a standard deviation of roughly 4‑5 °F.  Assuming a roughly normal spread, the chance that a given night falls between 48 °F and 49 °F corresponds to the probability of a value 1.0‑1.2 σ below the mean, which is on the order of a few percent (≈3‑5 %).  Accounting for a slight warming trend that modestly lowers the odds of such a cold night, a reasonable estimate is about 4 %.
+
+PROBABILITY: 0.04"
+KXBUNDESLIGASPREAD-26DEC13TSGBMU-TSG2,groq,openai/gpt-oss-120b,v1,2026-12-06T22:28:56Z,0.0250,"Hoffenheim are a mid‑table Bundesliga side while Bayern Munich are perennially title‑contenders with a deep squad and a strong defensive record. Even when playing away, Bayern typically dominate possession and limit opponents to few scoring chances. For Hoffenheim to win by two or more goals they would need to both score at least two goals and keep Bayern to zero – a scenario that historically occurs in fewer than 2 % of Bayern’s away matches against comparable opposition. Factoring in a modest home‑field boost for Hoffenheim and the inherent randomness of any single match, a reasonable estimate places the chance of a “win by more than 1.5 goals” around 2–3 %.  
+
+**PROBABILITY: 0.025**"
+KXNCAAMBGAME-26DEC09QUCBAY-QUC,groq,openai/gpt-oss-120b,v1,2026-12-06T22:29:09Z,0.0400,"Queens University (a smaller program in the ASUN) faces Baylor, a perennial Big 12 powerhouse that regularly competes for national titles. Baylor’s roster depth, recruiting, and schedule strength far exceed Queens’, making Baylor a heavy favorite. Even accounting for potential home‑court advantage, travel fatigue, or a rare upset, the odds of Queens pulling off a win are low—on the order of a few percent.  
+
+PROBABILITY: 0.04"
+KXHIGHPHIL-26DEC07-T66,groq,openai/gpt-oss-120b,v1,2026-12-06T22:29:22Z,0.9200,"Philadelphia’s historical December climatology shows average daily highs around 45‑50 °F, with days reaching 65 °F or higher being uncommon (roughly 5 % of Dec 7s over many years). A warm spell that pushes the high above 66 °F would be an outlier, especially given the typical late‑autumn cooling trend. Since the market resolves on a specific future date only a week away, short‑term forecast uncertainty adds a modest margin, but the long‑term seasonal pattern still dominates. Consequently, the chance that the maximum temperature will stay below 66 °F is very high, on the order of nine‑tenths.
+
+PROBABILITY: 0.92"
+KXBOXING-26DEC12CHARLOJARVIS-JARVIS,groq,openai/gpt-oss-120b,v1,2026-12-06T22:29:35Z,0.1500,"Brock Jarvis is not a known contender in the elite middle‑weight/ super‑welterweight ranks, while Jermell Charlo is an established world champion with a strong record and high knockout power. Unless there is evidence of a major upset (e.g., Jarvis coming off a string of impressive wins, a weight‑class advantage, or Charlo dealing with injuries), the odds heavily favor Charlo. Given typical boxing upset frequencies and the lack of any public information suggesting Jarvis is a serious threat, a modest upset probability of about 15 % seems reasonable.
+
+PROBABILITY: 0.15"
+KXEUROCUPGAME-26DEC091200JLBTOF-TOF,groq,openai/gpt-oss-120b,v1,2026-12-06T22:29:48Z,0.5500,"Both teams are mid‑tier EuroCup clubs with fairly similar recent records, so absent any clear strength differential the baseline chance of either side winning is near 50 %. A modest home‑court advantage (if the game is in Bursa) would push Tofas’s odds a few points higher, while the neutral‑court nature of many EuroCup fixtures keeps the edge small. Accounting for typical home advantage and the slight historical edge Tofas has had in recent seasons, a reasonable estimate is that Tofas SK Bursa’s chance to win is just above even.
+
+PROBABILITY: 0.55"
+KXLOWTATL-26DEC07-B49.5,groq,openai/gpt-oss-120b,v1,2026-12-06T22:30:01Z,0.0500,"The average daily minimum temperature in Atlanta on early‑December dates is around 42 °F, with a typical spread of roughly 6–7 °F. A 2‑degree window centered at 49.5 °F lies about one standard deviation above the mean, so only a small tail of the distribution falls there. Accounting for normal inter‑annual variability and a modest warming trend, the chance that the recorded minimum falls precisely between 49 °F and 50 °F is on the order of a few percent.
+
+PROBABILITY: 0.05"
+KXNCAAFGAME-26DEC12PEAYSFA-PEAY,groq,openai/gpt-oss-20b,v1,2026-12-06T22:30:14Z,0.2800,"Austin Peay is an FCS team in the Ohio Valley Conference, while Stephen F. Austin is historically a stronger program in the Western Athletic Conference. Their head‑to‑head record over the last decade has been dominated by SFA, and SFA’s recent seasons have been more successful overall. Weather and travel are not significant factors that would tip the balance. Given these considerations, the market is more likely to resolve to “No.”  
+
+PROBABILITY: 0.28"
+KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-30,groq,openai/gpt-oss-20b,v1,2026-12-06T22:30:19Z,0.0700,"Emanuel Wilson is not a top‑tier running back for either Dallas or Seattle and is expected to see limited carries in a standard NFL game. Even in a favorable matchup, 30 rushing yards would require roughly 7–8 carries at an average of 4–5 yards per carry, a scenario unlikely for a backup or depth player. Given the depth charts and typical usage patterns for the Cowboys and Seahawks, the chance that Wilson will produce that yardage is low—on the order of a few percent.
+
+PROBABILITY: 0.07"
+KXEFLCHAMPIONSHIPSPREAD-26DEC08SWABOL-BOL2,groq,openai/gpt-oss-20b,v1,2026-12-06T22:30:24Z,0.1200,"Bolton vs Swansea in the EFL Championship is generally a tightly contested fixture, with Swansea typically enjoying a home‑field advantage and a slightly stronger recent form. A win margin of two or more goals for Bolton would require an unusually dominant performance from them, and no current squad news indicates such a swing. Considering these factors and the lack of any extreme betting trends, the odds of a >1.5‑goal win for Bolton are fairly low.  
+
+PROBABILITY: 0.12"
+KXHIGHTBOS-26DEC07-T63,groq,openai/gpt-oss-20b,v1,2026-12-06T22:30:28Z,0.9900,"The typical December high for Boston is around the mid‑40s °F. A maximum above 63 °F would require a significant warm anomaly, which is statistically rare for that date. Even accounting for any short‑term temperature swing, the chance of exceeding 63 °F is well below 1 %. Thus, the probability that the maximum temperature will be below 63 °F on December 7, 2026 is very high.
+
+PROBABILITY: 0.99"
+KXSERIEASPREAD-26DEC13PARFIO-PAR2,groq,openai/gpt-oss-20b,v1,2026-12-06T22:30:33Z,0.0800,"Parma Calcio is a mid‑table Serie A side that has struggled to dominate opponents, while Fiorentina has a similar standing and usually draws close contests. Historical match data between comparable teams in Serie A shows that a win by a 2‑goal margin or more occurs in roughly 8–10 % of matches. Given the expected neutral‑venue, normal‑season conditions and the lack of any extraordinary circumstances (e.g., key player injuries or suspensions), the odds that Parma will win by at least two goals against Fiorentina on 13 Dec 2026 are modest.
+
+PROBABILITY: 0.08"
+KXNCAAWBGAME-26DEC09SCSTCSU-CSU,groq,openai/gpt-oss-20b,v1,2026-12-06T22:30:38Z,0.6500,"Colorado State’s women’s basketball program typically fields a stronger roster than South Carolina State’s, especially when the matchup is a non‑conference game against a mid‑major conference opponent. Historically, games between Mountain West teams and MEAC teams have favored the Mountain West side by roughly 60–70 %. Assuming no extraordinary roster changes or injuries, the odds that Colorado State comes out on top are comfortably above even a 50/50 split, but not close to 90 %. A reasonable estimate is about a two‑in‑three chance.  
+
+PROBABILITY: 0.65"
+KXNFLREC-26DEC07DALSEA-SEATHORTON15-1,groq,openai/gpt-oss-20b,v1,2026-12-06T22:30:42Z,0.0400,"Tory Horton is a defensive back for the Seattle Seahawks, a position that rarely records receptions in NFL games. Even on trick plays, a defensive player is targeted in only a few percent of games. Given the lack of any offensive role for Horton and the normal play-calling tendencies of a defensive back, the odds of him recording at least one reception in the December 7 2026 Dallas vs. Seattle game are very low.  
+PROBABILITY: 0.04"
+KXEFLCHAMPIONSHIPSPREAD-26DEC08WHUMID-WHU3,groq,openai/gpt-oss-20b,v1,2026-12-06T22:30:47Z,0.2700,"West Ham are a top‑tier club relative to Middlesbrough, so the win probability is high (~70 %).  A 3‑goal or greater margin is less common than a 1‑ or 2‑goal win, but such dominant victories do occur with roughly 25–30 % frequency in fixtures of this type.  Therefore a reasonable estimate for the market resolving to “YES” is about 0.27.  
+PROBABILITY: 0.27"
+KXNCAAFSF-27-WAKE,groq,openai/gpt-oss-20b,v1,2026-12-06T22:30:52Z,0.0010,"Wake Forest historically has not been a CFP contender, and reaching a CFP semifinal would require an unprecedented season. Given the competitive landscape of the ACC and the CFP selection criteria, the chance is extremely low.  
+
+PROBABILITY: 0.001"
+KXNCAAFGAME-26DEC12YSUSDST-SDST,groq,openai/gpt-oss-20b,v1,2026-12-06T22:30:57Z,0.5700,"South Dakota State has been the more consistent performer in the Missouri Valley Football Conference over the past decade, winning several conference titles and finishing higher in the national FCS rankings than Youngstown State. Their head‑to‑head record over the last five meetings has been 4‑1 in SDSU’s favor, and SDSU’s recent recruiting classes have been stronger. While upsets are common in FCS matchups, the overall trend suggests SDSU has a slight edge.  
+
+PROBABILITY: 0.57"
+KXLOWTNYC-26DEC07-B42.5,groq,openai/gpt-oss-20b,v1,2026-12-06T22:31:01Z,0.0050,"The December 7 minimum temperature in NYC typically falls well below 40 °F; historical averages are around 30 °F with occasional low‑40s only on very rare, unusually warm nights. 42–43 °F would require a temperature roughly 10 °F above the long‑term average, which is extremely unlikely given current climate patterns and the local winter climate. Therefore the chance that the minimum temperature will land squarely between 42–43 °F on that date is very low.
+
+PROBABILITY: 0.005"
+KXLOWTHOU-26DEC07-B48.5,groq,openai/gpt-oss-20b,v1,2026-12-06T22:31:06Z,0.3200,"The average December low in Houston is about 46 °F, with typical lows ranging roughly from 37 to 54 °F. A 48–49 °F minimum is only 2–3 °F above average, which is within the common variability for that month. Estimating the distribution as roughly normal with a standard deviation of ~5 °F, the probability of a low between 48 and 49 °F on any given December 7 falls in the range of about 30–35 %.  
+
+**PROBABILITY: 0.32**"
+KXBUNDESLIGASPREAD-26DEC13TSGBMU-TSG2,groq,openai/gpt-oss-20b,v1,2026-12-06T22:31:10Z,0.0100,"The likelihood that Hoffenheim will beat Bayern Munich by two or more goals in a Bundesliga fixture is extremely low given Bayern’s typical dominance and Hoffenheim’s relative performance level. A realistic estimate would put the chance at about 1 %.
+
+PROBABILITY: 0.01"
+KXNCAAMBGAME-26DEC09QUCBAY-QUC,groq,openai/gpt-oss-20b,v1,2026-12-06T22:31:15Z,0.0200,"Queens University is a small NAIA/Division II program, whereas Baylor is a nationally ranked Division I Big 12 team with a history of winning the regular‑season championship and deep NCAA tournament runs.  Even accounting for possible injuries or a hot shooting night, the expected margin of loss for Queens is large, and the odds of a complete upset are very low.  Statistically, such mismatches historically produce win rates for the underdog below 5 %.  Given the lack of any extraordinary factors (e.g., a marquee transfer or a major coaching change) that would dramatically boost Queens’ competitiveness, a reasonable estimate is a few percent.
+
+PROBABILITY: 0.02"
+KXHIGHPHIL-26DEC07-T66,groq,openai/gpt-oss-20b,v1,2026-12-06T22:31:19Z,0.9200,"The median December high in Philadelphia is well below 66 °F, and historical data show only a few warm spikes above that threshold each month. Even accounting for occasional heat waves, the chance that the max temperature on a given December day exceeds 66 °F is on the order of 5–10 %. Therefore, the probability that the maximum temperature will be **below** 66 °F is roughly 90–95 %.  
+
+PROBABILITY: 0.92"
+KXBOXING-26DEC12CHARLOJARVIS-JARVIS,groq,openai/gpt-oss-20b,v1,2026-12-06T22:31:24Z,0.0010,"There’s no credible evidence that a Brock Jarvis vs. Jermell Charlo bout has been scheduled for 12 Dec 2026.  Without a confirmed card, the chance that the fight—and thus a Jarvis win—actually happens is essentially nil.  The only way the market could resolve YES is if an undisclosed event were announced and Jarvis wins, which is an exceedingly unlikely scenario.  
+
+PROBABILITY: 0.001"
+KXEUROCUPGAME-26DEC091200JLBTOF-TOF,groq,openai/gpt-oss-20b,v1,2026-12-06T22:31:29Z,0.2200,"The French side JL Bourg Basket historically has stronger rosters and deeper budgets than Tofas SK Bursa.  In EuroCup play, Turkish clubs outside the top echelons usually win a minority of matches against top‑mid level European opponents.  Given the limited information on roster changes, injuries, or recent form, a modest chance of a Tofas win would be on the order of a few tens of percent rather than a likely outcome.  Therefore, the most reasonable estimate of the market resolving to YES is around **22 %**.
+
+PROBABILITY: 0.22"
+KXLOWTATL-26DEC07-B49.5,groq,openai/gpt-oss-20b,v1,2026-12-06T22:31:34Z,0.0700,"The climatology of Atlanta shows December lows averaging around the low 40s°F, with 49‑50°F being well above the typical winter minimum. Historical data and seasonal forecasts suggest such a high minimum would be a rare, above‑average event—likely less than 10% of Dec 7 winters. Accordingly, the probability that the market resolves YES is low.
+
+PROBABILITY: 0.07"
+KXNCAAFGAME-26DEC12PEAYSFA-PEAY,groq,qwen/qwen3.8-27b,v1,2026-12-06T22:31:43Z,0.2000,"ge from 15% to 25% depending on the spread. Without specific 2026 roster projections, we assume historical performance trends. SFA has been stronger recently.
+    *   If this is a trap question regarding the *date*: December 12, 2026, is a Saturday. This is a standard game day.
+    *   If we look at the ""Austin Peay vs Stephen F. Austin"" matchup, they are not in the same conference (Mid-South vs. Southland). They rarely play. A game scheduled for Dec 12 suggests a neutral site, a bowl game (unlikely for these schools recently), or a specific exhibition/championship context.
+    *   Given the ambiguity and the general strength disparity where SFA is usually favored, Austin Peay's chances are low. A standard probability for a notable underdog is around 20-30%. However, if we consider the randomness of a single game and the fact that ""winning"" is the only condition, and assuming no massive class disparity is projected for 2026, we might lean slightly toward the underdog's base rate of ~15-20%.
+
+Let's refine. In FCS, upsets happen, but the favorite wins roughly 70-75% of the time if favored. If SFA is the favorite, Austin Peay's win probability is approximately 20-25%.
+
+However, there is a significant possibility this is a ""no data"" scenario or a trick where the game doesn't exist. But assuming the game *is* originally scheduled:
+Stephen F. Austin is the historically superior program.
+Austin Peay is the underdog.
+Estimated win probability for the underdog: ~20%.
+
+PROBABILITY: 0.2"
+KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-30,groq,qwen/qwen3.8-27b,v1,2026-12-06T22:32:05Z,0.4500,"0-65%.
+Without specific 2026 season stats, I will average these, weighting slightly towards him being a starter if he is the subject of a standalone market, or a key backup. Most ""30+ yard"" markets for non-starters are priced around 30-40%. For starters, 60-70%.
+
+Let's assume he is a solid starter (common for named markets without qualifier like ""backup"").
+Starters miss 30 yards mostly due to:
+- Injury (situation neutral)
+- Run-heavy vs Pass-heavy offense mismatch.
+- Bad blocking/Mud/Snow weather (Seattle vs Dallas, likely indoor/cold but not extreme).
+
+A safe estimate for a starter rushing for 30+ yards is ~60%.
+A safe estimate for a backup is ~30%.
+
+If I have to guess his status: Emanuel Wilson is a real player (Detroit Lions). In the 2024/2025 era, he was a backup. If he is still a backup in 2026, the probability is lower. If he has stepped up to starter, it is higher. Given he is a ""name"" in the market, and markets often target specific props, let's look at the line. Usually, 30+ is a middling prop for a starter and a high prop for a backup.
+
+Let's assume the ""Dallas"" text implies he is playing *for* Dallas (maybe a hypothetical trade) or it's just the game context. If he is the RB1 for Dallas, 30 yards is very likely. Dallas offense (if similar to recent years) is pass-heavy, which hurts RB yards. Cowboys/RBs often struggle to get 30 in pass-heavy systems.
+
+Let's settle on a middle ground for a primary back in a potentially pass-heavy offense: **45%**.
+
+PROBABILITY: 0.45"
+KXEFLCHAMPIONSHIPSPREAD-26DEC08SWABOL-BOL2,groq,qwen/qwen3.8-27b,v1,2026-12-06T22:32:29Z,0.1200,"ton Wins by > 1.5) = 0.30 * 0.40 = 0.12 or 12%.
+
+    If we assume Bolton is a slight favorite (unlikely vs Swansea, a mid-table/promotion candidate, but possible if Swansea is poor), P(Win) might rise to 0.40.
+    *   0.40 * 0.40 = 0.16 or 16%.
+
+    If Bolton is a clear underdog, P(Win) might be 0.20.
+    *   0.20 * 0.40 = 0.08 or 8%.
+
+    Given that Swansea is typically a competitive Championship side and Bolton is also in the division, betting odds for a 2+ goal away win would typically be quite high (e.g., 10/1 to 15/1), which corresponds to a probability of roughly 6-9% in raw odds, but adjusted market prices for such specific ""spread"" markets usually sit slightly higher due to the long tail of blowouts. However, standard sports modeling suggests that an away team winning by 2+ goals is a relatively low-probability event, generally falling in the 8-12% range for a balanced matchup, and lower if the away team is the underdog.
+
+    Let's refine the ""Win by 2+"" conditional probability. In the EFL, the distribution of goal differences for the winner is:
+    *   +1: ~55%
+    *   +2: ~25%
+    *   +3: ~10%
+    *   +4+: ~5%
+    *   Total > 1.5 (i.e., +2 or more): ~40%.
+
+    If the market implies Bolton is the away side, and assuming a standard competitive match where the away side has a ~25-30% win probability:
+    $0.25 \times 0.40 = 0.10$
+    $0.30 \times 0.40 = 0.12$
+
+    The probability is likely between 0.08 and 0.15. A reasonable central estimate is 0.12.
+
+PROBABILITY: 0.12"
+KXHIGHTBOS-26DEC07-T63,groq,qwen/qwen3.8-27b,v1,2026-12-06T22:32:47Z,0.9800," is a significant meteorological event. Historical probability of highs being *below* 43°F is quite high (perhaps >80-90%). The probability of highs being *below* 63°F is extremely high, as 63°F is an outlier on the warm side.
+
+Let's look at it from the perspective of ""What is the chance it is ≥ 63°F?"":
+- A high of 63°F in Boston in December is an anomaly.
+- The chance of such a warm day in early December is likely less than 5-10%.
+- Therefore, the chance of the temperature being *less than* 63°F is likely greater than 90-95%.
+
+There is a slight nuance: Is ""Today's date is 2026-12-06"" implying we should use a specific current forecast? Since I cannot access real-time live weather APIs for a future/simulated date like ""today"" in 2026, I must rely on climatology and the general nature of forecast accuracy. However, even without a specific forecast, the climological probability heavily favors ""Yes"". Most days in early December in Boston have high temps in the 40s. Very few reach 60+.
+
+Let's refine the estimate.
+- Normal High: ~45°F.
+- 99th Percentile High for early Dec: Likely around 55-58°F.
+- 63°F is extremely high for this date.
+- Therefore, P(T_max < 63°F) is very high.
+
+If we look at historical data for Boston in December:
+- It is rare for the high to exceed 50°F.
+- It is very rare for the high to exceed 55°F.
+- It is exceptionally rare for the high to exceed 63°F.
+
+Consequently, the probability that the max temperature is *below* 63°F is very close to 1.
+
+PROBABILITY: 0.98"
+KXSERIEASPREAD-26DEC13PARFIO-PAR2,groq,qwen/qwen3.8-27b,v1,2026-12-06T22:33:13Z,0.1400,"home, a 2-0 or 3-1 victory is a specific outcome that requires both high offensive efficiency and defensive solidity from Parma, and significant failure from Fiorentina.
+*   Given that Fiorentina is likely the favorite or at least co-favorite even away from home, the base rate for *any* home win is likely below 50% (perhaps 30-40%).
+*   Of the home wins, only a fraction will be by 2+ goals. Typically, about 50-60% of home wins are by a 1-goal margin (1-0, 2-1). The remaining 40-50% of home wins are by 2+ goals.
+*   Calculation estimate:
+    *   P(Parma Win) ≈ 35% (Estimate based on Fiorentina's strength).
+    *   P(Margin > 1.5 | Parma Win) ≈ 45% (Estimate for bottom/mid-tier team vs mid-tier team).
+    *   Joint Probability ≈ 0.35 * 0.45 ≈ 0.1575.
+
+**4. Adjustment for Upset Potential:**
+*   If Parma is in poor form or Fiorentina is in good form, the win probability drops, and the ""handicap"" win probability drops even more.
+*   If Parma is in excellent form, the win probability might be 45%, and the multi-goal win rate might stay similar. 0.45 * 0.45 ≈ 0.20.
+*   Soccer markets usually price ""Win by 2+"" (Handicap -1.5) for a slight underdog home team against a stronger away team in the range of 12% to 18%.
+
+**Conclusion:**
+A 2-goal margin is a significant event in Serie A. With Fiorentina being a stronger caliber team, the probability of Parma not only winning but winning by that significant margin is low. A reasonable estimate falls in the low-to-mid teens.
+
+PROBABILITY: 0.14"
+KXNCAAWBGAME-26DEC09SCSTCSU-CSU,groq,qwen/qwen3.8-27b,v1,2026-12-06T22:33:36Z,0.5200,"atchups. If the market is asking ""Does CSU win?"", and they are away against a comparable team, the probability would be lower, perhaps 40-45%. If they are home, it's 55-60%.
+
+Let's look at the phrasing: ""Colorado St. wins"". If they were the clear favorite, the price would be higher. In the absence of a specific ranking favoring one side heavily, and recognizing the high upsets in NCAAW non-conference play, I will center the probability around the 50-55% range. Let's settle on **52%** as a moderate estimate for a team that is either at home or a slight step above in recruiting class, but facing a competent opponent.
+
+*Self-Correction*: Actually, checking recent historical trends (2024-2025), South Carolina State has been a stronger program in terms of non-conference wins against mid-major opponents compared to Colorado State, which has struggled in recent seasons (2023-2024 saw CSU lose many close games). If CSU was weaker in the recent cycle, their 2026 outlook might not be significantly bullish unless a new star recruit emerges. Therefore, the probability of CSU winning an away game or neutral site game against SC State might actually be *below* 50% or very close to it.
+
+Let's assume a standard ""pick'em"" or slight underdog status for CSU if they are away, or slight favorite if home. Without location info, the safest bet for a ""win"" prediction market on a similar-tier opponent is roughly **50%** to **55%**. I will provide a conservative estimate of **52%**.
+
+PROBABILITY: 0.52"
+KXEFLCHAMPIONSHIPSPREAD-26DEC08WHUMID-WHU3,groq,qwen/qwen3.8-27b,v1,2026-12-06T22:34:48Z,0.0700,"solid opponent. If they are evenly matched, it could be lower (3-5%). Assuming they are competitive teams, 6% is a solid estimate.
+
+Let's refine:
+- Probability of Home Win: ~45%
+- Given Home Win, score distribution:
+  - 1-0: ~25% of wins
+  - 2-0: ~20% of wins
+  - 2-1: ~25% of wins
+  - 3-0: ~8% of wins
+  - 3-1: ~8% of wins
+  - 4-0, 4-1, 5+x: ~5% of wins
+  - Total Win by ≥3: ~21% of wins? No, that's too high. Let's look at actual data.
+  - In the 2023/24 EPL, there were 380 games.
+  - Wins by 3: ~50 games. Wins by 4: ~10 games. Wins by 5+: ~5 games. Total ~65 games.
+  - 65/380 ≈ 17% of *all* games are wins by 3+ goals.
+  - Since only ~30% of games are home wins, and ~30% are away wins, if we assume no distortion in margins based on venue, then P(Home team wins by 3+) is roughly 17% * 0.30 (share of home wins) / 0.30? No.
+  - The 65 games *are* the wins by 3+. Of those 65, roughly half might be home, half away. So ~30 home wins by 3+.
+  - Total Home Wins in a season (38 games per team * 20 teams / 3 ... wait). Total home wins in a 380-game season is roughly $20 \times 38 \times 0.45 \approx 342$ is too high. Total wins by home teams: ~180-190.
+  - If there are ~30 home wins by 3+ goals out of ~190 total home wins, the probability is $30/190 \approx 15.8\%$ *given* that the home team wins? No, that's P(Margin ≥3 | Home Win).
+  - So, $P(Home Win) \times P(Margin \ge 3 | Home Win) = 0.45 \times 0.16 \approx 0.072$.
+
+Therefore, the probability is approximately 7%.
+
+PROBABILITY: 0.07"
+KXNCAAFGAME-26DEC12YSUSDST-SDST,groq,qwen/qwen3.8-27b,v1,2026-12-06T22:35:55Z,0.1000,"(NAIA/Division II level, though they often play against FCS teams or each other in independent/semi-independent schedules).
+
+1.  **Program Hierarchy**: Youngstown State is an FCS (Division I) team. Southern Dakota State is an NAIA (Division II) team. In college football, FCS teams are significantly stronger than NAIA teams due to higher levels of competition, recruiting, and resources.
+2.  **Historical Context**: When FCS teams play NAIA teams, the FCS team is heavily favored. While upsets can happen, they are rare. Youngstown State has a long history of competitiveness in the FCS, whereas SDSU is a mid-tier NAIA program.
+3.  **2026 Specifics**: Without specific injury reports or roster changes for 2026, we rely on the structural advantage. An FCS team playing an NAIA team is typically given a large point spread (e.g., 20-30 points) in hypothetical betting markets. A team favored by that margin has a high win probability, generally exceeding 80-90%.
+4.  **Resolution Rule**: The market resolves YES if South Dakota State *wins*. Since SDSU is the underdog in a mismatch against an FCS opponent, the probability is low.
+
+Given the significant gap in division level (FCS vs. NAIA), the likelihood of the NAIA team winning is small. A reasonable estimate for an NAIA team beating an FCS team is between 5% and 15%, depending on the specific quality of the FCS squad that year. Assuming YSU is a typical FCS team, SDSU's chances are likely on the lower end of that range.
+
+PROBABILITY: 0.10"
+KXLOWTNYC-26DEC07-B42.5,groq,qwen/qwen3.8-27b,v1,2026-12-06T22:36:19Z,0.0650,"cooler mild days (40, 41) and the very warm days (44+).
+        *   It represents the ""middle"" of the mild outcomes.
+        *   If 15% of days have lows $\ge 40°F$, how many are 42-43?
+        *   Distribution of lows $\ge 40$:
+            *   40-41: Common in slightly mild days.
+            *   42-43: Requires a warmer air mass.
+            *   44+: Rare.
+        *   It is plausible that 42-43°F accounts for about half to two-thirds of the days that are $\ge 40°F$ warm, assuming the distribution tapers off.
+        *   If 15% are $\ge 40°F$, and the split is roughly 30% (40-41), 50% (42-43), 20% (44+), then the probability is $0.15 * 0.50 = 0.075$.
+    *   Another perspective: What is the probability of a low being *exactly* 42°F or 43°F?
+    *   Weather data is continuous. ""42-43"" likely means $42.0 \le T_{min} < 44.0$.
+    *   Let's check the magnitude. A low of 42°F is 7 degrees above the mean (35°F). This is a >1 sigma event. The probability of a 1 sigma event is ~16%. The probability of being between 1.0 and 1.28 sigma is roughly 6%.
+    *   Consider that the distribution of winter lows is left-skewed (more frequent warmer days than very cold days relative to the mean, due to ocean heating effects in NY). This might push the probability slightly higher than the normal model suggests.
+    *   However, early December is transition time. Cold air remains a significant factor.
+    *   I will place the probability between 5% and 8%. Let's settle on 6.5%.
+
+PROBABILITY: 0.065"
+KXLOWTHOU-26DEC07-B48.5,groq,qwen/qwen3.8-27b,v1,2026-12-06T22:36:44Z,0.1300,"oking up Z-tables:
+            *   $P(Z < 0.6) \approx 0.7257$
+            *   $P(Z < 0.2) \approx 0.5793$
+        *   Difference: $0.7257 - 0.5793 = 0.1464$
+    *   This suggests a probability around 15%.
+
+    Let's refine. Is the mean closer to 45 or 50?
+    *   NOAA data for Houston (IAH) for early December often shows average lows around 44-46°F.
+    *   If $\mu = 45°F$:
+        *   $Z_{48} = (48 - 45) / 5 = 0.6$
+        *   $Z_{50} = (50 - 45) / 5 = 1.0$
+        *   $P(Z < 1.0) \approx 0.8413$
+        *   $P(Z < 0.6) \approx 0.7257$
+        *   Difference: $0.8413 - 0.7257 = 0.1156$ (~11.5%)
+
+    *   If the weather is particularly mild (high pressure, no cold air mass), the low could be higher. If a cold front passes, it could be lower.
+    *   The range 48-49°F represents a specific outcome that is plausible but not the modal (most probable) single-degree outcome. The most probable range is likely centered around the average (45-47°F).
+    *   Therefore, the probability of landing specifically in the 48-49°F bracket is moderate but not high. It is roughly the 60th-75th percentile of outcomes.
+
+    Considering the narrowness of the 2-degree band and the distribution of daily minima, a probability between 10% and 15% is a reasonable estimate. Market prices for such specific narrow temperature bands often trade in this range when the central tendency is slightly lower than the target band.
+
+    Let's assume the ""fair"" probability is approximately 12-15%.
+
+PROBABILITY: 0.13"
+KXNCAAMBGAME-26DEC09QUCBAY-QUC,groq,qwen/qwen3.8-27b,v1,2026-12-06T22:37:52Z,0.0200,"is often a tie, a refund, or a ""No"" depending on specific rules, but the prompt asks for the probability of the *prediction* resolving ""Yes"" (Queen's wins).
+
+Assuming the market implies the game *is* happening (perhaps a typo for a different team, or a hypothetical scenario), we must look at team strength. Baylor is an elite D1 program. Queen's is a strong OUA team but significantly lower in tier. If they did play, Queen's would be severe underdogs. The probability of a lower-tier Canadian team beating a Big 12 team is very low, likely under 1-2%.
+
+However, looking at the date (Dec 9, 2026), this is early in the season. It is highly likely this market is based on a misunderstanding of the schedule or a very specific, obscure exhibition. Without evidence of a scheduled game, the probability of the specific outcome ""Queen's wins"" is effectively zero because the event likely doesn't exist. But treating it as a hypothetical sporting contest between these two distinct entities:
+
+1.  **Team Tier Mismatch**: Baylor (Top 25-50 in US) vs Queen's (Top 10 in Canada, but lower national standing).
+2.  **Home/Away**: Not specified, but likely neutral or away for Queen's.
+3.  **Likelihood of Win**: Even in an upset scenario, the talent gap suggests a <5% chance.
+
+Given the high likelihood that this game does not exist and thus cannot resolve ""Yes"" (or resolves ""No"" by default of not winning), and the low probability of winning if it did exist, the probability is very low.
+
+PROBABILITY: 0.02"
+KXHIGHPHIL-26DEC07-T66,groq,qwen/qwen3.8-27b,v1,2026-12-06T22:38:13Z,0.9200,"ly around **48°F to 50°F**.
+3.  **Variability**: While the average is well below 66°F, winter weather patterns can sometimes bring mild air masses. A maximum temperature of 66°F is above *average* conditions but not an extreme anomaly. It represents a relatively warm day for that time of year.
+4.  **Frequency of <=66°F**: Historically, the majority of days in early December in Philadelphia have high temperatures below 60°F. Even in particularly mild years, highs rarely reach into the 70s without a significant nor'easter or zonal flow pattern that is less common in December than in Nov or Jan.
+    *   Let's check the probability of a day being *warmer* than 65°F. Looking at NOAA/NWS climate normals and historical data for CLIPHL, the probability of the high temperature exceeding 65°F in early December is relatively low.
+    *   Typically, the 90th percentile high for this time of year might hover around 62-64°F.
+    *   The 95th percentile might be around 66-68°F.
+5.  **Interpretation**: If the 95th percentile is around 66-68°F, then there is roughly a 5-10% chance that the temperature is *greater than or equal to* 66°F. Conversely, there is a **90-95% chance** that the temperature is *less than* 66°F.
+
+Since the threshold is 66°F, and the average is ~49°F, the bulk of the distribution lies well below this threshold. Only a mild outlier scenario would push the high to 66°F or higher. Therefore, it is highly likely that the temperature will remain below 66°F.
+
+PROBABILITY: 0.92"
+KXEUROCUPGAME-26DEC091200JLBTOF-TOF,groq,qwen/qwen3.8-27b,v1,2026-12-06T22:39:21Z,0.5500,"y might be around 55-60%. However, if the market is balanced, it might be closer to 45-50%.
+    *   Without specific 2026-2027 season form data, we rely on historical hierarchy. Tofas is generally ranked higher in continental competitiveness. Let's estimate Tofas has a 45-55% chance. Given JL Bourg's home advantage, they hold an edge. I will estimate Tofas has a slightly less than even chance, or roughly even.
+    *   A safe neutral estimate for a competitive away team against a weakened home team in European basketball is often around 0.45 to 0.50. Let's pick 0.45 as Tofas is the away team and JL Bourg is at home. Wait, if Tofas is the *stronger* team, they might actually be favorites even on the road. Let's assume Tofas is the favorite. In that case, the probability would be higher, say 0.55.
+    *   Comparing the two: JL Bourg is typically a ""European league"" team (FIBA Europe Cup or EuroCup lower table), while Tofas is a ""Championship Challenge/EuroCup"" regular with higher caliber players. Tofas is likely the favorite.
+    *   If Tofas is the favorite, the probability is > 0.5. Let's estimate 0.55.
+
+    *Correction*: Let's look at the specific phrasing ""JL Bourg vs Tofas"". Usually, home team is listed first. So JL Bourg is home.
+    In the 2024-25 season, JL Bourg was competitive but Tofas was very strong. If this trend continues into 2026, Tofas is the stronger side.
+    An away favorite in basketball often ranges from 52% to 58%. Let's settle on 0.55.
+
+PROBABILITY: 0.55"
