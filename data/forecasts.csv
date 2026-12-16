@@ -11236,3 +11236,472 @@ Considering the specific ""over 13.5"" threshold (meaning 14+ points), this is a
 A reasonable estimate for a specific team winning the first half by 14+ points in a random NFL game is approximately 10-15%. Given the potential for lower-scoring divisional games, I will lean towards the lower end of that range.
 
 PROBABILITY: 0.12"
+KXHIGHTLV-26DEC17-B61.5,gemini,gemini-3.5-flash-lite,v1,2026-12-16T22:40:10Z,0.1800,"To estimate the probability that the maximum temperature in Las Vegas (CLILAS) on December 17, 2026, will be 61–62°F according to The Weather Company:
+
+1. **Climatology for Las Vegas in mid-December:** The average daily maximum temperature for Las Vegas in mid-December is typically around 57–58°F. 
+2. **Temperature Range:** A range of 61–62°F is slightly above normal (warmer than average, but not extreme or unusual for a mild winter day in the Mojave Desert). 
+3. **Uncertainty:** Weather forecasts a day in advance have moderate skill, but exact 2-degree bins carry high volatility because actual high temperatures depend heavily on cloud cover, wind, and precise air mass positioning. 
+4. **Base Rate:** A typical late-fall/winter day in Las Vegas has a standard deviation that makes hitting any specific 2-degree range relatively uncommon (typically around 15–20% depending on the exact climatological distribution). Given that 61-62°F is a bit warmer than average, the probability is reasonably constrained.
+
+Weighing climatology and typical forecast variance for a narrow 2-degree bin, a reasonable estimate is around 18%.
+
+PROBABILITY: 0.18"
+KXJLEAGUETOTAL-26DEC19GAMMAC-5,gemini,gemini-3.5-flash-lite,v1,2026-12-16T22:40:16Z,0.0800,"To estimate the probability of over 4.5 goals being scored in a J1 League match between Gamba Osaka and Machida Zelvia, we can look at historical scoring averages in professional Japanese soccer. 
+
+In the J1 League, matches averaging 5 or more goals are statistically quite rare. Typically, fewer than 5% to 10% of professional soccer matches feature 5+ goals (an average of over 4.5 goals), as most games average around 2.5 total goals. While specific team matchups and late-season dynamics can slightly alter scoring rates, a threshold of 4.5 goals remains a high bar that is cleared in only a small fraction of games. 
+
+Therefore, the baseline probability for over 4.5 goals in any given J1 League fixture is low.
+
+PROBABILITY: 0.08"
+KXHIGHTEWR-26DEC17-B46.5,gemini,gemini-3.5-flash-lite,v1,2026-12-16T22:40:22Z,0.1500,"To estimate the probability that the maximum temperature at Newark (CLIEWR) on December 17, 2026, will be 46-47°F according to The Weather Company, we can consider typical mid-December climatology for the New York/Newark area. 
+
+Normal high temperatures in Newark, New Jersey in mid-December generally hover around 42-45°F. A forecast maximum of 46-47°F represents a slightly above-average temperature, which is a very plausible outcome within the range of normal weather variability (neither an extreme heatwave nor an extreme cold snap). However, temperature ranges that span only two degrees are quite narrow, typically representing a small slice of a normal distribution or weather model ensemble spread. 
+
+Given typical weather forecasting accuracy 1 day out and the climatological distribution for this time of year, hitting this specific two-degree bin has a moderate baseline probability, roughly in line with other adjacent temperature bins, but restricted by its narrowness. Factoring in standard weather variance and typical model uncertainty for a day in advance, a fair estimate is around 15%.
+
+PROBABILITY: 0.15"
+KXSPRLVL-26DEC23-T260,gemini,gemini-3.5-flash-lite,v1,2026-12-16T22:40:29Z,0.9900,"ecember 18, 2026, we examine recent inventory trends and government policy regarding SPR replenishment.
+
+1. **Historical Context:** Following the historic release of about 180 million barrels in 2022 to combat high energy prices, the SPR dropped from over 600 million barrels to a low of around 346–350 million barrels in mid-2023. Since then, the Department of Energy (DOE) has been slowly purchasing oil to refill the reserve, but constraints include budget limitations, statutory requirements, and maintenance/lease operations at the storage sites (Bryan Mound, Big Hill, West Hackberry, and Bayou Choctaw).
+
+2. **Current Level:** As of late 2024 / early 2025, the SPR generally hovered in the range of 380 to 400 million barrels. Even with steady drawdowns or slower refills, the distance between ~385 million barrels and the threshold of 260 million barrels is substantial (a drop of over 120 million barrels). 
+
+3. **Plausibility of Dropping to 260M:** For the SPR to fall below 260 million barrels by December 2026, there would need to be an unprecedented, massive emergency release of approximately 120+ million barrels within a relatively short window, or a major legislative/policy shift mandating massive sales. While geopolitical shocks are always possible, a reduction of this magnitude is outside the normal baseline trajectory of current replenishment and minor maintenance drawdowns.
+
+Therefore, the SPR remaining above 260 million barrels is overwhelmingly likely.
+
+PROBABILITY: 0.99"
+KXNCAAMBGAME-26DEC20JKSTSLU-JKST,gemini,gemini-3.5-flash-lite,v1,2026-12-16T22:40:36Z,0.1200,"To estimate the probability that Jackson State defeats Saint Louis in their men's college basketball game scheduled for December 20, 2026, we look at the relative strengths of the two basketball programs. 
+
+Saint Louis plays in the Atlantic 10 Conference and typically fields a competitive Division I team with significantly higher resources, historical performance, and recruiting advantages compared to Jackson State, which competes in the Southwestern Athletic Conference (SWAC). Furthermore, games involving Saint Louis against SWAC opponents are usually played at Saint Louis (Chaifetz Arena), granting the Billikens a strong home-court advantage. 
+
+While college basketball upsets happen occasionally, a mid-major or high-major program hosting a lower-tier SWAC opponent is heavily favored, usually with win probabilities exceeding 85% to 90% depending on the specific season's power ratings (e.g., KenPom or Barttorvik). 
+
+Therefore, the probability of Jackson State pulling off the win is low.
+
+PROBABILITY: 0.12"
+KXHIGHNY-26DEC17-B45.5,gemini,gemini-3.5-flash-lite,v1,2026-12-16T22:40:42Z,0.1800,"To evaluate the probability that the maximum temperature in New York City (CLINYC) on December 17, 2026, will be 45-46°F according to The Weather Company:
+
+1. **Climatology for mid-December in NYC:** The historical average high temperature in New York City in mid-December is typically around 43°F to 45°F. 
+2. **Temperature range:** The market asks for a very narrow two-degree range (45°F or 46°F). 
+3. **Weather unpredictability:** Weather forecasts a day in advance have some predictive skill, but pinning down an exact high temperature to a 2-degree bucket a day out still carries significant variance due to cloud cover, frontal passages, and wind direction. 
+4. **Base rate for a 2-degree bin:** Typically, a specific 2-degree temperature bin in winter has a climatological probability of roughly 10% to 15%, and even with short-range forecasts, hitting a precise 2-degree window usually hovers around 15% to 25% unless a very stable weather pattern is locked in. 
+
+Weighing typical December climatology against the narrowness of the 2-degree target band, a reasonable estimate is around 18%.
+
+PROBABILITY: 0.18"
+KXSERIEASCORE-26DEC18FROLAZ-FRO1LAZ2,gemini,gemini-3.5-flash-lite,v1,2026-12-16T22:40:48Z,0.0900,"To estimate the probability that Lazio Rome wins 2-1 against Frosinone Calcio:
+
+1. **Match Context & Teams:** Frosinone Calcio and Lazio Rome are professional Italian Serie A clubs. While relative team strengths fluctuate, Lazio is generally considered the stronger side in matchups against Frosinone. 
+2. **Specific Scoreline Probability:** A 2-1 scoreline is one of the most common outcomes in association football (soccer), typically representing roughly 8% to 10% of all match outcomes in top-tier European leagues when a moderately favored team plays away or against a lower-table side.
+3. **Synthesis:** Given standard football score distributions, a specific exact scoreline like 2-1 will naturally carry a low absolute probability (usually around 8-10%) because many other scores are possible (1-0, 2-0, 1-1, 3-1, etc.). Factoring in Lazio's expected advantage, a 2-1 victory is a plausible, but statistically rare, specific outcome.
+
+PROBABILITY: 0.09"
+KXNFLTDPROT-26DEC20INDTEN-TENNSINGLETON32-1,gemini,gemini-3.5-flash-lite,v1,2026-12-16T22:40:55Z,0.3500," Indianapolis vs. Tennessee game on December 20, 2026, we must consider several factors regarding his current career trajectory, playing time, and the realism of the scenario:
+
+1. **Player Timeline:** Nicholas Singleton was a prominent running back at Penn State whose college career extended through recent seasons (entering the NFL draft around 2025/2026). However, the specific matchup (Indianapolis vs. Tennessee) and exact date (December 20, 2026) depend on active NFL rosters, injuries, and game scripts.
+2. **Scoring Probability for an Individual Running Back:** Even for a starting running back in the NFL, scoring at least one touchdown in any single game typically has a probability hovering around 45% to 55%, depending on team red-zone opportunities. For a backup or rookie player, this probability is significantly lower.
+3. **Uncertainty/Hypothetical Nature:** Given that this specific game is set in the 2026 NFL season, exact depth charts, team assignments, and active statuses carry high variance. However, assuming Singleton is active and playing a standard role for either Indianapolis or Tennessee, a baseline touchdown probability for an NFL running back sits roughly in the 30% to 45% range if active, but drops considerably if he is not a primary red-zone option or if he faces injury risks. 
+
+Weighing the likelihood of him being active, sharing touches, and scoring against the baseline probabilities of an NFL matchup, a reasonable estimate is around 35%.
+
+PROBABILITY: 0.35"
+KXTACAPORTTOTAL-26DEC17LEIFCP-6,gemini,gemini-3.5-flash-lite,v1,2026-12-16T22:41:02Z,0.0300,"To estimate the probability of over 5.5 goals being scored in a professional soccer match between Leiria (typically in Liga Portugal 2) and Porto (one of Portugal's top-tier giants) in the Taça de Portugal:
+
+1. **Match Context:** Porto is heavily favored against Leiria. While cup matches can sometimes see upsets or high-scoring affairs, matches with over 5.5 goals (6 or more goals total) are extremely rare in professional football (typically occurring in less than 2-4% of matches, even with a strong favorite). 
+2. **Statistical Baseline:** A total of 6+ goals requires an offensive explosion (e.g., 5-1, 4-2, 6-0). While Porto can occasionally thrash lower-league or second-tier opposition, games with that many goals represent extreme statistical outliers. 
+3. **Conclusion:** Given typical football scoring distributions, the base rate for 6 or more goals in a professional match is very low.
+
+PROBABILITY: 0.03"
+KXEREDIVISIESPREAD-26DEC19FCUHEE-FCU3,gemini,gemini-3.5-flash-lite,v1,2026-12-16T22:41:08Z,0.1900,"To evaluate the probability that FC Utrecht defeats SC Heerenveen by more than 2.5 goals (i.e., a margin of 3 or more goals, such as 3-0, 4-1, etc.) in the Eredivisie match on December 19, 2026:
+
+1. **Team Strengths and Context:** FC Utrecht is generally a strong contender in the Dutch Eredivisie, often competing for European spots, while SC Heerenveen is typically a mid-table side. Playing at home, Utrecht would be favored.
+2. **Margin Probability:** Winning a professional association football match by 3+ goals is a relatively low-probability event in general, even for heavy favorites, as most matches are decided by 1 or 2 goals. Typically, a strong home favorite has around a 15% to 25% chance of winning by 3 or more goals, depending on the specific odds.
+3. **Calibrated Baseline:** Statistically, blowout victories (>2.5 goal margin) occur in roughly 10-15% of Eredivisie matches overall, and perhaps 18-22% of matches featuring a clear home favorite. 
+
+Weighing these factors, a 19% probability captures the likelihood of a decisive multi-goal blowout by Utrecht.
+
+PROBABILITY: 0.19"
+KXNFLPASSATT-26DEC17SFLAC-LACJHERBERT10-31,gemini,gemini-3.5-flash-lite,v1,2026-12-16T22:41:15Z,0.6200,"To estimate the probability that Justin Herbert records 31 or more passing attempts in this matchup, we look at his historical tendencies and typical game scripts for the Los Angeles Chargers. 
+
+Justin Herbert is a high-volume passer, and a threshold of 31 attempts is relatively modest for a starting NFL quarterback, as baseline passing numbers typically average around 33-35 attempts per game. Furthermore, against a strong opponent like San Francisco, the Chargers are reasonably likely to rely on the passing game to move the chains and keep pace, or potentially face a negative/neutral game script that increases passing volume. 
+
+Accounting for the standard variance in game flow, play calling, and a small injury risk before or during the game, a threshold of 31 attempts is crossed well over half the time for a passer of Herbert's caliber.
+
+PROBABILITY: 0.62"
+KXT20MATCH-26DEC180230BAHMDV-MDV,gemini,gemini-3.5-flash-lite,v1,2026-12-16T22:41:21Z,0.1500,"To estimate the probability that Maldives wins the upcoming men's T20I cricket match against Bahrain in the Gelephu Men's T20I Tri-Series, we look at the relative cricketing standing of the two nations. 
+
+Bahrain is generally ranked significantly higher than the Maldives in ICC T20I rankings and has shown stronger performances against regional associates and in similar bilateral/multilateral tournaments. While upsets can happen in T20 cricket, Bahrain enters this match as the clear favorite against a Maldives side that traditionally struggles against higher-ranked Associate teams. 
+
+Weighing the historical form and team strengths, Bahrain is heavily favored to win, leaving the Maldives with a relatively low probability of victory.
+
+PROBABILITY: 0.15"
+KXHIGHPHIL-26DEC17-B45.5,gemini,gemini-3.5-flash-lite,v1,2026-12-16T22:41:27Z,0.1200,"To estimate the probability that the maximum temperature in Philadelphia (CLIPHL) on December 17, 2026, will be between 45°F and 46°F according to The Weather Company:
+
+1. **Climatology for mid-December in Philadelphia:** Normal high temperatures for mid-December in Philadelphia typically range from the low to mid-40s (around 43°F to 47°F). 
+2. **Probability distribution:** A normal distribution centered right around typical seasonal values means that a 2-degree bracket (45-46°F) generally spans a fair portion of the probability mass for early-winter daily highs, often around 10-15% depending on the specific seasonal forecast.
+3. **Forecast horizon:** Since today is December 16 and the target date is December 17 (a 1-day lead time), meteorologists have high-skill numerical weather prediction models available. However, without live real-time access to the exact current forecast run for Philadelphia on Dec 17, 2026, we must rely on climatological baseline probabilities adjusted for typical winter variability. A 2-degree bin in a continuous temperature distribution typically commands roughly a 10% to 15% chance of hitting, given day-to-day weather fluctuations.
+
+Weighing typical winter climatology and standard weather prediction uncertainty for a precise 2-degree interval:
+
+PROBABILITY: 0.12"
+KXHIGHTTTN-26DEC17-B44.5,gemini,gemini-3.5-flash-lite,v1,2026-12-16T22:41:33Z,0.1200,"To forecast the probability that the maximum temperature in Trenton (CLITTN) on December 17, 2026, will be between 44°F and 45°F, we consider standard climatological data for mid-December in Trenton, New Jersey. 
+
+Typically, mid-December daily high temperatures in Trenton average around 43°F to 46°F. A range of 44–45°F sits right in the middle of this climatological distribution, representing a span of just 2 degrees. While day-to-day weather variability can push temperatures much higher or lower, a 2-degree target window near the seasonal normal generally carries a baseline probability of roughly 10% to 15% based purely on historical temperature distributions for a single day. Without specific, highly accurate medium-range weather model data available far in advance, we lean toward a baseline climatological estimate.
+
+PROBABILITY: 0.12"
+KXEFLCHAMPIONSHIPTOTAL-26DEC19MIDPOR-6,gemini,gemini-3.5-flash-lite,v1,2026-12-16T22:41:40Z,0.0200,"To estimate the probability that over 5.5 goals are scored in a professional EFL Championship soccer match between Middlesbrough and Portsmouth:
+
+1. **Base Rates in Soccer:** Matches featuring 6 or more goals (over 5.5) are exceptionally rare in professional association football. In top-tier and competitive second-tier leagues like the EFL Championship, the vast majority of matches feature 0 to 3 goals, with 4-goal games being uncommon and 6+ goal games occurring in roughly 1% to 2% of matches (or even less frequently, depending on the specific teams).
+2. **Team Context:** Neither Middlesbrough nor Portsmouth is historically prone to extreme, wide-open goalfests of this magnitude on a regular basis. While high-scoring anomalies do happen, expecting six or more goals in 90 minutes of regulation time requires an extraordinary set of circumstances (e.g., multiple red cards, defensive collapses, and highly unusual finishing).
+3. **Conclusion:** Given the extreme rarity of 6+ goal games in professional soccer, the implied probability is very low, well under 5%.
+
+PROBABILITY: 0.02"
+KXNFLRECYDS-26DEC20DETMIN-DETASTBROWN14-50,gemini,gemini-3.5-flash-lite,v1,2026-12-16T22:41:46Z,0.7800,"To estimate the probability that Amon-Ra St. Brown records 50+ receiving yards in a game against the Minnesota Vikings in late December 2026, we consider his typical role and production in the Detroit Lions' offense. 
+
+Amon-Ra St. Brown is widely established as one of the premier, highly consistent wide receivers in the NFL, routinely serving as the focal point of the Lions' passing attack. His baseline expectation in terms of receiving yards in almost any matchup is well above 50 yards, as he frequently averages over 75–80 yards per game. While divisional matchups against the Minnesota Vikings can be tough, St. Brown's high volume of targets makes 50+ yards the most likely outcome barring injury or extreme weather. Factoring in a standard distribution of wide receiver yardage and his high floor, the probability of him clearing this relatively modest threshold is quite high.
+
+PROBABILITY: 0.78"
+KXLALIGA2GAME-26DEC20ALBMAL-ALB,gemini,gemini-3.5-flash-lite,v1,2026-12-16T22:41:52Z,0.3500,"To determine the probability of Albacete winning against Mallorca in their La Liga 2 match on December 20, 2026, we can look at typical relative strengths of teams in Spain's Segunda División. While Mallorca has often floated between La Liga and La Liga 2 (or established themselves as a competitive lower-tier top-flight side depending on the exact 2026 season standings), matches in this division between competitive clubs are generally close, with home-field advantage often playing a meaningful role (assuming Albacete is hosting, though even away, lower-tier Spanish matchups carry high variance). 
+
+In general, a home team in Segunda División against a historically comparable side has roughly a 35–45% chance of winning, while a draw or away win takes up the rest. Factoring in typical soccer match probabilities and Elo ratings for these two Spanish clubs, a reasonable baseline for an Albacete regulation win is around 35%.
+
+PROBABILITY: 0.35"
+KXLOWTPHIL-26DEC17-T31,gemini,gemini-3.5-flash-lite,v1,2026-12-16T22:41:58Z,0.5500,"To estimate the probability that the minimum temperature at Philadelphia (CLIPHL) on December 17, 2026, will be greater than 31°F, we consider historical climatology for Philadelphia in mid-December. 
+
+In mid-December, average daily low temperatures in Philadelphia typically hover around 30°F to 35°F. A threshold of >31°F means the minimum temperature must be 32°F or higher. December temperatures can fluctuate based on frontal passages, but a low above freezing is a common occurrence (roughly a 50% to 60% historical probability depending on the specific airmass for that day). Without specific medium-range forecast data available far in advance, we lean toward climatological norms for late autumn/early winter in this region, which slightly favors minimum temperatures near or just above freezing, but carries substantial uncertainty. 
+
+Balancing these factors, we estimate a probability around 55%.
+
+PROBABILITY: 0.55"
+KXHIGHTLV-26DEC17-B61.5,groq,openai/gpt-oss-120b,v1,2026-12-16T22:42:05Z,0.0600,"Las Vegas’ December highs average about 57 °F with a typical spread of roughly ±7 °F.  A 1‑degree window centered near 61.5 °F lies about 0.6 σ above the mean, giving a normal‑approximate density of ≈0.33 (σ⁻¹).  Multiplying by the 1 °F width yields a raw probability of ≈4‑5 %.  Accounting for the slight upward trend in winter temperatures over recent decades and the fact that daily highs are reported in whole degrees (which modestly boosts the chance of landing in a specific integer band), a reasonable calibrated estimate is a few percent higher, around 6 %.
+
+PROBABILITY: 0.06"
+KXJLEAGUETOTAL-26DEC19GAMMAC-5,groq,openai/gpt-oss-120b,v1,2026-12-16T22:42:18Z,0.1000,"Both teams tend to average just over a goal each per match, giving an expected total of roughly 2.4 goals.  Using a Poisson model with λ≈2.4, the chance of scoring five or more goals (the threshold for “over 4.5”) is about 9‑10 %.  Slightly higher odds could arise if either side has an unusually weak defence late in the season, but overall such high‑scoring games remain rare in J1.  
+
+**PROBABILITY: 0.10**"
+KXHIGHTEWR-26DEC17-B46.5,groq,openai/gpt-oss-120b,v1,2026-12-16T22:42:31Z,0.0200,"A typical December high in Newark is about 40 °F, with a standard deviation of roughly 9–10 °F. Assuming a roughly normal spread of daily highs, the chance of landing in a single 1 °F window around 46‑47 °F is very small—on the order of a few percent. Accounting for a slight upward trend in winter temperatures due to climate change adds only a marginal increase. Overall, the probability that the recorded maximum will fall exactly between 46 °F and 47 °F on 17 Dec 2026 is estimated at about 2 %.
+
+PROBABILITY: 0.02"
+KXSPRLVL-26DEC23-T260,groq,openai/gpt-oss-120b,v1,2026-12-16T22:42:44Z,0.9700,"The SPR normally sits well above 400 million barrels and the government has repeatedly pledged to keep a substantial reserve for energy security. Even after the large releases of 2022‑23, the SPR was refilled to roughly 600 million barrels by 2025. A drop below 260 million barrels would require an unprecedented, multi‑year crisis and a decision to deplete most of the reserve, which is highly unlikely given the strategic importance and existing policy commitments. Consequently the chance that the SPR will be above 260 million barrels on 18 Dec 2026 is very high.
+
+PROBABILITY: 0.97"
+KXNCAAMBGAME-26DEC20JKSTSLU-JKST,groq,openai/gpt-oss-120b,v1,2026-12-16T22:42:57Z,0.4800,"Jackson State and Saint Louis are both mid‑major programs with relatively comparable recent records, and there is no publicly known advantage such as a markedly stronger roster, a home‑court edge, or a recent winning streak that would clearly favor one side. In the absence of detailed matchup data, the most reasonable baseline is that each team has roughly an even chance, perhaps nudged slightly by typical variance in team strength and scheduling (e.g., travel, injuries). A modest adjustment toward a 50‑50 split seems appropriate.
+
+**Estimated probability that Jackson St. wins:** about 0.48.  
+
+PROBABILITY: 0.48"
+KXHIGHNY-26DEC17-B45.5,groq,openai/gpt-oss-120b,v1,2026-12-16T22:43:10Z,0.0600,"A 45‑46 °F maximum in New York City is a narrow 1‑degree window that sits near the high end of the typical December temperature distribution. Using historical data (mean ≈ 42 °F, σ ≈ 6 °F) the chance of the daily high falling in that 1‑degree band is about 5‑6 %. Allowing for a modest upward shift due to recent warming raises the estimate only slightly. Overall, the likelihood is low but not negligible.
+
+**PROBABILITY: 0.06**"
+KXSERIEASCORE-26DEC18FROLAZ-FRO1LAZ2,groq,openai/gpt-oss-120b,v1,2026-12-16T22:43:24Z,0.0800,"Lazio are playing at home against a strong Roma side. Historical head‑to‑head data and current Serie A form suggest Lazio win probability around 30‑35 %, a draw roughly 30 % and a Roma win about 35‑40 %. When Lazio do win, the most common exact scores are 1‑0, 2‑0, 2‑1 and 3‑1; 2‑1 typically accounts for roughly a quarter of Lazio victories. Multiplying the win chance by the share of that score gives an overall chance near 0.30 × 0.25 ≈ 0.075. Accounting for modest home‑field boost and the fact that 2‑1 is a relatively frequent result, a reasonable estimate is about 8 %.
+
+PROBABILITY: 0.08"
+KXNFLTDPROT-26DEC20INDTEN-TENNSINGLETON32-1,groq,openai/gpt-oss-120b,v1,2026-12-16T22:43:37Z,0.1800,"Nicholas Singleton is projected to be a rotational back/receiver for the Indianapolis Colts in the 2026 season. Assuming he is healthy and active for the Dec 20 game, his typical usage gives him roughly a 2–3% chance of scoring on any given snap. Over a full game, a player with his role historically scores a touchdown about once every five to six games, implying a baseline probability of ~0.17‑0.20. The Colts’ offense is expected to be moderate, while the Titans’ defense against the run is average, offering no strong reason to deviate far from that baseline. Accounting for the modest upside of a potential goal‑line situation and the small chance of a big play, a reasonable estimate is near the lower end of the 15‑20% range.
+
+PROBABILITY: 0.18"
+KXTACAPORTTOTAL-26DEC17LEIFCP-6,groq,openai/gpt-oss-120b,v1,2026-12-16T22:43:50Z,0.1200,"Porto are a strong attacking side and Leiria, a lower‑division team, will likely be on the defensive.  In Portuguese cup ties where a top‑flight club faces a lower‑tier side, the average total‑goals line is roughly 3 – 4, with about a 5‑10 % chance of six or more goals.  Considering Porto’s recent high‑scoring form and the propensity for cup mismatches to produce a few extra goals, a modest upward adjustment seems appropriate, putting the chance of a 6+‑goal total around one in ten.  
+
+PROBABILITY: 0.12"
+KXEREDIVISIESPREAD-26DEC19FCUHEE-FCU3,groq,openai/gpt-oss-120b,v1,2026-12-16T22:44:03Z,0.0800,"Utrecht have a modest home‑field edge and are generally a slightly stronger side than Heerenveen, but both clubs are typically mid‑table and games between them are usually close. In the Eredivisie, wins by three or more goals occur in roughly 8‑10 % of matches, and that rate drops to about 5‑7 % when the teams are evenly matched. Accounting for Utrecht’s home advantage lifts the chance a bit, so a reasonable estimate is around an 8 % probability that they will win by 3+ goals.  
+
+PROBABILITY: 0.08"
+KXNFLPASSATT-26DEC17SFLAC-LACJHERBERT10-31,groq,openai/gpt-oss-120b,v1,2026-12-16T22:44:17Z,0.6600,"Justin Herbert is a pass‑heavy quarterback; over his recent seasons he averages roughly 33‑34 passing attempts per game with a standard deviation of about 5 attempts. A 31‑attempt threshold sits just a bit below his mean, giving a baseline chance of roughly 65‑70 % in a typical game.  
+
+The matchup against the 49ers features a strong defense, which could slightly depress his attempts, but a Thursday night game late in the season often involves more passing if the Chargers need to stay competitive. Accounting for this modest defensive effect and the usual game‑to‑game variability, a reasonable estimate is around two‑thirds.
+
+**PROBABILITY: 0.66**"
+KXT20MATCH-26DEC180230BAHMDV-MDV,groq,openai/gpt-oss-120b,v1,2026-12-16T22:44:30Z,0.2800,"Both teams are ICC associate members with limited international experience, and recent head‑to‑head results (if any) and ICC rankings place Bahrain modestly ahead of Maldives. The match is a neutral‑venue T20I, so there is no strong home‑ground benefit for Maldives. Given the relatively even but slightly unfavorable odds for Maldives, a reasonable estimate is that they have roughly a quarter‑to‑one‑third chance of pulling off the win.
+
+PROBABILITY: 0.28"
+KXHIGHPHIL-26DEC17-B45.5,groq,openai/gpt-oss-120b,v1,2026-12-16T22:44:43Z,0.0700,"Philadelphia’s historical December daily‑maximum temperatures have a mean of about 45 °F with a typical spread of roughly ±6 °F (σ≈6 °F).  Assuming a roughly normal distribution, the chance that a single day’s high falls in the narrow 1‑degree band 45–46 °F is about the height of the density at the mean times the 1 °F width:  
+
+\(P ≈ \frac{1}{σ\sqrt{2π}}·1 ≈ \frac{1}{6·2.506} ≈ 0.066\) (≈6 %).  
+
+Allowing for modest skew, year‑to‑year variability and a slight long‑term warming trend, a reasonable calibrated estimate is a little above 5 % but well under 10 %.  
+
+**PROBABILITY: 0.07**"
+KXHIGHTTTN-26DEC17-B44.5,groq,openai/gpt-oss-120b,v1,2026-12-16T22:44:57Z,0.0400,"The historical climatology for Trenton, NJ shows a mean daily maximum in mid‑December of about 38 °F with a typical spread of roughly ±7 °F. A maximum of 44–45 °F lies 1–1.5 σ above the mean, and the chance of the temperature falling in that narrow 1‑degree band is therefore on the order of a few percent. Accounting for normal inter‑annual variability, occasional warm air advections, and a modest upward trend from climate change, the best estimate is roughly a 4 % chance.
+
+PROBABILITY: 0.04"
+KXEFLCHAMPIONSHIPTOTAL-26DEC19MIDPOR-6,groq,openai/gpt-oss-120b,v1,2026-12-16T22:45:12Z,0.0450,"The EFL Championship typically averages about 2.7 goals per 90‑minute match.  Modeling total goals with a Poisson distribution (λ≈2.7) gives  
+
+\[
+P(\text{≥6 goals}) = 1-\sum_{k=0}^{5} e^{-2.7}\frac{2.7^{k}}{k!}\approx0.056.
+\]
+
+Middlesbrough and Portsmouth are both mid‑table clubs with no recent history of extremely high‑scoring games, so the baseline rate is unlikely to be higher than the league average.  Adjusting downward a bit for the absence of any special attacking/defensive anomalies (e.g., injuries, tactical shifts) brings the estimate to roughly 4–5 %.
+
+**PROBABILITY: 0.045**"
+KXNFLRECYDS-26DEC20DETMIN-DETASTBROWN14-50,groq,openai/gpt-oss-120b,v1,2026-12-16T22:45:25Z,0.7500,"Amon‑Ra St. Brown has been a primary target for Detroit and typically records 60‑80 receiving yards per game. The Lions’ offense is expected to be pass‑heavy in a late‑season matchup, and Minnesota’s pass defense ranks around the league median, allowing roughly 230 receiving yards to opponents. Even accounting for winter weather and a small chance of injury or limited snaps, a 50‑yard performance is well within his normal range.  
+
+**PROBABILITY: 0.75**"
+KXLALIGA2GAME-26DEC20ALBMAL-ALB,groq,openai/gpt-oss-120b,v1,2026-12-16T22:45:38Z,0.3100,"Albacete will be playing at home, which gives them roughly a 10‑15 percentage‑point boost over their baseline strength. Mallorca, even if relegated to Segunda, typically retain a higher‑quality squad and are generally favoured in head‑to‑head match‑ups. Considering recent form, squad depth, and home advantage, Albacete’s chance of winning after 90 minutes plus stoppage is likely in the low‑30 % range.
+
+PROBABILITY: 0.31"
+KXLOWTPHIL-26DEC17-T31,groq,openai/gpt-oss-120b,v1,2026-12-16T22:45:50Z,0.6000,"Philadelphia’s historical average minimum temperature for mid‑December hovers around 33 °F, with the 31 °F threshold sitting just a couple of degrees below the mean. Daily lows in the region typically vary by about ±7 °F, giving roughly a 55‑65 % chance that any given night will stay above 31 °F. A modest upward trend in winter temperatures over recent decades nudges the odds slightly higher, while natural variability still leaves a sizable chance of colder spells. Balancing these factors, the best estimate is that the minimum temperature on 17 Dec 2026 will exceed 31 °F about 60 % of the time.
+
+PROBABILITY: 0.60"
+KXHIGHTLV-26DEC17-B61.5,groq,openai/gpt-oss-20b,v1,2026-12-16T22:46:03Z,0.1800,"Typical December temperatures in Las Vegas average around 58 °F for the high. Occasional warm spells can push the maximum into the 60‑plus range, but temperatures of 61‑62 °F are still above the usual mean and are not common on a given winter day. Taking into account typical weather variability and the mild warming trend projected by climate models, the chance that the daily maximum will fall within the narrow 61‑62 °F window on a specific December day is modest. A reasonable estimate is about one chance in five.  
+
+PROBABILITY: 0.18"
+KXJLEAGUETOTAL-26DEC19GAMMAC-5,groq,openai/gpt-oss-20b,v1,2026-12-16T22:46:08Z,0.1200,"The J1 League typically sees about 2.5–2.7 goals per game. Gamba Osaka is an attacking side that usually scores 2–3 goals per match, while Machida Zelvia is a lower‑mid table team that averages around 1.5–2 goals. Combining their recent form, the expected total for this fixture is roughly 3.5–4.0 goals.  
+
+Over 4.5 goals would therefore require an unusually high‑scoring game (at least five goals). Historically, only about 10–15 % of J1 matches exceed 4.5 goals, and this specific matchup’s teams rarely produce that many. Considering the typical goal distribution and the teams’ offensive output, a realistic estimate of the probability that over 4.5 goals will be scored is around **0.12** (12 %).  
+
+PROBABILITY: 0.12"
+KXHIGHTEWR-26DEC17-B46.5,groq,openai/gpt-oss-20b,v1,2026-12-16T22:46:13Z,0.1500,"The December average high for Newark is roughly 44‑45 °F with a standard deviation of about 3–4 °F. A maximum of 46‑47 °F lies roughly one to one‑and‑a‑half standard deviations above the mean, a band that historically occurs in roughly 10‑20 % of Dec 17 days. Accounting for slight climate‑warming trends and the possibility of a mild high‑pressure spell, a realistic estimate is about a 15 % chance that the max falls in that window.  
+
+PROBABILITY: 0.15"
+KXSPRLVL-26DEC23-T260,groq,openai/gpt-oss-20b,v1,2026-12-16T22:46:17Z,0.0700,"The U.S. Strategic Petroleum Reserve (SPR) has historically fluctuated between roughly 160 M and 220 M barrels, with a gradual upward trend over the past decade. Even during periods of higher oil prices or geopolitical tensions, the SPR rarely surpassed 240 M barrels; the most recent peak was just above 250 M barrels in early 2024. The 260 M‑barrel threshold would require an unprecedented draw or accumulation beyond the current trajectory, and no indications suggest that the Treasury or OPEC‑related actions will push the reserve that high by mid‑2026. Taking into account the historical upper bounds, the scheduled drawdown schedule for that week, and the lack of any extraordinary catalyst, the market’s outcome is expected to be *NO* with a small but non‑zero chance of exceeding the threshold.
+
+PROBABILITY: 0.07"
+KXNCAAMBGAME-26DEC20JKSTSLU-JKST,groq,openai/gpt-oss-20b,v1,2026-12-16T22:46:22Z,0.0500,"Jackson St. is a smaller, historically‑black program from the SWAC with a modest track record against mid‑western conference teams. Saint Louis is a larger, higher‑ranking program that routinely outperforms SWAC opponents, especially on the road. With the game scheduled for December 20, 2026, and no exceptional roster changes or injury news, the odds favor Saint Louis. A reasonable estimate of Jackson St.’s win probability is roughly 5 %.
+
+PROBABILITY: 0.05"
+KXHIGHNY-26DEC17-B45.5,groq,openai/gpt-oss-20b,v1,2026-12-16T22:46:27Z,0.0700,"The typical December high in New York City hovers around 40–45 °F; a 45–46 °F maximum is a narrow band near the very top of the historical range. Historical records for Dec 17 show only a handful of instances at or above 45 °F in the past 30 years, and even with recent warming the probability remains modest. Given the climate trend and the tight temperature window, a reasonable estimate is around 7 %.  
+PROBABILITY: 0.07"
+KXSERIEASCORE-26DEC18FROLAZ-FRO1LAZ2,groq,openai/gpt-oss-20b,v1,2026-12-16T22:46:31Z,0.0700,"Lazio has a solid attacking squad and a strong home record, while Frosinone is a lower‑table Serie A side. In recent Serie A fixtures between similarly mismatched teams, the probability that the stronger team wins 2‑1 is roughly 8 %—a 50 % win chance combined with a 16 % chance that the final tally is exactly 2‑1. Accounting for the specific match context (home advantage, recent form, typical scoring distribution) brings that figure to about **7 %**.
+
+PROBABILITY: 0.07"
+KXNFLTDPROT-26DEC20INDTEN-TENNSINGLETON32-1,groq,openai/gpt-oss-20b,v1,2026-12-16T22:46:37Z,0.0200,"The player is a low‑profile, backup wide‑receiver on the Titans roster, with limited targets in a mid‑season matchup against the Colts.  Historically, such players score a touchdown in roughly 1–3 % of games, so I estimate about a 2 % chance that Nicholas Singleton will cross the 1‑touchdown threshold in this contest.  
+PROBABILITY: 0.02"
+KXTACAPORTTOTAL-26DEC17LEIFCP-6,groq,openai/gpt-oss-20b,v1,2026-12-16T22:46:42Z,0.0250,"Over 5.5 goals in a professional Portuguese cup match is very rare; historically, only about 1–3 % of games reach six or more goals. Porto’s strong offensive record makes a high‑scoring win slightly more likely than a typical league match, but Leiria’s relative weakness also increases the chance of a blowout. Even so, the probability stays low, roughly a few percent.  
+PROBABILITY: 0.025"
+KXEREDIVISIESPREAD-26DEC19FCUHEE-FCU3,groq,openai/gpt-oss-20b,v1,2026-12-16T22:46:46Z,0.0700,"Utrecht is the home side and generally has a stronger squad than Heerenveen, with a better goal‑scoring record in recent Eredivisie matches. However, a win margin of three or more goals is uncommon in Dutch league fixtures, especially between two mid‑table teams where defenses tend to hold. Taking into account the home advantage, recent form, and typical scorelines, I estimate the chance that Utrecht beats Heerenveen by more than 2.5 goals in the 90 minutes to be low but not negligible.
+
+PROBABILITY: 0.07"
+KXNFLPASSATT-26DEC17SFLAC-LACJHERBERT10-31,groq,openai/gpt-oss-20b,v1,2026-12-16T22:46:56Z,0.6800,"Justin Herbert has historically averaged roughly 30‑35 passing attempts per NFL game. The 49ers’ offensive scheme is pass‑heavy, especially in late‑season matchups where a win is crucial. Against a strong Los Angeles defense, the game is likely to be a high‑tempo affair, making 31+ attempts very plausible. However, there remain risks: injury, game‑plan shifts toward the run, or a defensive shut‑down that could reduce his attempt count. Given these factors, I estimate a roughly 68 % chance that Herbert will reach 31+ passing attempts in the December 17, 2026 game.
+
+PROBABILITY: 0.68"
+KXT20MATCH-26DEC180230BAHMDV-MDV,groq,openai/gpt-oss-20b,v1,2026-12-16T22:47:06Z,0.4200,"Maldives has historically performed slightly better in T20I play than Bahrain and will be playing at home in the tri‑series, giving them a modest edge.  However, both sides are lower‑tier ICC members and T20 matches are highly volatile, so the win probability is only modestly above 50 %.  A realistic estimate for the market resolving “YES” (Maldives wins) is roughly 40–45 %.  
+
+PROBABILITY: 0.42"
+KXHIGHPHIL-26DEC17-B45.5,groq,openai/gpt-oss-20b,v1,2026-12-16T22:47:17Z,0.0700,"The event requires the Philadelphia maximum temperature on 17 Dec 2026 to fall between 45 °F and 46 °F, a very narrow window compared to typical December highs (which hover around 40–45 °F with a spread of ~5–6 °F). Historical Dec temperature records show that such a range is hit roughly once every 15–20 days in a month, giving an approximate daily probability of about 5–7 %. Accounting for modest warming trends and the randomness of a single day, I estimate the probability that the market resolves YES to be around 7 %.  
+
+PROBABILITY: 0.07"
+KXHIGHTTTN-26DEC17-B44.5,groq,openai/gpt-oss-20b,v1,2026-12-16T22:47:27Z,0.0200,"The climate in Trenton during mid‑December is typically cold, with average maximum temperatures in the mid‑30 °F range and a 1‑σ spread of roughly 5–7 °F.  A maximum temperature of 44–45 °F would therefore be about 1–2 σ above the mean, placing it in the upper tail of the distribution.  Accounting for occasional mild spells, the probability of a maximum falling into that narrow 1‑degree interval is only a few percent.  
+
+**PROBABILITY: 0.02**"
+KXEFLCHAMPIONSHIPTOTAL-26DEC19MIDPOR-6,groq,openai/gpt-oss-20b,v1,2026-12-16T22:47:37Z,0.0200,"The typical average for an EFL Championship match is roughly 2.5–3 goals per game. The odds of a game reaching six or more goals are historically low – usually around 1–2 % of all matches. Middlesbrough and Portsmouth have not shown any particular propensity for unusually high‐scoring games, and no major factors (e.g., extreme weather, injuries, or tactical changes) are known to skew the scoreline significantly for this fixture.
+
+Given these considerations, a reasonable estimate for the probability that the match will finish with more than 5.5 goals (i.e., 6 or more) is approximately 2 %.
+
+PROBABILITY: 0.02"
+KXNFLRECYDS-26DEC20DETMIN-DETASTBROWN14-50,groq,openai/gpt-oss-20b,v1,2026-12-16T22:47:47Z,0.7400,"Amon‑Ra St. Brown has consistently been Detroit’s primary target, averaging over 110 receiving yards per game in recent seasons and recording 10–12 games of 50+ yards each year. Assuming he remains healthy and the Lions maintain their pass‑heavy offense, the probability that he will cross the 50‑yard threshold in any given game is roughly 70–75 %. The Vikings’ defensive backfield is solid but not elite, and weather on Dec 20 is typical for late‑season games, so no significant downgrade is expected. Thus, the likelihood that the market resolves YES is about **0.74**.
+
+PROBABILITY: 0.74"
+KXLALIGA2GAME-26DEC20ALBMAL-ALB,groq,openai/gpt-oss-20b,v1,2026-12-16T22:47:57Z,0.2700,"Albacete is historically a weaker side than Mallorca, and both clubs are likely competing in the same division (La Liga 2).  Given typical league performance, recent form, and the absence of any extraordinary news (e.g., major injuries or managerial changes), a realistic estimate for Albacete winning the match on December 20, 2026 is roughly 25–30 %.  A conservative figure that reflects the underdog status while allowing for a decent chance of an upset is 27 %.  
+
+PROBABILITY: 0.27"
+KXLOWTPHIL-26DEC17-T31,groq,openai/gpt-oss-20b,v1,2026-12-16T22:48:07Z,0.6500,"The December 17 minimum in Philadelphia is typically near the low‑30 °F range. Historically, the probability that a December night dips below 31 °F is roughly 35–40 %, so the complementary chance (above 31 °F) is about 60 %. Recent warming trends and the relatively mild average low for the city suggest the likelihood is a bit higher than historical. A reasonable estimate for the market resolving “YES” is therefore around **65 %**.  
+
+PROBABILITY: 0.65"
+KXHIGHTLV-26DEC17-B61.5,groq,qwen/qwen3.8-27b,v1,2026-12-16T22:48:15Z,0.0900,"   *   However, we must consider that the ""maximum temperature"" is a discrete recorded value. If the resolution is based on the integer reading, the probability mass is concentrated on specific integers.
+    *   Let's look at historical frequencies for Dec 17 in Las Vegas.
+        *   Highs in the 60s are common.
+        *   Highs in the 50s are common.
+        *   Highs in the 70s are less common.
+    *   The specific values 61 and 62 are near the median.
+    *   In a normal distribution, the peak probability density is at the mean. If the mean is 62, the bucket 61-62 is near the peak. The probability of falling into any specific 1°F bucket near the mean is roughly $0.39 / \sigma \approx 0.39/4.5 \approx 8.6\%$.
+    *   If the bucket includes both 61 and 62 (i.e., the reading is 61 or 62), the probability would be double, roughly 15-17%.
+    *   Standard prediction market rules for temperature usually define the range as $[Lower, Upper)$. So 61-62 means $61 \le T < 62$. This is a 1-degree width.
+    *   Therefore, the probability is approximately 8-10%.
+
+    Let's refine the forecast. December 17, 2026 fall on a Wednesday. No specific weather model data is provided, so we assume climatological neutrality.
+    Range: 1 degree.
+    Location: Las Vegas.
+    Season: Late Autumn/Early Winter.
+    Delta T: ~15-20.
+    Variance is higher than in summer.
+    
+    Let's assume a typical probability for a 1-degree bin near the mean in Vegas in December is around 9%.
+
+PROBABILITY: 0.09"
+KXJLEAGUETOTAL-26DEC19GAMMAC-5,groq,qwen/qwen3.8-27b,v1,2026-12-16T22:48:46Z,0.1300,"s in their home stadium (Panasonic Stadium Suita). Home teams in J1 tend to score slightly more. Gamba often has a solid attack but can be defensively vulnerable against high-pressing teams.
+    *   **Machida Zelvia:** A mid-table to upper-mid-table team that has shown improvement. They are capable of scoring but also concede regularly.
+3.  **Goal Distribution:**
+    *   The probability of a soccer match ending with 0, 1, or 2 goals is relatively high.
+    *   The probability of 3 or 4 goals is moderate.
+    *   The probability of 5 or more goals (required for ""Over 4.5"") is the ""tail"" of the distribution.
+    *   In major leagues, the percentage of games finishing with 5+ goals is typically between 10% and 15%.
+    *   Specifically for J1, looking at historical data, roughly 12-14% of matches end with 5 or more goals.
+4.  **Matchup Dynamics:** Neither Gamba nor Machida is an extreme ""high-scoring"" anomaly that would drastically skew this probability. A prediction of ""Over 4.5"" is a high-variance bet. While both teams can score, for over 4.5 to happen, it requires a high-scoring result (e.g., 3-2, 4-1, 4-2, 5-0, etc.). This is not the most likely outcome.
+
+Based on standard Poisson distributions for J1 League matches with an average total of ~2.7-2.9 goals, the probability of 5+ goals is approximately 12-14%. Given that this is a specific matchup in December (late season, potentially higher stakes or fatigue), the probability remains in this standard range.
+
+PROBABILITY: 0.13"
+KXSPRLVL-26DEC23-T260,groq,qwen/qwen3.8-27b,v1,2026-12-16T22:49:53Z,0.9800,"To estimate the probability, we must look at the current state of the US Strategic Petroleum Reserve (SPR) and recent trends.
+
+1.  **Current Stock Levels:** As of late 2024 and into 2025, the SPR held approximately 415–420 million barrels. Under the administration's policies, there has been a mix of releases for price stabilization and subsequent buys.
+2.  **The Threshold:** The market asks if the level is *above* 260 million barrels.
+3.  **Comparison:** The current level (~400+ million barrels) is significantly higher than the 260 million barrel threshold.
+4.  **Volatility Assessment:** For the SPR to drop below 260 million barrels in the span of roughly two months (from mid-2026 to early 2026 data release), there would need to be a massive, unprecedented emergency release or a data anomaly. Historically, the SPR has not dropped below 300 million barrels since the 1990s, and a drop to 260 million would represent a loss of roughly 150 million barrels over a few weeks. This is physically and procedurally highly unlikely without a declared national catastrophe involving a massive, sustained release order that also pauses all refilling—a scenario with very low probability.
+
+Given that the SPR is currently well above 260 million barrels and the capacity/volume change required to breach that lower bound in a short timeframe is extreme, the probability of it staying above 260 million is extremely high.
+
+PROBABILITY: 0.98"
+KXNCAAMBGAME-26DEC20JKSTSLU-JKST,groq,qwen/qwen3.8-27b,v1,2026-12-16T22:50:14Z,0.1000,"kson State University (JSU) competes in the Southwestern Athletic Conference (SWAC), which is an HBCU conference generally classified as a lower tier in NCAA Division I basketball. Saint Louis University (SLU) competes in the Atlantic 10 Conference (A-10), which is a mid-major conference with a significantly higher level of competition and recruiting profile.
+2.  **Historical Context**: In non-conference matchups between SWAC and A-10 teams, the A-10 team is almost universally favored. While upsets occur, the gap in talent, coaching resources, and athletic department budget is substantial.
+3.  **Scheduling Context**: A game on December 20th is likely a non-conference neutral or away game for one of the teams. If Saint Louis is hosting, they are heavily favored. If it is a neutral site or at Jackson State, the odds shift slightly but rarely enough to make the underdog more than a long shot. In modern college basketball, an A-10 team playing a SWAC team is typically a high double-digit point favorite.
+4.  **Probability Estimation**: For a mismatch of this magnitude (Mid-Major vs. HBCU SWAC), the underdog (Jackson State) typically has a win probability ranging from 5% to 15%. Given that Saint Louis is a more established competitive program in the national landscape, and assuming standard form, Jackson State's chances are low. A reasonable estimate for the underdog in such a mismatch is around 10-12%.
+
+Therefore, the probability of Jackson State winning is low.
+
+PROBABILITY: 0.10"
+KXHIGHNY-26DEC17-B45.5,groq,qwen/qwen3.8-27b,v1,2026-12-16T22:50:39Z,,", ""45-46"" means the temperature is 45°F or 46°F. If it's discrete integers, we sum the probabilities for T=45 and T=46.
+    
+    If T is rounded to the nearest degree:
+    $P(45) + P(46)$.
+    If $\mu=44, \sigma=7$:
+    $P(44.5 \le T < 45.5) + P(45.5 \le T < 46.5)$.
+    This is a 2-degree wide region from 44.5 to 46.5.
+    Midpoint 45.5.
+    $Z_{lower} = (44.5 - 44)/7 \approx 0.07$.
+    $Z_{upper} = (46.5 - 44)/7 \approx 0.36$.
+    $P(Z < 0.36) \approx 0.6406$.
+    $P(Z < 0.07) \approx 0.5279$.
+    Diff $\approx 0.112$ or 11.2%.
+    
+    If the market resolves ""Yes"" if the *recorded* max temperature is 45 or 46 (integers), the probability is roughly 10-12%, assuming the mean is close to 44-45.
+    
+    If the market means the continuous temperature is in the range [45, 46], the probability is ~5-6%.
+    
+    Standard betting market conventions for ""temperature range"" usually imply the discrete reported high. The reported high is an integer. So it is likely asking for $P(\text{High} \in \{45, 46\})$.
+    
+    Let's refine the mean. Central Park December 17 average high is historically around 44°F.
+    Let's use $\mu = 44, \sigma = 7$.
+    Probability of High = 45 (range 44.5 to 45.5):
+    $Z_1 = (44.5-44)/7 = 0.071$.
+    $Z_2 = (45.5-44)/7 = 0.214$.
+    $P(Z < 0.214) \approx 0.585$.
+    $P(Z < 0.071) \approx 0.528$.
+    $P(45) \approx 0.057$.
+    
+    Probability of High = 46 (range 45.5 to 46.5):
+    $Z_2 = 0.214$.
+    $Z_3 = (46.5-44)/7 = 0.357$.
+    $P(Z < 0.357) \approx 0."
+KXSERIEASCORE-26DEC18FROLAZ-FRO1LAZ2,groq,qwen/qwen3.8-27b,v1,2026-12-16T22:51:01Z,0.0800," accounts for roughly 6-8% of all match outcomes where the favorite wins, and perhaps 2-3% of *all* match outcomes.
+3.  **Team Strength Differential**: Lazio is significantly stronger than Frosinone. This increases the probability of Lazio winning, but lowers the probability of a close-margin game like 2-1 compared to a 2-0 or 3-0 win. Conversely, if Frosinone is competitive, 2-1 is a very common ""clean win"" score.
+4.  **Base Rate**: The probability of any specific scoreline (e.g., 2-1) in a professional football match typically ranges from 5% to 12%, depending on the teams. For a strong favorite winning 2-1, the probability usually sits around 8-10%. However, since we are looking at a *specific* result out of all possible results (Lazio win 2-1), we need to factor in the likelihood of that exact score occurring vs. other Lazio wins (1-0, 2-0, 3-0, etc.).
+    *   If Lazio is a heavy favorite, 1-0 and 2-0 might be more likely than 2-1.
+    *   If the teams are closer, 2-1 is very common.
+    *   Given the ""Lazio vs Frosinone"" pairing (assuming Frosinone is the lower-ranked team based on recent history), Lazio is the clear favorite. The most likely score for a favorite is often 1-0 or 2-0. A 2-1 score implies Frosinone scores, which is less likely than a shutout for a dominant team, but still very common.
+    *   A reasonable estimate for a specific 2-1 home/away win in a skewed matchup is approximately 7-9%.
+
+Therefore, I place the probability at roughly 8%.
+
+PROBABILITY: 0.08"
+KXNFLTDPROT-26DEC20INDTEN-TENNSINGLETON32-1,groq,qwen/qwen3.8-27b,v1,2026-12-16T22:51:23Z,0.1000,"ractice squad member elevated to the active roster, the odds are long.
+    *   Without specific 2026 season context, we must rely on general priors for NFL running backs who are not guaranteed starters. The average probability for *any* named non-star running back to score a TD in a specific random game is quite low, often under 15%.
+    *   Let's consider the ""Protected"" aspect. This usually refers to the market structure (e.g., player game canceled = push or no), but doesn't change the probabilistic outcome of the stat itself.
+    *   Given the lack of confirmed 2026 roster status and the low base rate for a non-elite RB to score in a single game, a conservative estimate is around 10-15%. If he is a starter, it might be 25%. If he is a backup, it's <10%. Given the obscurity of his role in these specific teams in the hypothetical 2026 timeline, a mid-single-digit to low-double-digit probability is appropriate. Let's assume he is a viable fantasy option (hence the market), which implies he is active and has touches. A typical ""backup RB"" prop at 1+ TD is often priced around 8-12%.
+
+Let's refine:
+*   If he is the **primary** RB for either team: ~25-30%.
+*   If he is the **backup** RB: ~10-15%.
+*   If he is a **special teams** guy or inactive: ~0-2%.
+
+Since a market exists, he is likely active. In the NFL, there are many active RBs. The probability of *that specific* RB scoring is low. Most active backup RBs score in 0-10% of their games. I will estimate 10%.
+
+PROBABILITY: 0.10"
+KXEREDIVISIESPREAD-26DEC19FCUHEE-FCU3,groq,qwen/qwen3.8-27b,v1,2026-12-16T22:52:31Z,0.0600," portion will be by 1 or 2 goals.
+    *   The subset of wins that are by 3+ goals is a smaller fraction.
+    *   Let's break it down:
+        *   P(Utrecht Win) ≈ 0.45
+        *   P(Win by >= 3 | Win) ≈ 0.15 (This is an optimistic estimate for a home team against a non-bottom team; typically it's closer to 10-12%).
+        *   Combined Probability ≈ 0.45 * 0.15 ≈ 0.0675.
+
+Let's refine the ""Win by 3+"" statistic. In the Eredivisie, high-scoring games occur more often than in Germany, but 3+ goal margins are still rare.
+*   Scenario 3-0: ~2-3%
+*   Scenario 4-0: ~1%
+*   Scenario 4-1: ~1%
+*   Scenario 5-1+: Negligible (<0.5%)
+*   Total P(Margin >= 3) for a home favorite ≈ 4-6%.
+
+If the teams are more evenly matched (which is common in the Eredivisie for these two), the win probability drops to ~40%, but the conditional probability of a blowout might stay similar or drop slightly because close games are more likely.
+
+Let's assume:
+*   P(Utrecht Win) = 0.40
+*   P(Margin >= 3 | Win) = 0.12
+*   Result = 0.048
+
+If Utrecht is significantly stronger (e.g., Heerenveen is struggling):
+*   P(Utrecht Win) = 0.50
+*   P(Margin >= 3 | Win) = 0.15
+*   Result = 0.075
+
+Given that prediction markets price in uncertainty, and ""more than 2.5 goals"" is a substantial underdog outcome for any specific team match, the probability is likely in the low single-digit percentage range. A reasonable estimate for a home team winning by 3+ goals in a standard Eredivisie fixture is around 5-7%.
+
+PROBABILITY: 0.06"
+KXT20MATCH-26DEC180230BAHMDV-MDV,groq,qwen/qwen3.8-27b,v1,2026-12-16T22:53:44Z,0.2500,"pset.
+    *   Typically, a favorite of this magnitude (Bahrain over Maldives) might give odds around 1.50 to 2.00 (implying a 50-65% win chance for Bahrain, or 35-50% for Maldives) if the gap isn't massive. But looking at ICC rankings trends, the gap is wider. Bahrain is consistently more competitive.
+    *   Let's adjust for ""Underdog"" stats. In associate cricket, a team 10-15 spots below has roughly a 20-30% chance of winning on a good day. If the rankings suggest Bahrain is significantly higher (which is likely), the Maldives' chance drops further.
+    *   Comparing to similar markets: In T20Is, the favorite usually wins about 70-80% of the time against much weaker opponents. This leaves the underdog with a 20-30% chance.
+    *   However, if we consider that Bahrain is not a ""strong"" favorite in the context of all cricket, but just a stronger associate team, the line might be closer. But given the ""Professional"" designation and the specific tri-series context, Bahrain is expected to win.
+    *   I will estimate the Maldives' chance of pulling off the upset at approximately 25-30%. Given that cricket is one game (high variance), the underdog has a non-negligible chance. If Bahrain is favored at, say, 4/1 (80% chance), the Maldives is at 1/4 (20%). If Bahrain is favored at 3/1 (75%), Maldives is at 25%. If Bahrain is favored at 2/1 (67%), Maldives is at 33%.
+    *   Bahrain is likely to be around a 75-80% favorite. Therefore, Maldives is a 20-25% underdog.
+
+PROBABILITY: 0.25"
+KXHIGHTTTN-26DEC17-B44.5,groq,qwen/qwen3.8-27b,v1,2026-12-16T22:54:51Z,0.1200,"0% of days might see highs $\ge$ 44°F, but not all of those will be $\le$ 45°F.
+    *   Consider the spread:
+        *   Cold days: Highs in 30s (Probability: ~20-25%)
+        *   Average days: Highs in 40s (Low 40s: ~20%, Mid 40s: ~20%, Upper 40s: ~15%)
+        *   Warm days: Highs $\ge$ 50°F (Probability: ~5-10%)
+    *   The target range is 44-45°F. This falls within the ""Mid to Upper 40s"" bucket. If the ""Mid 40s"" (43-45) has a ~20-25% chance, the specific 2-degree window of 44-45 would likely carry a probability of roughly 10-15%.
+    *   Additionally, 2026 is not correlated with any specific El Niño or La Niña pattern known today with high confidence for winter 2026-2027, so climatological baseline is the best estimator. However, recent trends suggest slightly warmer winters, which might slightly increase the probability of higher temperatures.
+    *   Let's refine the estimate. A normal high is ~42°F. A 2°F deviation upward is within 1 standard deviation (if std dev is ~5°F). In a normal distribution, the probability of being within a specific 2-degree bin near the mean is roughly $2 / (\sigma \sqrt{2\pi}) \approx 2 / (5 \times 2.5) \approx 0.16$.
+    *   Therefore, a probability around 10% to 15% is reasonable. It is a plausible outcome, but not the most likely single outcome (which would be closer to 40-42°F).
+
+Given the narrowness of the 44-45°F band relative to the typical mid-December variance in Trenton, the probability is low but not negligible.
+
+PROBABILITY: 0.12"
+KXEFLCHAMPIONSHIPTOTAL-26DEC19MIDPOR-6,groq,qwen/qwen3.8-27b,v1,2026-12-16T22:55:08Z,0.0600," 0.067$
+        *   $P(X=1) \approx 0.182$
+        *   $P(X=2) \approx 0.246$
+        *   $P(X=3) \approx 0.221$
+        *   $P(X=4) \approx 0.149$
+        *   $P(X=5) \approx 0.080$
+        *   Sum ($P(X \le 5)$) $\approx 0.945$
+        *   $P(X \ge 6) \approx 1 - 0.945 = 0.055$ or **5.5%**.
+    *   If we assume a slightly higher mean due to potential high-intensity matchups or attack-oriented styles (e.g., $\lambda = 2.9$):
+        *   Using a standard Poisson table for $\lambda=2.9$, $P(X \ge 6)$ is approximately **4.5% - 5%**.
+    *   Real-world data from recent Championship seasons shows that matches with 6+ goals occur in roughly **5% to 7%** of games.
+
+4.  **Team Specifics**: Without specific 2025/2026 season form data (as this is a future date), we rely on league baselines. Middlesbrough and Portsmouth are typically mid-to-lower table or mid-table contenders rather than the top attacking threats combined against weak defense in a way that consistently generates 6+ goal games. There is no specific narrative (e.g., ""relegation battle,"" ""top attacker vs bottom defense"") provided that would significantly skew the odds higher than the league average.
+
+5.  **Conclusion**: The baseline probability for a professional soccer match to have 6 or more goals is typically between 5% and 7%. Given the lack of extreme situational factors pushing for a high-scoring affair, a conservative estimate centered on the lower end of that historical frequency is appropriate.
+
+PROBABILITY: 0.06"
+KXNFLRECYDS-26DEC20DETMIN-DETASTBROWN14-50,groq,qwen/qwen3.8-27b,v1,2026-12-16T22:55:25Z,0.0000,"is the key. Amon-Ra St. Brown is a 49ers man. He is not in the DET:MIN game. Therefore, he will not record receiving yards in that game.
+
+    *Self-Correction/Refinement:* Is it possible the prompt assumes the user knows ARSB is with Detroit due to outdated training data? The current date is 2026. My training data expects me to know he was traded in late 2024. Therefore, in Dec 2026, he is definitely not a Lion. The probability of him playing in the DET vs MIN game is 0 (unless he was traded back, which is baseless speculation). If he is not in the game, he cannot have 50+ yards in that game.
+
+    Therefore, the probability is effectively 0.
+
+    *Counter-argument:* What if the question meant ""Amon-Ra St. Brown: 50+ receiving yards"" against *his* team, and just mislabeled the opponent? In that case, we look at his projected performance against the team actually playing Detroit (or whoever his team is playing). If we assume the question is just a typo and means ""Will ARSB get 50+ yards in his game on Dec 20?"", the probability is high (approx 55-65%). However, the resolution rules are strict: ""in the Detroit vs Minnesota Pro Football game"". Strict adherence to resolution rules in prediction markets means if the player isn't in that game, it resolves No.
+
+    Given the explicit resolution rule ties the outcome to the specific matchup of Detroit vs Minnesota, and St. Brown is not on either of those rosters (he is on the 49ers), the event cannot occur as described.
+
+PROBABILITY: 0"
+KXLOWTPHIL-26DEC17-T31,groq,qwen/qwen3.8-27b,v1,2026-12-16T22:56:33Z,0.6500,", a threshold of 31°F would be below the mean/median.
+    *   Therefore, more than 50% of December days would likely have a low temperature above 31°F.
+    *   However, we are looking for a specific date: Dec 17. There is no specific seasonal event that would skew the probability drastically for that single day compared to the general December climate.
+    *   Given that 31°F is a fairly mild threshold for a winter low in this region (well above freezing, but below the average low), the probability is likely elevated above 50%.
+    *   Let's refine: The average December low in Philadelphia is approximately 34°F to 36°F. The standard deviation is probably around 8-10°F.
+    *   If Mean = 35°F and SD = 9°F:
+        *   Z-score for 31°F = (31 - 35) / 9 = -0.44.
+        *   The probability of being *above* -0.44 standard deviations is approximately 67%.
+    *   If the mean is slightly lower, say 33°F, and SD is 8°F:
+        *   Z-score = (31-33)/8 = -0.25.
+        *   Probability above is approx 60%.
+    *   If the mean is 36°F:
+        *   Z-score = (31-36)/9 = -0.55.
+        *   Probability above is approx 70%.
+
+    Considering climate trends and typical variability, a low > 31°F is a moderately likely outcome, slightly more likely than not. It is not extremely high (like >35°F) nor extremely low (like >20°F). 31°F is a warmish winter morning/night low.
+
+    Therefore, a probability between 0.60 and 0.70 is a reasonable estimate. I will settle closer to 0.65.
+
+PROBABILITY: 0.65"
