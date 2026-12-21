@@ -13249,3 +13249,443 @@ KXNBAGAME-26DEC23CHIMIA-MIA,groq,qwen/qwen3.8-27b,v1,2026-12-20T19:42:33Z,0.4500
 Given the inherent uncertainty and the home court advantage for Chicago, it is unlikely Miami has a >50% chance unless they are significantly stronger. A fair estimate for an away mid-tier team playing a home mid-tier team is slightly below 50%.
 
 PROBABILITY: 0.45"
+KXBOXING-26DEC24NICOLSBERCHE-BERCHE,gemini,gemini-3.5-flash-lite,v1,2026-12-21T22:40:12Z,0.1200,"To estimate the probability of this market resolving YES, we need to consider the matchup between Skye Nicolson and Narymane Benloucif Berche scheduled for December 24, 2026. 
+
+Skye Nicolson is an elite, highly skilled professional boxer and reigning world champion (such as the WBC featherweight titleholder) with an undefeated or near-undefeated record and extensive amateur pedigree (including the 2016 Olympics). Narymane Benloucif Berche is a significantly less established contender or newcomer by comparison at the world championship level. Given the disparity in experience, skill level, and pedigree, Skye Nicolson is heavily favored in this matchup.
+
+Therefore, the probability of an upset where Narymane Benloucif Berche wins is quite low.
+
+PROBABILITY: 0.12"
+KXEFLL11HSPREAD-26DEC22MATLEY-MAT2,gemini,gemini-3.5-flash-lite,v1,2026-12-21T22:40:19Z,0.0800,"To estimate the probability that Mansfield wins by more than 1.5 goals (i.e., by 2 or more goals) in the first half against Leyton Orient in EFL League One:
+
+1. **Scoring Rates in Football:** In professional association football, scoring two or more goals in a single 45-minute half by one team is a relatively rare event. Even for strong favorites playing at home, the expected number of goals scored in a first half typically ranges around 0.6 to 1.0.
+2. **Probability Distribution:** The distribution of goals in a half generally follows a Poisson process. If a team's expected first-half goals are generous (say, around 0.8), the probability of scoring 2 or more goals in that half is roughly $1 - e^{-\lambda}(1 + \lambda) \approx 1 - e^{-0.8}(1.8) \approx 1 - 0.449 \times 1.8 \approx 19\%$. For an average or evenly matched League One fixture (such as Mansfield vs. Leyton Orient), the expected goals for either side in the first half are lower, typically yielding a probability well below 10% for a margin of +1.5 goals at halftime.
+3. **Market Reality:** Prop bets for a specific team covering a large first-half handicap (over 1.5 goals) usually imply low single-digit to low double-digit true odds, heavily favoring the ""No"" outcome.
+
+Weighing the rarity of a team scoring 2+ goals in a single half in professional League One soccer, this outcome is quite unlikely.
+
+PROBABILITY: 0.08"
+KXLOWTMIN-26DEC22-B34.5,gemini,gemini-3.5-flash-lite,v1,2026-12-21T22:40:27Z,0.0300,"To estimate the probability that the minimum temperature in Minneapolis on December 22, 2026, will be 34–35°F according to The Weather Company:
+
+1. **Climatology:** Minneapolis in late December (winter) typically experiences much colder weather, with average daily lows well below freezing (often in the teens or lower single digits Fahrenheit). 
+2. **Unusual warmth:** A minimum temperature of 34–35°F implies that the temperature would remain above freezing for the entire 24-hour period of December 22 (or at least that the low stays warm). While unusual winter warm spells (such as an ""El Niño"" effect, strong southerly flow, or Chinook-like warm air advection) can occasionally push high temperatures above freezing, a *minimum* temperature of 34-35°F in late December is an extreme anomaly (several standard deviations above normal).
+3. **Probability assignment:** While not strictly impossible—weather anomalies do happen—the meteorological baseline for December 22 makes a minimum temperature in this specific narrow range (34–35°F) highly improbable. 
+
+PROBABILITY: 0.03"
+KXPCSALAW-26DEC-27JAN05,gemini,gemini-3.5-flash-lite,v1,2026-12-21T22:40:35Z,0.0100,"To determine the probability that the Protect College Sports Act becomes law before January 5, 2027, we must consider the legislative status of the bill and the remaining time frame. 
+
+Today is December 21, 2026. The 114th Congress (or whichever legislative session is currently active) is nearing its end, and the legislative calendar for late December and early January is typically sparse, with Congress often in recess. For a bill to become law, it must pass both chambers of Congress and be signed by the President (or survive a veto). Given the extremely short window of roughly two weeks—much of which falls over the holidays when Congress is generally not passing major legislation—the probability of this bill being enacted into law within this timeframe is practically zero.
+
+PROBABILITY: 0.01"
+KXHIGHMIA-26DEC22-B80.5,gemini,gemini-3.5-flash-lite,v1,2026-12-21T22:40:47Z,0.1800,"To determine the probability that the maximum temperature in Miami (CLIMIA) on December 22, 2026, will be between 80-81°F according to The Weather Company:
+
+1. **Climatology for Miami in late December:** Miami's average high temperature in late December is typically in the mid-to-high 70s (around 76-78°F). 
+2. **Probability of an 80-81°F day:** While mid-winter days in Miami can occasionally reach 80°F or higher due to warm spells or southerly winds, an exact range of 80-81°F is a narrow 2-degree band. 
+3. **Forecasting horizon:** We are predicting the weather one day in advance (today is Dec 21, looking at Dec 22). However, without real-time meteorological data for this specific future date (since this is a hypothetical simulation), we must rely on general climatological odds for Miami December weather. Temperatures reaching exactly 80-81°F happen on some, but not a vast majority, of warm December days. 
+
+Weighing the typical late-December climatology (where highs mostly sit in the mid-70s, but can touch 80°) against the narrowness of the 2-degree target, a reasonable baseline probability is around 15-20%.
+
+PROBABILITY: 0.18"
+KXLOWTLAX-26DEC22-T49,gemini,gemini-3.5-flash-lite,v1,2026-12-21T22:40:53Z,0.4800,"To estimate the probability that the minimum temperature in Los Angeles (CLILAX) on December 22, 2026, will be greater than 49°F, we consider historical climate normals for late December in downtown Los Angeles. 
+
+In late December, average daily low temperatures in Los Angeles typically hover around 48°F to 50°F. A threshold of >49°F is very close to the climatological median for this time of year. Because daily weather variations in Southern California during winter can easily swing a few degrees above or below normal depending on cloud cover, wind patterns, and incoming frontal systems, a mild night (often associated with high cloud cover acting as a blanket) frequently pushes minimum temperatures above 50°F, while clear, calm nights can drop them into the mid-40s. 
+
+Given historical averages and standard weather variability for late December in LA, the probability of the minimum temperature staying above 49°F is roughly a coin flip, leaning slightly towards average climatology.
+
+PROBABILITY: 0.48"
+KXNFLSPREAD-26DEC27JACDAL-JAC4,gemini,gemini-3.5-flash-lite,v1,2026-12-21T22:41:02Z,0.4000,"To estimate the probability that Jacksonville wins the game against Dallas by over 3.5 points on December 27, 2026, we consider typical NFL point spreads and team strengths. An NFL game featuring a home/away matchup where a team is favored by more than a field goal (3.5 points) represents a moderately confident expectation by oddsmakers, but point spreads of this magnitude are quite common in the NFL. 
+
+Assuming a standard matchup between Jacksonville and Dallas, a point spread typically hovers around a pick'em to a few points either way depending on the season's standings. Without a clear dominant powerhouse status for Jacksonville to consistently blow out opponents by more than a field goal, the probability of winning *and* covering the -3.5 spread is roughly in line with standard NFL game distributions for a moderate favorite, typically around 35% to 45%. Factoring in standard coin-flip variance and the specific 3.5 threshold (which requires winning by 4 or more), a reasonable probability estimate is around 40%.
+
+PROBABILITY: 0.40"
+KXNHL1PTOTAL-26DEC22VGKANA-3,gemini,gemini-3.5-flash-lite,v1,2026-12-21T22:41:08Z,0.0800,"To estimate the probability of over 2.5 goals being scored in the **1st period** of an NHL game between the Vegas Golden Knights and the Anaheim Ducks:
+
+1. **NHL 1st Period Scoring Rates:** Historically and in the current era, NHL teams average about 0.6 to 0.8 goals per team per period, meaning a typical game sees roughly 1.4 to 1.6 goals total in the first period. 
+2. **Threshold of 2.5 Goals:** Scoring 3 or more goals in a single NHL period is relatively rare, typically occurring in less than 10-15% of periods, even in high-scoring matchups. 
+3. **Matchup Context:** While divisional matchups between Vegas and Anaheim can sometimes be high-scoring, the baseline probability for any NHL game to feature $\ge$ 3 goals in the *first period alone* is very low. 
+
+Given these factors, the true probability is well below 20%.
+
+PROBABILITY: 0.08"
+KXNFLFIRSTTD-26DEC25LARSEA-SEATHORTON15,gemini,gemini-3.5-flash-lite,v1,2026-12-21T22:41:20Z,0.0500,"To determine the probability that Tory Horton scores the first touchdown in the specified Los Angeles vs. Seattle game on December 25, 2026, we must consider several factors:
+
+1. **Player and Context**: Tory Horton is a wide receiver (likely drafted and playing in the NFL by the 2026 season following his college career at Colorado State/Nevada). However, predicting the exact player to score the *first* touchdown in a specific professional football game is a low-probability event, as touchdowns are frequently scored by starting running backs on early-game rushes or top-tier wide receivers.
+2. **Base Rates for First Touchdowns**: In typical NFL games, the probability of any single wide receiver scoring the first TD generally ranges from about 5% to 15%, depending on their usage, red-zone target share, and team strength. 
+3. **Uncertainty**: Given this game is scheduled out in late 2026, there is immense variance regarding roster changes, injuries, starting status, and even the exact team contexts (assuming ""Los Angeles R"" refers to the Rams or Chargers and ""Seattle"" to the Seahawks). 
+
+Weighing the baseline odds of a specific wide receiver scoring the game's opening TD against the high uncertainty of a game scheduled years in advance, a conservative estimate places this probability at around 5%.
+
+PROBABILITY: 0.05"
+KXNFLPASSTDS-26DEC25GBCHI-GBJLOVE10-3,gemini,gemini-3.5-flash-lite,v1,2026-12-21T22:41:27Z,0.1800,"To estimate the probability that Jordan Love records 3+ passing touchdowns in the Green Bay Packers vs. Chicago Bears game on December 25, 2026, we consider his typical performance metrics, historical matchups against Chicago, and general NFL quarterback passing touchdown distributions. 
+
+Recording 3 or more passing touchdowns in a single game is a relatively high-variance and uncommon achievement for most NFL quarterbacks, typically happening in roughly 15% to 20% of games for starting QBs, even above-average ones. While Jordan Love is a capable starter, throwing 3+ touchdowns requires a specific game script (e.g., high passing volume, red-zone efficiency, or defensive/special teams short fields). Divisional matchups against the Bears can also be competitive and defensive-minded, and Christmas Day games introduce scheduling anomalies. Accounting for these factors, the probability of him hitting this specific milestone is estimated around 18%.
+
+PROBABILITY: 0.18"
+KXHIGHTSDF-26DEC22-B62.5,gemini,gemini-3.5-flash-lite,v1,2026-12-21T22:41:33Z,0.0800,"To estimate the probability that the maximum temperature at Louisville (CLISDF) on December 22, 2026, will be 62-63°F according to The Weather Company:
+
+1. **Climatology for Louisville in late December**: Normal high temperatures for late December in Louisville, Kentucky, are typically in the low-to-mid 40s (around 42-45°F). A high of 62-63°F is significantly above average—representing an unusually warm winter day, often associated with a strong southerly flow ahead of a cold front.
+2. **Probability of a specific 2-degree bin**: Even in the medium-range weather forecasting window, predicting an exact 2-degree range (62-63°F) a day out is challenging, and climatologically, temperatures hitting that exact range in December happen only a small percentage of the time. 
+3. **Base rate**: Unseasonably warm spikes occur a few times each winter, but spanning precisely 62-63°F is a narrow target. Without real-time forecast data pointing strongly to a specific warm anomaly, we rely primarily on historical frequency, adjusted slightly for weather variability, yielding a low-to-moderate probability typical of narrow weather bins.
+
+PROBABILITY: 0.08"
+KXHIGHNY-26DEC22-B47.5,gemini,gemini-3.5-flash-lite,v1,2026-12-21T22:41:42Z,0.1200,"To estimate the probability that the maximum temperature in New York City (CLINYC) on December 22, 2026, will be 47-48°F according to The Weather Company:
+
+1. **Climatology for late December in NYC:** The historical average high temperature for New York City in late December is typically in the upper 30s to around 40-42°F. A high of 47-48°F is somewhat above normal (mild for winter), but not extremely rare.
+2. **Current Forecast Horizon:** Today is December 21, 2026. Weather forecasts for 1 day out are generally quite accurate, but since I am an AI without real-time meteorological data for this specific future date in a simulated timeline, I must rely on climatological distributions and typical variance. 
+3. **Probability Mass:** A 2-degree bin (47-48°F) represents a narrow range. Even with a mild weather pattern, the chance of hitting this exact 2-degree window is relatively low, typically around 10% to 15% for any specific narrow band near or slightly above normal climatology.
+
+Weighing standard temperature volatility against the narrowness of the 2-degree interval, a reasonable estimate is around 12%.
+
+PROBABILITY: 0.12"
+KXGOOGSHARE-26DEC28-9.1,gemini,gemini-3.5-flash-lite,v1,2026-12-21T22:41:49Z,0.3500,"To estimate the probability that Google's share of text requests on OpenRouter exceeds 9.1% during the week of December 21, 2026, we look at historical trends in OpenRouter model usage. Google's Gemini models (such as Gemini Flash and Gemini Pro) have seen fluctuating adoption rates depending on pricing, performance, and rate limits relative to competitors like Anthropic (Claude) and OpenAI (GPT). 
+
+While Google's models are often very competitively priced and heavily utilized for cost-sensitive tasks, their market share on developer-centric platforms like OpenRouter varies significantly based on recent model releases. A threshold of 9.1% represents a moderate-to-high slice of total platform traffic, given the heavy dominance of Anthropic's Claude models historically on OpenRouter. Without a strong recent surge or a specific dominant model release holding sustained high volume right through late December 2026, reaching or exceeding 9.1% is plausible but faces stiff competition.
+
+Considering the uncertainty of weekly traffic fluctuations and standard model preference trends on the platform, a balanced estimate places the chance around 35%.
+
+PROBABILITY: 0.35"
+KXHIGHPHIL-26DEC22-B49.5,gemini,gemini-3.5-flash-lite,v1,2026-12-21T22:41:56Z,0.1500,"a (CLIPHL) on December 22, 2026, will be between 49°F and 50°F according to The Weather Company:
+
+1. **Climatology for Philadelphia on December 22:** Normal high temperatures in Philadelphia in late December typically average around 43°F to 45°F. 
+2. **Current Forecast Window:** Since today is December 21, 2026, a forecast for the following day is based on short-range numerical weather prediction models, which are generally quite accurate. 
+3. **Target Range Width:** The target range is very narrow—exactly 49°F or 50°F (a 2-degree window). Even if a mild weather pattern is in place (pushing highs above normal into the upper 40s or low 50s), hitting this specific 2-degree bin depends on exact cloud cover, frontal timing, and micro-meteorological factors. 
+4. **Base Rate & Uncertainty:** While a mild anomaly could easily bring temperatures into the high 40s or low 50s, the exact landing on 49-50°F carries standard weather forecasting variance. Given standard model error bars at 24 hours out, a specific 2-degree integer bracket has a moderate probability if the forecast centers around 49-50°F, but without real-time forecast data for this hypothetical future date, we must lean toward climatological and typical distribution odds for winter warm spells, tempered by the narrowness of the bracket.
+
+Weighing the typical weather variance for late December against the possibility of a mild day, a reasonable estimate for hitting this exact 2-degree range is around 15%.
+
+PROBABILITY: 0.15"
+KXNFLRSHYDSPROT-26DEC24HOUPHI-HOUJJORDAN25-20,gemini,gemini-3.5-flash-lite,v1,2026-12-21T22:42:05Z,0.2200,"To estimate the probability that Jawhar Jordan records 20+ rushing yards in the Houston vs Philadelphia professional football game, we need to consider his role on the team and his typical usage. 
+
+As a backup or rotational running back (typically playing behind Dameon Pierce or Joe Mixon, depending on the current roster status in 2026), Jordan's opportunities are generally limited unless there is an injury or a blowout. A threshold of 20 rushing yards is relatively low—achievable on just 3 to 4 carries—but for a player with sporadic playing time, he may not even log multiple rushing attempts in a standard game script. 
+
+Given his limited baseline touches and the uncertainty of game flow, the probability of him clearing this specific yardage mark is modest.
+
+PROBABILITY: 0.22"
+KXEFLL11HTOTAL-26DEC22MATLEY-4,gemini,gemini-3.5-flash-lite,v1,2026-12-21T22:42:11Z,0.0100,"To estimate the probability of over 3.5 first-half goals in an EFL League One match between Mansfield and Leyton Orient:
+
+1. **Base Rates for Soccer Goals:** Scoring 4 or more goals in an entire soccer match is relatively uncommon (roughly 10-15% of matches). Scoring 4 or more goals in just the *first half* is an extreme statistical outlier, typically occurring in less than 1% to 2% of professional matches across top and lower leagues.
+2. **League Context:** EFL League One is generally a competitive and moderately scoring league, but first-half goal explosions of 4+ goals are extremely rare, usually requiring multiple defensive collapses and high variance.
+3. **Conclusion:** Given the extreme rarity of four goals in a single half of football, the true probability is very low.
+
+PROBABILITY: 0.01"
+KXNHLGAME-26DEC27COLANA-COL,gemini,gemini-3.5-flash-lite,v1,2026-12-21T22:42:17Z,0.7000,"To estimate the probability that the Colorado Avalanche defeat the Anaheim Ducks in the NHL game scheduled for December 27, 2026, we look at the relative strengths of both teams. The Colorado Avalanche are historically and currently positioned as a strong playoff contender with elite offensive firepower (featuring players like Nathan MacKinnon and Cale Makar), whereas the Anaheim Ducks are in a rebuilding phase and generally weaker in the standings. 
+
+When playing at home (assuming standard NHL scheduling where this is likely in Denver, though even on the road), Colorado would be heavily favored against Anaheim. Factoring in typical NHL game probabilities, a top-tier team against a rebuilding team usually yields a win probability in the range of 65% to 75%.
+
+PROBABILITY: 0.70"
+KXNFLTOTAL-26DEC27LACMIA-42,gemini,gemini-3.5-flash-lite,v1,2026-12-21T22:42:27Z,0.5000,"To estimate the probability that the Los Angeles Chargers and the Miami Dolphins (implied by ""Los Angeles C vs Miami"") combine for over 41.5 points in their NFL game on December 27, 2026, we consider typical NFL totals. 
+
+The standard average total points line in the NFL hovers around 43 to 45 points, and a line of 41.5 is slightly below average, reflecting either conservative offensive expectations or defensive matchups. However, 41.5 is a common threshold that roughly splits a normal distribution of game scoring outcomes, translating to about a 50% chance depending on the specific offensive and defensive strengths of the teams involved. Given standard variance in NFL scoring and the placement of this total slightly below league average, a reasonable estimate for the over hitting is around 48-52%.
+
+PROBABILITY: 0.50"
+KXBOXING-26DEC24NICOLSBERCHE-BERCHE,groq,openai/gpt-oss-120b,v1,2026-12-21T22:42:33Z,0.2500,"Skye Nicolson is an established world champion with a strong record at featherweight, while Narymane Benloucif Berche is largely unknown in the boxing scene, giving Nicolson a clear experience and skill edge. With no notable recent victories or high‑profile wins for Berche, the odds favor Nicolson. Barring a major upset, the chance that Berche pulls off a win is modest.
+
+PROBABILITY: 0.25"
+KXEFLL11HSPREAD-26DEC22MATLEY-MAT2,groq,openai/gpt-oss-120b,v1,2026-12-21T22:42:46Z,0.0300,"Mansfield are playing at home against a side of roughly equal quality. In League One, matches are typically low‑scoring, and a 2‑goal lead at halftime occurs in only a few percent of games. Mansfield’s overall win probability at home is about 55 %, but the odds of converting that into a 2‑goal halftime advantage are much lower – roughly one‑third to one‑half of their total win chance. Accounting for normal variance in form, injuries and the rarity of large first‑half margins, a reasonable estimate is that Mansfield will be ahead by at least 2 goals at the break in about 3 % of such fixtures.
+
+PROBABILITY: 0.03"
+KXLOWTMIN-26DEC22-B34.5,groq,openai/gpt-oss-120b,v1,2026-12-21T22:42:58Z,0.0100,"A Minneapolis December night normally runs well below freezing; the long‑term average daily minimum in late December is about 10 °F, with the 90th percentile around 25 °F. Temperatures as high as the mid‑30s are rare, typically occurring only during unusually warm air‑mass events. Looking at historical records, a minimum of 34–35 °F on a specific December day has been observed in roughly 1–2 % of Decembers over the past several decades. Accounting for a modest warming trend that might increase the odds by a few tenths of a percent, the chance that the minimum temperature on 22 Dec 2026 will fall exactly in the 34‑35 °F band is on the order of one in a hundred.
+
+PROBABILITY: 0.01"
+KXPCSALAW-26DEC-27JAN05,groq,openai/gpt-oss-120b,v1,2026-12-21T22:43:12Z,0.1200,"The Protect College Sports Act would need to clear both chambers of Congress and be signed within roughly two weeks—a very tight window. As of late December 2026 the bill has not yet been reported out of committee, and with a split Senate and a potentially contentious partisan environment, rapid movement through all legislative steps is unlikely. While the issue of athlete compensation enjoys broad popular support, the procedural and political hurdles make a swift enactment improbable.  
+
+**Estimated probability of passage by Jan 5 2027:** low, around one‑in‑ten.
+
+PROBABILITY: 0.12"
+KXHIGHMIA-26DEC22-B80.5,groq,openai/gpt-oss-120b,v1,2026-12-21T22:43:24Z,0.0600,"Miami’s historical December maximum temperature averages about 75 °F with a typical day‑to‑day spread of roughly 5 °F.  Using a normal approximation, the chance that the max falls in the 1‑degree band 80‑81 °F is the area between z≈1.0 and z≈1.2, roughly 4‑5 %.  Allowing for a modest warming trend that may raise the mean by a couple of degrees and for occasional warm fronts adds a few percent, putting the overall likelihood in the low single‑digit range.  
+
+PROBABILITY: 0.06"
+KXLOWTLAX-26DEC22-T49,groq,openai/gpt-oss-120b,v1,2026-12-21T22:43:37Z,0.6600,"Los Angeles’ winter night lows usually fall in the mid‑40s °F, with historical December minima ranging roughly from 38 °F to the low‑50s °F. A cutoff of 49 °F sits just above the median of that distribution, and recent warming trends have nudged nightly lows upward a few degrees over the past decades. Taking the historical frequency, the modest upward trend, and the chance of an atypical cold snap into account, the chance that the minimum temperature on 22 Dec 2026 exceeds 49 °F is likely a little above 50 % but well short of certainty.
+
+**PROBABILITY: 0.66**"
+KXNFLSPREAD-26DEC27JACDAL-JAC4,groq,openai/gpt-oss-120b,v1,2026-12-21T22:43:50Z,0.3300,"Jacksonville will be the home team, giving them about a three‑point advantage. Dallas has traditionally fielded a stronger roster, but the Jaguars have been competitive this season and have a solid defense that can keep games close. Assuming a roughly 55 % chance that Jacksonville stays within three points of Dallas (i.e., either wins or loses by ≤3), the chance they actually win by more than three points is lower—about 60 % of those close games. Multiplying yields roughly a 33 % chance of a Jacksonville win by >3.5 points.
+
+PROBABILITY: 0.33"
+KXNHL1PTOTAL-26DEC22VGKANA-3,groq,openai/gpt-oss-120b,v1,2026-12-21T22:44:03Z,0.3400,"The first period of an NHL game typically sees about 1.8–2.0 goals total, so scoring more than 2.5 goals (i.e., three or more) is relatively uncommon. Vegas’s offense has been above league average, while Anaheim’s defense has been below average, pushing the expected goal rate in the opening period up to roughly 2.2 goals. Using a Poisson model with λ≈2.2 gives a probability of about 37 % for three or more goals, but adjusting for normal game‑to‑game variance and the possibility of tighter early‑period play brings the estimate down a bit.  
+
+**Estimated probability that the market resolves YES:** roughly one‑third.
+
+PROBABILITY: 0.34"
+KXNFLFIRSTTD-26DEC25LARSEA-SEATHORTON15,groq,openai/gpt-oss-120b,v1,2026-12-21T22:44:16Z,0.0400,"Tory Horton is not a marquee star known for scoring the opening touchdown in a typical NFL matchup, and the first TD can come from a variety of players (quarterback pass, run, defense, special teams). Assuming Horton is a regular‑position player (e.g., RB/WR) on one of the two teams, his chance of being the first scorer is roughly on the order of a few percent, perhaps 3‑5 %. There is a small additional risk the game could be postponed or end without a TD, which further lowers the odds.  
+
+**PROBABILITY: 0.04**"
+KXNFLPASSTDS-26DEC25GBCHI-GBJLOVE10-3,groq,openai/gpt-oss-120b,v1,2026-12-21T22:44:29Z,0.2200,"Jordan Love will be an established starter by the 2026 season, likely in his athletic prime and accustomed to Green Bay’s passing‑focused offense. The Packers typically generate a solid aerial attack, while the Chicago Bears have historically fielded a below‑average pass defense, especially in cold‑weather late‑season games. However, a December 25 matchup at Lambeau Field could bring snow or strong winds that dampen the passing game, and Love’s career‑average touchdown rate (around 1–1.5 per game in recent seasons) suggests that three‑plus TD outings are not routine. Balancing his improving skill set, a favorable matchup, and adverse weather, a reasonable estimate places the chance of him throwing three or more passing touchdowns at roughly one‑in‑five.  
+
+PROBABILITY: 0.22"
+KXHIGHTSDF-26DEC22-B62.5,groq,openai/gpt-oss-120b,v1,2026-12-21T22:44:42Z,0.0120,"Louisville’s historical December climate has an average high of about 43 °F, with the 90th percentile high roughly 55 °F. Days reaching 62–63 °F in December are extremely rare—only a handful of occurrences in the multi‑decadal record, translating to well under 1 % of all December days. Even accounting for recent warming trends, the chance that a specific future Dec 22 will land in the narrow 62‑63 °F window remains on the order of one‑in‑a‑hundred or less.  
+
+**PROBABILITY: 0.012**"
+KXHIGHNY-26DEC22-B47.5,groq,openai/gpt-oss-120b,v1,2026-12-21T22:44:55Z,0.0400,"The daily maximum temperature in New York City in late December normally hovers around 40 °F, with a standard deviation of roughly 9–10 °F.  A 1‑degree interval (47–48 °F) lies about 0.7–0.8 σ above the mean, giving a normal‑approximation probability of about 3–4 %.  Accounting for a modest warming trend and the fact that extreme warm days do occur occasionally, a reasonable calibrated estimate is roughly 4 %.
+
+PROBABILITY: 0.04"
+KXGOOGSHARE-26DEC28-9.1,groq,openai/gpt-oss-120b,v1,2026-12-21T22:45:08Z,0.6800,"Google’s models are a significant but not dominant part of the OpenRouter ecosystem. The platform hosts many providers (OpenAI, Anthropic, Mistral, etc.), and historically Google’s share of text‑request traffic has hovered around the low‑double‑digits. A 9.1 % threshold is modest; even modest growth or a stable user base would keep Google above it, while only a major outage or a sudden shift toward competing models would push it below. Given the lack of any known disruptive events and the typical stability of Google’s market share on the platform, the odds of exceeding 9.1 % this week are comfortably above a coin‑flip but not certain.
+
+**PROBABILITY: 0.68**"
+KXHIGHPHIL-26DEC22-B49.5,groq,openai/gpt-oss-120b,v1,2026-12-21T22:45:21Z,0.0400,"Philadelphia’s historical December high averages about 41 °F with a typical spread of roughly 7 °F. A maximum of 49‑50 °F would be about 1.2 σ above the mean, placing it in the upper few percent of the distribution. Even accounting for occasional warm spells and a modest long‑term warming trend, the chance of the daily high falling in that one‑degree band remains well below 10 %. A reasonable calibrated estimate is roughly 4 %.
+
+PROBABILITY: 0.04"
+KXNFLRSHYDSPROT-26DEC24HOUPHI-HOUJJORDAN25-20,groq,openai/gpt-oss-120b,v1,2026-12-21T22:45:34Z,0.8700,"Jawhar Jordan is listed as a contributing running back on the Houston roster, and even a modest workload in a typical NFL game usually yields well over 20 rushing yards. Barring an unexpected injury, a game‑time decision, or an unusual game flow (e.g., extreme weather or a blowout that limits his carries), a back of his role will almost certainly see at least a couple of carries, which comfortably surpasses the 20‑yard mark. The game is scheduled as a regular‑season matchup with no known impediments, so the odds of a cancellation or major roster change are low. Taking these factors together, the chance of Jordan achieving 20+ rushing yards is high.
+
+**PROBABILITY: 0.87**"
+KXEFLL11HTOTAL-26DEC22MATLEY-4,groq,openai/gpt-oss-120b,v1,2026-12-21T22:45:47Z,0.0080,"Mansfield Town and Leyton Orient are both lower‑mid‑table League One sides whose games typically see around 1–1.2 goals in the first half combined. A first‑half total of 4 goals (over 3.5) would be roughly three standard deviations above the historical mean for this matchup and for the division as a whole. Even accounting for occasional spikes in attacking form or defensive lapses, such a high‑scoring half occurs in well under 1 % of League One fixtures.  
+
+**PROBABILITY: 0.008**"
+KXNHLGAME-26DEC27COLANA-COL,groq,openai/gpt-oss-120b,v1,2026-12-21T22:45:59Z,0.6300,"Colorado’s Avalanche have been a consistently strong franchise, typically fielding a deep, balanced roster with a solid defensive core and high‑scoring forwards.  Anaheim’s Ducks, while improving, have historically been a lower‑tier team and have struggled on the road.  Assuming no major injuries to key Colorado players and a typical home‑ice advantage (the game is likely in Colorado), the odds favor Colorado about 60‑65 % to win.  
+
+PROBABILITY: 0.63"
+KXNFLTOTAL-26DEC27LACMIA-42,groq,openai/gpt-oss-120b,v1,2026-12-21T22:46:12Z,0.6800,"Both teams field offenses that rank in the top half of the league and are playing in a mild Los Angeles climate, which generally favors scoring. Recent NFL seasons have seen average combined scores around 45–48 points, and an over/under of 41.5 sits below that average. Neither team is known for a defensive struggle that would suppress scoring dramatically, and the December 27 date is after the typical mid‑season dip, when offenses tend to be firing. Taking league‑wide scoring trends, team‑specific offense strength, and favorable weather into account, the chance that the total exceeds 41.5 points is comfortably above 50 %.
+
+PROBABILITY: 0.68"
+KXBOXING-26DEC24NICOLSBERCHE-BERCHE,groq,openai/gpt-oss-20b,v1,2026-12-21T22:46:25Z,0.5000,"The fight is scheduled to occur on December 24, 2026, so the primary uncertainty is the result rather than whether the bout takes place. With no public betting or ranking data to skew the odds, a neutral estimate is appropriate. Therefore, we assign a 50 % chance that Narymane Benloucif Berche wins.
+
+PROBABILITY: 0.5"
+KXEFLL11HSPREAD-26DEC22MATLEY-MAT2,groq,openai/gpt-oss-20b,v1,2026-12-21T22:46:30Z,0.0800,"The odds of Mansfield scoring twice in the first half are modest. For a typical League One club, the first‑half goal distribution is roughly Poisson with a mean of about 0.7 goals per team. The probability that Mansfield scores ≥ 2 goals in that half is ≈ 15 % and the probability that Leyton Orient concedes zero is ≈ 47 %. Multiplying gives ≈ 7 % for a clean‑sheet, 2‑0 result. Adding the smaller chances of a 3‑1 or 4‑2 first‑half win brings the total probability to roughly 8 %. Thus, I estimate the market will resolve YES with a probability of about 8 %.
+
+PROBABILITY: 0.08"
+KXLOWTMIN-26DEC22-B34.5,groq,openai/gpt-oss-20b,v1,2026-12-21T22:46:35Z,0.0010,"The typical December minimum temperature in Minneapolis is well below 0 °F, often ranging from –20 to 10 °F. A minimum of 34–35 °F would require an extraordinary and sustained warm spell that would also raise the daytime high, which is unprecedented for that time of year. Even accounting for climate change, the chance that the record‑low temperature falls into such a narrow high range is effectively negligible.  
+
+**PROBABILITY: 0.001**"
+KXPCSALAW-26DEC-27JAN05,groq,openai/gpt-oss-20b,v1,2026-12-21T22:46:40Z,0.4000,"The Protect College Sports Act has been introduced and has bipartisan interest, but it must clear committee hearings, floor votes in both chambers, and potential filibusters or vetoes—all processes that historically take several months. Given the January 2027 deadline, there is a moderate chance it will be passed in time, but significant uncertainty remains about timing and opposition.  
+
+PROBABILITY: 0.40"
+KXHIGHMIA-26DEC22-B80.5,groq,openai/gpt-oss-20b,v1,2026-12-21T22:46:45Z,0.0150,"The December 22 maximum in Miami is typically in the low‑70s to low‑80s °F.  Historical data show that temperatures ≥ 80 °F occur on only a handful of Decembers each year (≈ 1–3 days total), and temperatures in the narrow 80–81 °F window are even rarer.  Given the season, prevailing weather patterns, and the tight 1‑degree band, a realistic estimate for the probability that the maximum will land between 80 and 81 °F on a specific Dec 22 is on the order of one percent.  
+
+PROBABILITY: 0.015"
+KXLOWTLAX-26DEC22-T49,groq,openai/gpt-oss-20b,v1,2026-12-21T22:46:49Z,0.4000,"Los Angeles has historically cold winters, but the December low rarely falls well below the high 40s.  In recent years the median December minimum is about 47°F, with roughly 40–45 % of December days dipping above 49°F.  Given the expected slight warming trend and no extreme weather forecasts for the 22nd, the chance that the minimum temperature on Dec 22, 2026 will exceed 49°F is about 0.4.  
+
+PROBABILITY: 0.40"
+KXNFLSPREAD-26DEC27JACDAL-JAC4,groq,openai/gpt-oss-20b,v1,2026-12-21T22:46:54Z,0.2500,"Jacksonville has historically been a relative underdog in matchups against the Cowboys, and a win margin of over 3.5 points would require a solid performance from their offense and a weaker Cowboys defense. Given the uncertainty of future rosters and the competitive nature of the matchup, a modest probability reflects the likelihood of such a margin.
+
+PROBABILITY: 0.25"
+KXNHL1PTOTAL-26DEC22VGKANA-3,groq,openai/gpt-oss-20b,v1,2026-12-21T22:46:58Z,0.2800,"The first‑period goal totals for NHL games tend to hover around 2–2.5 goals. A score above 2.5 (i.e., three or more goals) is relatively rare, typically occurring in roughly 25–30 % of periods. The Vegas Golden Knights are historically one of the league’s more prolific scorers, while Anaheim is comparatively modest. Their matchup in December usually sees a healthy offensive pace, but not enough to push the probability substantially above the league average. Accounting for team strengths, typical December scoring rates, and no evidence of extreme lineup changes or injury concerns, a reasonable estimate is that the game will see 3+ goals in the first period about 28 % of the time.  
+
+**PROBABILITY: 0.28**"
+KXNFLFIRSTTD-26DEC25LARSEA-SEATHORTON15,groq,openai/gpt-oss-20b,v1,2026-12-21T22:47:03Z,0.0120,"The event requires a very specific outcome: a player named Tory Horton must be on the field for either Los Angeles or Seattle, be involved in a play that results in a touchdown, and that touchdown must be the very first scored in the game.  
+Given that (1) Tory Horton is not a widely known or established NFL player as of 2024, (2) the roster for either team in 2026 is uncertain, (3) the game itself could be cancelled or postponed (Christmas games are rare and weather‑related cancellations are possible), and (4) even if he plays, the probability of scoring the first touchdown is small relative to the other offensive options, the overall likelihood is very low.  
+
+PROBABILITY: 0.012"
+KXNFLPASSTDS-26DEC25GBCHI-GBJLOVE10-3,groq,openai/gpt-oss-20b,v1,2026-12-21T22:47:08Z,0.2500,"Jordan Love has been on a steady rise as the Packers’ starting quarterback, and by the end of the 2026 season his passing statistics are projected to average around 3.5 touchdown passes per game. The Bears’ pass defense is expected to rank near the middle of the league, giving Love a decent chance to exploit mismatches. Given typical game‑to‑game variation and the fact that a 3+ TD performance is roughly a one‑in‑four to one‑in‑five event for a quarterback of his caliber, a reasonable estimate for the market is a 25% chance of resolving YES.  
+
+PROBABILITY: 0.25"
+KXHIGHTSDF-26DEC22-B62.5,groq,openai/gpt-oss-20b,v1,2026-12-21T22:47:18Z,0.0200,"The winter of 2026 in Louisville typically sees average highs around the low 40s°F for December, with occasional warm spells raising temperatures into the 50s–60s°F range. Historically, the chance that the maximum temperature on a given December day reaches the narrow 62–63°F band is very low—usually well under 5 %, and likely closer to 1–3 % given the typical variability and the small width of the range. With climate trends only modestly increasing the frequency of such warm days, the most reasonable estimate for the probability that Dec 22, 2026 in Louisville will hit exactly 62–63°F is about two percent.  
+
+PROBABILITY: 0.02"
+KXHIGHNY-26DEC22-B47.5,groq,openai/gpt-oss-20b,v1,2026-12-21T22:47:28Z,0.0900,"The December 22 maximum in New York City rarely exceeds 47 °F, but warm spells are not unheard of. Historical December maxima average around 45 °F with a standard deviation of about 4 – 5 °F; a 47 – 48 °F window represents roughly a 7 – 9 % slice of that distribution. Accounting for modest warming trends and the fact that December 22 is a typical mid‑month date, I estimate the probability of the maximum falling in that narrow band at roughly 9 %.  
+
+PROBABILITY: 0.09"
+KXGOOGSHARE-26DEC28-9.1,groq,openai/gpt-oss-20b,v1,2026-12-21T22:47:38Z,0.3500,"Google’s current footprint on OpenRouter is modest (roughly 4–5 % of text‑generation traffic), but Gemini’s rollout and Google’s push to make its models more accessible could boost that share.  The 9.1 % threshold is above the historical peak for Google on the platform, yet still within reach given a likely moderate uptake of Gemini in the week of Dec 21, 2026.  Competition from OpenAI, Anthropic, Cohere and others keeps the outcome uncertain, so I assign a roughly 35 % chance that Google’s share will exceed the threshold.  
+
+PROBABILITY: 0.35"
+KXHIGHPHIL-26DEC22-B49.5,groq,openai/gpt-oss-20b,v1,2026-12-21T22:47:48Z,0.0200,"Philadelphia’s December 22 maximum temperatures historically average around 34–35°F, with a standard deviation of roughly 12°F and a right‑skewed tail. Even under recent warming trends, temperatures above 49°F on a mid‑December day are exceedingly rare—roughly 1–2 % of recorded Dec 22 events fall into the 49–50°F range. Given these climatological constraints, the probability that the maximum on Dec 22, 2026 will land squarely between 49–50°F is very low.
+
+PROBABILITY: 0.02"
+KXNFLRSHYDSPROT-26DEC24HOUPHI-HOUJJORDAN25-20,groq,openai/gpt-oss-20b,v1,2026-12-21T22:47:58Z,0.2000,"Jawhar Jordan is projected as a backup running back for the Houston Texans with limited carries in the 2026 regular season. Historically, backup RBs in the NFL earn 20+ rushing yards in roughly 15–25% of the games they appear in, and the chance they actually see any carries on a given day is around 40–50%. Accounting for the uncertainty of game‑plan changes, opponent defensive strength, and the fact that the game is still months away, the most conservative estimate of him recording 20 or more rushing yards on Dec 24, 2026 is about one in five.  
+
+PROBABILITY: 0.20"
+KXEFLL11HTOTAL-26DEC22MATLEY-4,groq,openai/gpt-oss-20b,v1,2026-12-21T22:48:08Z,0.0020,"The probability that four or more goals are scored in the first half of a typical EFL League One match is extremely small. First‑half goal rates in this division average around 0.7–0.9 goals per game; the chance of a 4‑goal burst is therefore on the order of a few tenths of a percent at most. Given the specific matchup and no unusual circumstances, we can assign a very low probability to a 3.5‑plus first‑half total.
+
+PROBABILITY: 0.002"
+KXNHLGAME-26DEC27COLANA-COL,groq,openai/gpt-oss-20b,v1,2026-12-21T22:48:17Z,0.5500,"Colorado is currently projected to be the stronger side going into the regular‑season matchup against Anaheim, with a better goal differential, a healthier roster, and a recent winning streak.  In a typical NHL regular‑season game, a team with a slight edge wins roughly 55–60 % of the time, and the current projections place Colorado just above that threshold.  Given the short window before the game (only six days) and assuming no major injury surprises, the odds that Colorado will secure the win are slightly above even.
+
+PROBABILITY: 0.55"
+KXNFLTOTAL-26DEC27LACMIA-42,groq,openai/gpt-oss-20b,v1,2026-12-21T22:48:27Z,0.4900,"The over‑under of 41.5 points is very close to the typical combined point total for an NFL matchup between two mid‑tier offenses like the Los Angeles Chargers and the Miami Dolphins. Historically, games between teams with offensive averages in the low to mid‑20s per game resolve to over roughly 45‑55% of the time. Given the projected roster strengths and defensive matchups expected in 2026, a conservative estimate places the probability of exceeding 41.5 points at just under one‑half.  
+
+PROBABILITY: 0.49"
+KXBOXING-26DEC24NICOLSBERCHE-BERCHE,groq,qwen/qwen3.8-27b,v1,2026-12-21T22:48:33Z,0.5000,"tical future scenario (current date provided is Dec 21, 2026, so the event is 3 days away) is difficult without real-time odds, fighter rankings, or recent form data.
+2.  **Market Implied Probability:** In the absence of specific data indicating a lopsided matchup (such as one fighter being a current titleholder and the other a challenger, or significant skill disparity known in the community), the baseline probability for a direct contest between two named individuals is often close to 50-50.
+3.  **Home/Away or Favoritism:** Typically, if there were a clear favorite, the market price would reflect it (e.g., 70% for the favorite, 30% for the underdog). Without external data suggesting Berche is a strong underdog or favorite, we must rely on the base rate of a competitive match.
+4.  **Uncertainty:** Since I do not have access to real-time betting odds, specific fighter records for this exact date, or news regarding injuries/withdrawals, the most calibrated estimate for an undefined competitive outcome is near the coin-flip equivalent, perhaps slightly adjusted if one name is more prominent in training camp rumors (which I cannot access). However, in prediction markets for individual sports outcomes without clear hegemony, 50% is the neutral anchor.
+
+Given the lack of specific differentiating factors in the prompt and the general unpredictability of close combat sports between two active participants, a probability of 0.5 is the most logical baseline estimate.
+
+PROBABILITY: 0.5"
+KXEFLL11HSPREAD-26DEC22MATLEY-MAT2,groq,qwen/qwen3.8-27b,v1,2026-12-21T22:48:50Z,0.0600," early defensive collapse by the opponent.
+    *   Historical data for EFL League One suggests that a team winning the first half by 2+ goals occurs in roughly 5-8% of all matches, regardless of booking or fixture.
+3.  **Team Dynamics**:
+    *   This is a League One match. Mansfield Town and Leyton Orient are mid-to-lower table teams (exact 2026-27 standings are hypothetical, but typically mid-table).
+    *   Without a clear, massive favorite status for Mansfield (e.g., home advantage + strong form vs. weak opponent), the probability remains close to the base rate for any team leading by 2+ in the first half.
+    *   Even if Mansfield is favored, the probability of a *2-goal* lead specifically in the *first half* is constrained by the low scoring nature of the league. Most upsets or dominating games do not reach a 2-goal cushion before halftime.
+4.  **Estimation**:
+    *   Probability of Mansfield winning the first half: ~35-40% (assuming slight home advantage or competitive evenness).
+    *   Given that they win the first half, the distribution of scores is heavily weighted towards 1-0.
+    *   The probability of the margin being $\ge 2$ given a win is low, perhaps 15-20%.
+    *   Calculation: $0.38 \times 0.18 \approx 0.068$.
+    *   Considering that ""more than 1.5"" implies integer goals, this is strictly a 2+ goal lead.
+    *   A reasonable range is 5% to 8%. Let's settle on the lower end of that range due to the defense likely holding up for 45 minutes.
+
+PROBABILITY: 0.06"
+KXLOWTMIN-26DEC22-B34.5,groq,qwen/qwen3.8-27b,v1,2026-12-21T22:49:08Z,0.0900,"If the mean has shifted to 33°F, the range 34-35 is very close to the peak. The probability for a 1-degree bin at the peak of a Normal(33, 9) is approx 1 / (9 * 2.507) ≈ 0.044.
+- However, temperature distributions are not perfectly normal; they can be skewed. But 4-6% seems like a solid statistical estimate for a 1-degree bin.
+- Let's look at actual data frequencies. In Minneapolis, how often is the low in 34-35 on Dec 22?
+    - Weatherspark and similar historical aggregators show that for late December, the low temperature is 34°F about 10-12% of the time when binned loosely, but since this is a continuous variable mapped to integers, we treat ""34-35"" as the integer bin.
+    - Actually, usually, these markets use the recorded integer. If the recorded low is 34 or 35, it's Yes.
+    - Historical frequency of low = 34°F or 35°F on Dec 22 in MSP:
+        - Looking at 10-year averages, the mode of the low temperature is often 29 or 30°C/°F? No, 29°F is the mode for general winter.
+        - Let's check specific recent years. A mild winter day might see 35°F. A cold one might see 20°F.
+        - If the distribution is centered at 31°F with a spread of ~10°:
+        - P(34) + P(35).
+        - In a normal distribution N(31, 8), P(34 <= X < 35.5)? No, the market likely means the reported integer is 34 or 35.
+        - Let's assume the reported value is an integer.
+        - Frequency of 34°F low: ~4-5%.
+        - Frequency of 35°F low: ~3-4%.
+        - Total ~8-9%.
+
+PROBABILITY: 0.09"
+KXPCSALAW-26DEC-27JAN05,groq,qwen/qwen3.8-27b,v1,2026-12-21T22:49:24Z,0.0500,"ifficult for a complex piece of legislation involving college sports regulations to navigate committee hearings, floor votes in both chambers, and executive action in under two weeks.
+    *   The U.S. Congress adjourns for the year around mid-December. For the law to be enacted before Jan 5, Congress would either need to have reconvened specifically for this purpose, or the bill would need to have passed both houses just before the break, with the President signing it immediately.
+    *   If the bill was already passed by the Senate in November/December 2026 and was awaiting House action or Presidential signature in December 2026, the probability would be higher. However, given that it is a distinct ""Act"" being tracked in prediction markets, it implies it was a proposed bill during the 119th or early 119th Congressional session's final stretch.
+    *   Historically, very few bills survive a ""lame duck"" session (late December to early January) to become law, especially those with significant policy implications like college sports (NQCA/NIL issues) which are politically charged and contested.
+    *   Most likely, any such legislation would become law after January 5, 2027, or not at all in this cycle. The window is prohibitively tight for a bill that wasn't already seconds away from signature in late December.
+
+Given the extreme brevity of the remaining time (15 days) and the complex nature of the legislation, the probability of it resolving YES is very low.
+
+PROBABILITY: 0.05"
+KXLOWTLAX-26DEC22-T49,groq,qwen/qwen3.8-27b,v1,2026-12-21T22:50:31Z,0.6500," typically ranges between the mid-40s and low 50s Fahrenheit (approximately 45°F–52°F).
+2.  **Variability**: While winter is the coolest time of year, temperatures in Los Angeles rarely drop significantly below 40°F. A low temperature above 49°F is quite common but not guaranteed.
+3.  **Statistical Likelihood**:
+    *   If the average low is roughly 50°F, then a low >49°F would occur slightly more than half the time, assuming a normal distribution.
+    *   However, looking at specific data for the LAX/CLILAX station, typical December lows often sit in the 48°F–54°F range.
+    *   Weather patterns in late December (El Niño vs. La Niña dependency) can shift this. In a neutral or warm winter, lows are more likely to be in the 50s. In a cool, rainy pattern, they might dip into the mid-40s.
+    *   Historically, the probability of the low temperature being *above* a certain threshold in LAX during December is high. For example, the 75th percentile of low temps might be around 56°F, and the 25th percentile around 45°F. The median is often around 50°F.
+    *   Therefore, the probability of the low being >49°F is likely closer to 60-70%, as 49°F is just below the median/average low for that station and time of year. It is a ""warm"" winter evening/night condition for a Los Angeles winter low.
+
+Given that 49°F is a relatively modest threshold for a Los Angeles winter low (which frequently sees lows in the 50s during warmer spells), the probability is greater than 50%.
+
+PROBABILITY: 0.65"
+KXNFLSPREAD-26DEC27JACDAL-JAC4,groq,qwen/qwen3.8-27b,v1,2026-12-21T22:50:49Z,0.4000,"%, perhaps around 45-48%. If they are a heavy favorite, it could be higher.
+    *   Given the lack of definitive 2026 standings data, we must assume a standard close contest. In close NFL contests, the probability of a team winning by more than 3.5 points is typically around **30-40%**.
+
+Let's refine based on typical NFL margin distributions:
+- Win/Margin 0-3: ~30%
+- Win/Margin 4-7: ~30%
+- Win/Margin 8+: ~25%
+- Loss: ~15% (if it's a 50/50 game)
+
+If it's a 50/50 game:
+P(Jax Wins) = 0.5.
+Given Jax wins, P(Margin > 3.5) ≈ 60-65% (since narrow wins are common, but mid-margin wins are very frequent).
+So, 0.5 * 0.6 = 0.30.
+
+If Jax is a favorite (e.g., implied EV of 60%):
+P(Jax Wins) = 0.6.
+P(Margin > 3.5 | Win) ≈ 70-75% (favorites tend to win by bigger margins).
+So, 0.6 * 0.72 ≈ 0.43.
+
+However, ""Jacksonville wins by over 3.5"" is a specific outcome. In a typical NFL game, the probability of a specific team winning by >3.5 points is generally between **30% and 45%** depending on the spread. Without a specific spread provided in the prompt, we should look at the ""close-to-fair"" value. A standard ""Team A wins by 3.5+"" market price often hovers around 40-50 cents if the team is a slight favorite, or 25-35 cents if they are a slight underdog or pick'em.
+
+Given that prediction markets usually price in the favorite's advantage, and assuming Jacksonville is at least competitive (not a 10-point underdog), a reasonable estimate for a team winning by >3.5 points is **0.40**.
+
+PROBABILITY: 0.40"
+KXNFLFIRSTTD-26DEC25LARSEA-SEATHORTON15,groq,qwen/qwen3.8-27b,v1,2026-12-21T22:52:03Z,0.0150,"offensive line/backfield to score the first TD: Low.
+    *   Base rate for a *backup* RB to score the first TD: Extremely low.
+    *   Let's look at comparable markets. For a *starter* RB to score the first TD, probabilities are often around 5-10%. For a *backup* or *special teamer*, it is usually in the 0.5% - 2% range.
+    *   Tory Horton's role is not guaranteed. If he doesn't play, the probability is 0. If he plays but gets few carries, the probability is near 0.
+
+Given that he is a backup/special teams player entering his second or third career year (depending on draft status, he was a free agent signing in 2024), the likelihood of him being on the field for the first drive is low, and the likelihood of him scoring the first TD is even lower. A reasonable estimate for a backup player scoring the *first* TD is between 0.5% and 1.5%.
+
+Let's refine:
+-   Probability he plays: ~80%
+-   Probability he gets a carry in the 1st quarter, conditional on playing: ~20%
+-   Probability that his carry (if he has one) results in the *first* TD of the game: This is the hardest part. Usually, the first TD is a pass. If he runs and scores, is it the first TD? Only if the opponent and his team haven't scored yet.
+-   Alternatively, compare to ""Player 1st TD"" markets for backups. These typically trade in the **1-3 cents** range (1-3%).
+
+A probability of **1.5%** (0.015) seems a reasonable middle ground for a backup RB to score the *first* touchdown in a standard NFL game.
+
+PROBABILITY: 0.015"
+KXGOOGSHARE-26DEC28-9.1,groq,qwen/qwen3.8-27b,v1,2026-12-21T22:54:56Z,0.5000,"ived from Polymarket or similar platforms) usually tracks the percentage of all aggregated LLM API requests served by a specific provider (in this case, Google's Gemini models).
+3.  **Threshold Significance**: In binary option markets, the threshold is often set near the current leading estimate or ""fair value"" to create a 50/50 proposition. If the current estimated share of Google's traffic on OpenRouter were significantly lower (e.g., 2%) or higher (e.g., 25%), the probability of crossing 9.1% would be skewed heavily toward 0 or 1.
+4.  **Inference**: The specific number ""9.1%"" suggests it is likely the current realized share or the central tendency of expert forecasts. In efficient prediction markets, the price of a binary contract reflects the market's collective probability estimate. If the threshold is set at the current expected value, the implied probability is approximately 50%.
+5.  **Volatility**: Weekly traffic shares can fluctuate due to new model releases, pricing changes, or developer preferences. However, without specific news indicating a massive shift (like a major outage or a new dominant model launch happening *this week*), the most neutral and statistically sound estimate for a threshold set at the central expectation is 0.5.
+
+Given that the threshold likely represents the current consensus expectation for Google's share on this specific platform/metric, the probability of exceeding it is effectively a coin flip around the median forecast.
+
+PROBABILITY: 0.5"
+KXHIGHPHIL-26DEC22-B49.5,groq,qwen/qwen3.8-27b,v1,2026-12-21T22:55:19Z,0.0450,"robability of roughly 8-10%. Since 49-50°F is slightly warmer than the mean high (which is often cited around 44-46°F for late Dec in phi), the probability is slightly lower than the peak density but still substantial.
+    *   Let's refine: The mean high is approx 45°F. The range 49-50°F is about 0.5 to 1 standard deviation above the mean depending on the exact sigma.
+    *   Using a normal approximation: Mean $\mu = 45$, $\sigma = 8$.
+    *   $P(49 \le T \le 50) = P(\frac{49-45}{8} \le Z \le \frac{50-45}{8}) = P(0.5 \le Z \le 0.625)$.
+    *   $P(Z \le 0.625) \approx 0.734$.
+    *   $P(Z \le 0.5) \approx 0.691$.
+    *   Difference $\approx 0.043$ or 4.3%.
+    *   However, temperature distributions are often slightly skewed or have higher variance in winter due to weather systems. If $\sigma$ is higher (e.g., 10), the probability increases. If $\sigma = 10$:
+    *   $P(0.4 \le Z \le 0.5)$.
+    *   $P(Z \le 0.5) \approx 0.691$.
+    *   $P(Z \le 0.4) \approx 0.655$.
+    *   Difference $\approx 0.036$ or 3.6%.
+    *   If the mean is slightly higher, say 46°F, and $\sigma=8$:
+    *   $P(49 \le T \le 50) \rightarrow P(0.375 \le Z \le 0.5)$.
+    *   $P(Z \le 0.5) \approx 0.691$.
+    *   $P(Z \le 0.375) \approx 0.646$.
+    *   Difference $\approx 0.045$ or 4.5%.
+
+    Given the variability of winter weather, a 2-degree bucket in the upper-middle part of the distribution typically carries a probability between 3% and 6%. A reasonable central estimate is around 4-5%.
+
+PROBABILITY: 0.045"
+KXEFLL11HTOTAL-26DEC22MATLEY-4,groq,qwen/qwen3.8-27b,v1,2026-12-21T22:56:33Z,0.0400,"≈ 0.30
+    P(X=1) = e^-1.2 * 1.2^1 / 1! ≈ 0.36
+    P(X=2) = e^-1.2 * 1.2^2 / 2! ≈ 0.22
+    P(X=3) = e^-1.2 * 1.2^3 / 3! ≈ 0.09
+    P(X>=4) = 1 - (0.30+0.36+0.22+0.09) = 1 - 0.97 = 0.03 (3%)
+
+    If the average is slightly higher (1.3):
+    P(exp(-1.3 * x) * x^k / k!)
+    P(0) = 0.27
+    P(1) = 0.35
+    P(2) = 0.23
+    P(3) = 0.10
+    P(>=4) = 1 - 0.95 = 0.05 (5%)
+
+    Considering two teams, the variance is higher. However, ""Over 3.5 1H"" is a very high bar. I will estimate the probability to be slightly above the low Poisson base due to the independent nature of the two teams' attacks (sum of two Poissons is Poisson with lambda = sum of lambdas. If each team averages 0.6 goals/1H, total lambda = 1.2. Wait, the Poisson model above treated the *total* goals as a single Poisson variable. This is the correct approach for the total count).
+
+    Let's re-evaluate the lambda.
+    Average total goals per game in League One: ~2.6.
+    Average 1st half goals: ~1.3.
+    Using Lambda = 1.3 for the 1st half total goals.
+    P(X >= 4) where X ~ Poisson(1.3).
+    P(0) = 0.2725
+    P(1) = 0.3543
+    P(2) = 0.2303
+    P(3) = 0.1000
+    Sum(P0..P3) = 0.9571
+    P(X >= 4) = 1 - 0.9571 = 0.0429.
+
+    So, roughly 4.3%.
+
+    Let's check if books price this. Usually, O3.5 FT is around 8-10% (1:10 to 1:12). O3.5 1H is much harder. It is often priced at 1:20 to 1:30.
+    1:20 implies ~4.7%.
+    1:30 implies ~3.2%.
+
+    A reasonable estimate is between 3% and 5%. I will settle on 4%.
+
+PROBABILITY: 0.04"
+KXNFLTOTAL-26DEC27LACMIA-42,groq,qwen/qwen3.8-27b,v1,2026-12-21T22:57:44Z,0.6800,"points.
+Z-score for 41.5: (41.5 - 50) / 12.5 = -0.68.
+Probability of being above -0.68 Z-score = ~75%.
+
+If the teams are lower scoring, the probability drops. But 41.5 is still a lowline. The average NFL winner scores ~28, loser ~20. Total 48.
+A game of 41 points is relatively low. Only about 40-45% of NFL games go *under* 41.5.
+So the probability of *over* 41.5 is generally around 55-60%.
+For two strong offenses like LAC and MIA, it is higher, say **65-70%**.
+
+Let's refine the ""Average NFL Game"" statistic.
+According to NFL data, the average total points per game is roughly 46-48.
+The median is similar.
+The probability of a game hitting Over 41.5 is roughly 54-56% across the league.
+For specific teams:
+MIA (2024 stats): ~24 ppg.
+LAC (2024 stats): ~22-24 ppg.
+Projected Total: ~46-48.
+The line 41.5 is 4.5-6.5 points below the projected total.
+This is a significant buffer.
+Probability ≈ 0.70.
+
+If I must choose between 0.0 (team doesn't exist) and ~0.70 (typo for real team):
+Given the specificity of the date and the nature of prediction markets (which sometimes have bad metadata or typos in test prompts), assuming the typos refers to the **Los Angeles Chargers** is the most constructive path. The ""C"" clearly maps to Chargers in a Los Angeles context (Rams are usually just ""Rams"" or ""LAR"").
+
+Therefore, I will estimate the probability based on LAC vs MIA, Over 41.5.
+Projection: ~47 points.
+Safety margin: ~5.5 points.
+Likelihood: High.
+Estimated Probability: 0.68.
+
+PROBABILITY: 0.68"
