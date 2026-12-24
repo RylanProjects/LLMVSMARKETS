@@ -14469,3 +14469,353 @@ So the probability of the low being $> 37^\circ\text{F}$ is likely between 75% a
 A reasonable estimate is 80%.
 
 PROBABILITY: 0.80"
+KXNFLFFWEEKLEAD-2026W16TE-TWARREN84,gemini,gemini-3.5-flash-lite,v1,2026-12-24T20:42:55Z,0.0200,"To estimate the probability that Tyler Warren leads all tight ends in full-PPR fantasy points for Week 16 of the 2026 NFL season, we must consider several factors:
+
+1. **Player Status & Timeline:** Tyler Warren is a prominent tight end prospect (from Penn State) entering the NFL in the 2025 draft class. By the 2026 season, he will be in his second year. However, predicting a specific rookie/sophomore tight end to *outscore every single tight end in the NFL* in a given week requires an elite volume and efficiency role, which is statistically rare given established stars like Travis Kelce, Sam LaPorta, Brock Bowers, Trey McBride, and Mark Andrews (barring injuries, which are unpredictable).
+2. **Base Rate:** The tight end position is notoriously volatile week-to-week, and top overall weekly scores are often dominated by random touchdown variance or elite alphas. While a young player can have a breakout game, the probability of any single non-superstar tight end finishing as *the absolute #1* out of ~32 starters is naturally low, typically under 2-3% unless they are the focal point of a high-powered offense.
+3. **Uncertainty in Projection:** Without knowing his exact team context, injuries around the league, or defensive matchups in Week 16 of 2026, relying on a specific young player to claim the weekly TE crown is a long-shot bet.
+
+Weighing these factors, the probability is low.
+
+PROBABILITY: 0.02"
+KXNFLTOTALPRECISE-26DEC27ARINO-79,gemini,gemini-3.5-flash-lite,v1,2026-12-24T20:43:04Z,0.0050,"To estimate the probability that the Arizona vs. New Orleans NFL game on December 27, 2026, goes over 78.5 points, we must look at historical NFL scoring data. 
+
+An NFL game total of 78.5 points is extraordinarily high. The highest-scoring game in NFL history (Rams vs. Chiefs in 2018) totaled 105 points, but games reaching into the high 70s or 80s are exceedingly rare, typically occurring only in extreme offensive shootouts with little to no defense and multiple overtimes. Average NFL games total around 44-46 points, and a line of 78.5 would be roughly 33 to 35 points higher than the highest typical game totals seen in modern professional football. 
+
+While theoretically possible if both teams play historically terrible defense and the game goes into multiple overtimes, the statistical probability of an NFL game reaching 79 or more points is extremely low, well under 1%.
+
+PROBABILITY: 0.005"
+KXWTI-26DEC2818-T81.49,gemini,gemini-3.5-flash-lite,v1,2026-12-24T20:43:11Z,0.4200,"To estimate the probability that the WTI crude oil February 2027 contract will settle above $81.49 on December 28, 2026, we consider current market fundamentals, macroeconomic forecasts, and typical volatility for crude oil futures over a roughly two-year horizon. 
+
+As of late 2024 through recent baseline projections for 2026, long-term WTI futures have generally traded in the $70 to $80 range, balancing expectations of steady global demand growth against non-OPEC supply increases and potential spare capacity from OPEC+. An $81.49 threshold sits somewhat above the median consensus for baseline mid-cycle oil prices in 2026, but is well within standard market volatility. Given the uncertainty of geopolitical events, inventory levels, and macroeconomic growth over the next two years, the probability of the price exceeding this level by late December 2026 is moderately high, though slightly below a 50/50 coin flip due to the threshold being modestly above current consensus forward curves.
+
+PROBABILITY: 0.42"
+KXNBA3PT-26DEC25MIABOS-MIABADEBAYO13-4,gemini,gemini-3.5-flash-lite,v1,2026-12-24T20:43:21Z,0.0100,"To estimate the probability that Bam Adebayo makes 4+ three-pointers in a single game against Boston, we must look at his historical shooting profile. Bam Adebayo is primarily known as an elite interior scorer, rebounder, and playmaker. While he has occasionally expanded his shooting range to include the occasional three-pointer, he attempts very few per game and almost never makes 4 or more in a single game over his career. 
+
+Even with the modern trend of big men shooting from deep, Adebayo's career volume and conversion rate for three-pointers make a 4+ made-three game an extreme outlier event (likely less than a 1% chance on any given night).
+
+PROBABILITY: 0.01"
+KXNBA1QTOTAL-26DEC25PHILAL-59,gemini,gemini-3.5-flash-lite,v1,2026-12-24T20:43:28Z,0.3800,"To estimate the probability of over 58.5 points being scored in the 1st quarter of an NBA game between Philadelphia and Los Angeles (likely the Lakers or Clippers, though typically the Christmas Day marquee matchup features the Lakers), we can look at historical NBA scoring trends. 
+
+An average NBA game features roughly 225-240 total points, meaning a single quarter typically averages around 55-60 points. However, a threshold of 58.5 points for a single quarter is quite high—well above the standard league average for a first quarter (which usually hovers around 56-58 points, given that teams sometimes start games feeling each other out or with slightly slower paces). 
+
+While high-scoring games and explosive 1st quarters certainly happen, setting the line at 58.5 points makes ""Under"" the statistically more common outcome for any given NBA game, as it requires a combined output of 59 points or more (e.g., 30-29 or higher). Elite offensive matchups on Christmas Day can occasionally shoot the lights out, but a threshold of 58.5 represents a roughly 35% to 42% implied probability depending on the specific teams and sportsbooks' pricing models, typically landing below the 50% mark.
+
+PROBABILITY: 0.38"
+KXNFLREC-26DEC25BUFDEN-BUFKSHAKIR10-5,gemini,gemini-3.5-flash-lite,v1,2026-12-24T20:43:35Z,0.4500,"To estimate the probability that Buffalo Bills wide receiver Khalil Shakir records 5 or more receptions in a game against the Denver Broncos on December 25, 2026, we consider his typical role in the offense, target share, and historical performance up to this point in his career. Shakir is known as a reliable slot receiver for the Bills with a high catch rate, often making him a prime candidate for 5+ receptions when Josh Allen looks to quick-game concepts or facing tough defensive fronts. However, predicting exact reception counts in specific future games inherently carries variance due to game script, potential injuries, and defensive matchups. 
+
+Given a typical projection for a starting slot receiver of his caliber, a threshold of 5 receptions is slightly above average but well within his normal range of outcomes (roughly a 40% to 50% chance depending on the game plan). Balancing his consistent involvement with the uncertainty of a single-game sample, a fair estimate is around 45%.
+
+PROBABILITY: 0.45"
+KXNFLTDPROT-26DEC27SFKC-SFKJUSZCZYK44-1,gemini,gemini-3.5-flash-lite,v1,2026-12-24T20:43:45Z,0.1200,"To determine the probability that Kyle Juszczyk scores 1+ touchdowns in the San Francisco vs. Kansas City game on December 27, 2026, we must consider his typical usage as a fullback in the Kyle Shanahan offense. 
+
+Kyle Juszczyk is a premier fullback known primarily for his elite blocking, but he is also utilized as a receiver and occasional runner out of the backfield. However, because fullbacks have limited touches compared to starting running backs and wide receivers, his touchdown probability in any given game is relatively low. Historically, Juszczyk averages roughly 1 to 3 receiving or rushing touchdowns per entire 17-game NFL season, translating to a per-game touchdown probability typically well below 20%. 
+
+Even against a high-profile opponent like Kansas City, a fullback scoring a touchdown remains a low-probability event, happening in roughly 10% to 15% of games played.
+
+PROBABILITY: 0.12"
+KXDARTSMATCH-26DEC270740ASOUNSPR-NSPR,gemini,gemini-3.5-flash-lite,v1,2026-12-24T20:43:51Z,0.3800,"To estimate the probability of Niko Springer winning against Alan Soutar in the PDC World Darts Championship 1/16 Finals, we consider the typical skill levels and betting odds associated with these players in professional darts. 
+
+Alan Soutar is an experienced, highly-ranked Scottish professional who has frequently performed well on the PDC tour and in major championships. Niko Springer is an emerging German talent, often making waves on the Development Tour or through European qualifiers. While Springer is a promising player with a high ceiling, seasoned tour card holders like Soutar generally enter such matchups as the betting favorites, especially in the later stages (1/16 finals) of the World Championship where experience on the Alexandra Palace stage is critical.
+
+Bookmakers would likely price Soutar around a 60% to 65% favorite, translating to roughly a 35% to 40% probability for a Springer victory. 
+
+PROBABILITY: 0.38"
+KXNBA1QTOTAL-26DEC25OKCMIN-59,gemini,gemini-3.5-flash-lite,v1,2026-12-24T20:44:03Z,0.2200,"To estimate the probability of over 58.5 points being scored in the 1st quarter of an NBA game between Oklahoma City and Minnesota:
+
+1. **Context and Scoring Environment**: An over/under line of 58.5 points for a single NBA quarter is exceptionally high. Typical total points in an NBA game average around 220-230, which translates to roughly 55-58 total points per quarter on average. A first-quarter line of 58.5 would require an extremely high-paced, high-efficiency offensive game, likely between two elite offensive teams with high projected game totals (often 240+ total points).
+2. **Probability Assessment**: While Oklahoma City and Minnesota feature high-level talent, reaching 59+ points in just 12 minutes requires both teams to shoot exceptionally well from the field (including three-pointers) and maintain a very fast pace with minimal turnovers or stalled possessions. Historically, 1st quarters averaging over 58.5 points occur in a small minority of games (roughly 15% to 25% of matchups, depending on the specific teams and current league-wide scoring trends). 
+
+Considering typical NBA quarter distributions, a line of 58.5 represents a roughly 1 in 4 to 1 in 5 chance of hitting the ""Over.""
+
+PROBABILITY: 0.22"
+KXNFLLONGREC-26DEC25BUFDEN-DENRHARVEY12-14,gemini,gemini-3.5-flash-lite,v1,2026-12-24T20:44:15Z,0.4500,"To estimate the probability that RJ Harvey records a longest reception of over 13.5 yards in the Buffalo vs. Denver game on December 25, 2026:
+
+1. **Context & Player Profile**: RJ Harvey is evaluated as an NFL player (likely a rookie running back entering the league in 2025/2026 depending on his draft timeline out of UCF). Running backs typically average a moderate number of receptions per game, and a 14+ yard reception requires either a blown coverage, a well-designed screen pass, or a tackle-breaking play in space. 
+2. **Probability of a 14+ yard reception**: For a typical starting or rotational running back, hitting a 14+ yard reception in any given game happens in roughly 40% to 50% of games, assuming they get a few targets. However, with the uncertainty surrounding specific team usage, game script, and exact role by late 2026, we lean slightly toward the historical baseline for NFL running back receiving distributions.
+3. **Rough Base Rate**: A threshold of 13.5 yards is a common prop line for running backs. Vegas lines for RB longest receptions usually hover around 11.5 to 15.5 yards, implying a coin-flip or slightly underdog/favorite dynamic depending on the exact matchup. Against a tough Buffalo defense, the odds might be slightly compressed.
+
+Weighing these factors, a reasonable estimate for a running back hitting a single reception over 13.5 yards in a given game is roughly 45%.
+
+PROBABILITY: 0.45"
+KXNFLRECYDS-26DEC27TENLV-LVAJEANTY2-30,gemini,gemini-3.5-flash-lite,v1,2026-12-24T20:44:23Z,0.3800,"To evaluate the probability that Ashton Jeanty records 30+ receiving yards in this game, we need to consider several factors as of late 2026:
+1. **Player Role & Usage:** Ashton Jeanty, assuming a typical NFL rookie or early-career trajectory, would need to be a featured weapon in the passing game to regularly clear 30 receiving yards. Running backs can occasionally hit this mark on 2–4 receptions, but 30+ yards is an above-average receiving game for most lead backs.
+2. **Opponent Context:** The matchup against Tennessee involves defensive schemes that may or may not heavily target running backs out of the backfield.
+3. **Base Rates for Running Backs:** In the NFL, standard starting running backs average around 20–25 receiving yards per game, meaning roughly 35-40% of games see a back clear the 30-yard threshold, depending heavily on the specific scheme and game script. 
+
+Balancing these typical running back receiving numbers, we estimate a moderate probability of him hitting this specific milestone.
+
+PROBABILITY: 0.38"
+KXNBA3Q-26DEC25MIABOS-TIE,gemini,gemini-3.5-flash-lite,v1,2026-12-24T20:44:29Z,0.0450,"To determine the probability that the 3rd quarter of the Miami vs. Boston basketball game results in a tie:
+
+1. **Scoring in Basketball Quarters:** A standard NBA quarter typically features between 50 and 70 total combined points scored by both teams. 
+2. **Probability of an Exact Tie:** Because basketball involves a high volume of scoring plays (mostly 2-point, 3-point, and free-throw increments), the final point differential for any given quarter is rarely zero, but ties do occasionally happen (for example, 24-24 or 28-28). 
+3. **Historical Frequency:** Historically, a single quarter in an NBA game ending in an exact tie occurs in roughly 3% to 6% of all quarters played, depending on the exact scoring distributions of the two teams. 
+
+Given standard NBA quarter dynamics, a tie in the 3rd quarter is an uncommon event, with an estimated probability hovering around 4.5%.
+
+PROBABILITY: 0.045"
+KXNFLGAME-27JAN03LARTB-LAR,gemini,gemini-3.5-flash-lite,v1,2026-12-24T20:44:38Z,0.5200,"To estimate the probability that the Los Angeles Rams (assuming ""Los Angeles R"" refers to the Rams, playing against the Tampa Bay Buccaneers) win the game scheduled for January 3, 2027, we consider typical NFL matchups between these two teams. 
+
+NFL games between evenly matched or standard playoff-caliber teams typically hover near a coin flip, adjusted for home-field advantage and current team strengths in the 2026-2027 NFL season. Assuming normal power ratings for the two franchises, the probability of a Los Angeles win is close to standard NFL game odds, typically around 50-55% depending on home-field advantage. Given the lack of specific blowout indicators for this matchup, a baseline estimate is centered near a slight favorite or coin-flip probability.
+
+PROBABILITY: 0.52"
+KXRAIN-26DEC24-MIA,gemini,gemini-3.5-flash-lite,v1,2026-12-24T20:44:46Z,0.1800,"To estimate the probability of rain in Miami on December 24, 2026, we look at the historical climatology for Miami (specifically Miami International Airport, station code CLIMIA) during the month of December. 
+
+December is part of the dry season in South Florida. Historically, Miami experiences measurable precipitation on roughly 15% to 20% of days in December. Given typical winter weather patterns, which are usually characterized by dry cold fronts or occasional passing showers, a roughly 15-20% chance of rain on any given day in late December is a reasonable baseline.
+
+PROBABILITY: 0.18"
+KXNFLTDPROT-26DEC27TBATL-TBSTUCKER44-1,gemini,gemini-3.5-flash-lite,v1,2026-12-24T20:44:57Z,0.1800,"To estimate the probability that Sean Tucker records 1+ touchdowns in the Tampa Bay vs. Atlanta game on December 27, 2026, we must evaluate his typical role, health, and usage within the Tampa Bay Buccaneers offense. 
+
+As a backup running back behind lead backs (such as Rachaad White or whoever leads the Buccaneers' backfield in 2026), Tucker's opportunities are generally limited unless there is an injury or a specific garbage-time/package role. While he possesses explosive speed and has flashed potential, running backs who are not primary starters typically have low per-game touchdown expectancies, often hovering around 15% to 25% depending on the team's projected red-zone trips and overall offensive output. 
+
+Factoring in the base rate for a backup NFL running back scoring at least one touchdown in a single game, the probability is relatively low.
+
+PROBABILITY: 0.18"
+KXNBA2Q-26DEC25MIABOS-TIE,gemini,gemini-3.5-flash-lite,v1,2026-12-24T20:45:06Z,0.0200,"To determine the probability that the 2nd quarter of the Miami vs. Boston pro basketball game ends in a tie, we must look at the statistical likelihood of a quarter ending with both teams scoring the exact same number of points.
+
+In professional basketball, quarter scores typically range from about 20 to 35 points per team. While ties at the end of a full four-quarter game happen occasionally (requiring overtime), ties at the end of a specific 12-minute quarter are much rarer because scoring is continuous and high-volume, making an exact point-equality statistically improbable (typically estimated around 1% to 3% depending on the exact scoring distribution, though in practice it is slightly higher than pure random chance due to clustered scoring and late-quarter fouling/strategy). 
+
+Given that a tie in any single quarter is an uncommon event, the probability of it occurring in the specific 2nd quarter of this matchup is low.
+
+PROBABILITY: 0.02"
+KXNFLRSHATT-26DEC25LARSEA-LARKWILLIAMS23-7,gemini,gemini-3.5-flash-lite,v1,2026-12-24T20:45:12Z,0.9800,"To determine the probability that Kyren Williams records 7 or more rushing attempts in the Los Angeles Rams vs. Seattle game on December 25, 2026, we look at his typical role as the lead running back for the Rams. As a starting NFL running back, 7 rushing attempts is a very low threshold that he routinely clears barring early injury or an extreme game script. Even in limited duty or blowouts, a starting back almost always exceeds 6 carries. Therefore, the probability of this occurring is extremely high.
+
+PROBABILITY: 0.98"
+KXNCAAFTEAMTOTAL-26DEC26MINNUCF-MINN20,gemini,gemini-3.5-flash-lite,v1,2026-12-24T20:45:19Z,0.6200,"To estimate the probability that Minnesota scores over 19.5 points against UCF in their late-December bowl game (likely a minor bowl game given the matchup), we can look at typical scoring averages in college football bowl games and the offensive profiles of both teams.
+
+A total of 19.5 points represents roughly three touchdowns and a field goal (or two touchdowns and two field goals). In modern college football, a threshold of 20 points is below the median team score, which typically hovers around 25-28 points per game for average-to-above-average FBS programs. Even in lower-tier bowl games, most teams manage to eclipse 19 points unless they face an elite defense or suffer catastrophic quarterback injuries. 
+
+Assuming standard offensive output and accounting for potential bowl-season opt-outs, Minnesota's baseline expectation sits comfortably above 20 points, making the ""Yes"" outcome more likely than not.
+
+PROBABILITY: 0.62"
+KXNFLFFWEEKLEAD-2026W16TE-TWARREN84,groq,openai/gpt-oss-120b,v1,2026-12-24T20:45:25Z,0.0700,"Tyler Warren is not currently among the top‑tier tight ends; the weekly TE leaderboard is usually dominated by established stars (e.g., Travis Kelce, Mark Andrews, Dalton Kincaid) and occasional breakout performances from high‑volume pass‑catching backs. For Warren to finish as the highest‑scoring TE in Week 16, he would need a rare combination of an explosive game (multiple touchdowns and a high target share) plus a simultaneous dip or injury to the league’s elite TEs. While injuries and game scripts can create surprises, the odds of such a confluence are modest. A reasonable estimate puts his chance at roughly one‑in‑fourteen.
+
+PROBABILITY: 0.07"
+KXNFLTOTALPRECISE-26DEC27ARINO-79,groq,openai/gpt-oss-120b,v1,2026-12-24T20:45:38Z,0.0060,"Both teams are NFL franchises, and the typical combined score in a regular‑season game falls in the mid‑40s to low‑50s. Even for the most offense‑heavy match‑ups, bookmakers rarely set an over/under above 60 points, and games that exceed 78 points (i.e., 79 + total) occur less than 1 % of the time in NFL history. Assuming no extreme weather or scoring anomalies, the chance that Arizona and New Orleans together will put up 79 or more points on Dec 27, 2026 is therefore on the order of a few‑tenths of a percent.
+
+PROBABILITY: 0.006"
+KXWTI-26DEC2818-T81.49,groq,openai/gpt-oss-120b,v1,2026-12-24T20:45:51Z,0.5800,"The WTI price in late‑2026 is likely to sit in the high‑$70s to low‑$80s range. Seasonal winter demand, modest OPEC+ production curbs and steady US shale output suggest a modest upside pressure, but a relatively strong dollar and lingering recession concerns keep the market from a clear bullish breakout. Given these mixed forces, the chance that the settlement price on 28 Dec 2026 exceeds $81.49 USD/bbl is somewhat better than even, but not overwhelmingly high.  
+
+PROBABILITY: 0.58"
+KXNBA3PT-26DEC25MIABOS-MIABADEBAYO13-4,groq,openai/gpt-oss-120b,v1,2026-12-24T20:46:04Z,0.0700,"Bam Adebayo’s career has shown him to be a strong interior scorer and defender rather than a perimeter shooter. Up through 2023 he averaged fewer than one three‑point attempt per game and has hit four or more threes in a single contest only on very rare occasions (well under 5 % of his games). Even if his game evolves by 2026, a center’s role in a typical Miami offense is unlikely to shift dramatically toward high‑volume three‑point shooting, especially on a high‑stakes Christmas night matchup where rotations are tighter. Assuming his health and minutes are typical, the odds of him hitting four or more threes remain low—on the order of a few percent.
+
+PROBABILITY: 0.07"
+KXNBA1QTOTAL-26DEC25PHILAL-59,groq,openai/gpt-oss-120b,v1,2026-12-24T20:46:16Z,0.4200,"Both teams are offensively capable, and recent NBA seasons have shown first‑quarter totals hovering around 55–60 points on average. A 58.5‑point threshold is just a bit above the mean, so the chance of exceeding it is somewhat less than 50 %. Factoring in typical defensive starts early in the season and the holiday‑game context, a reasonable estimate is roughly a 40‑45 % likelihood.  
+
+**PROBABILITY: 0.42**"
+KXNFLREC-26DEC25BUFDEN-BUFKSHAKIR10-5,groq,openai/gpt-oss-120b,v1,2026-12-24T20:46:29Z,0.3500,"Khalil Shakir is typically a secondary receiver for Buffalo, averaging roughly 2‑3 catches per game. Reaching 5+ receptions would require a higher-than‑average pass share, which could happen if other Bills receivers are injured, if the game turns into a pass‑heavy shootout, or if Denver’s defense is vulnerable to the routes Shakir runs. Given his usage pattern and the uncertainty of game flow, a modest‑high chance seems appropriate.
+
+PROBABILITY: 0.35"
+KXNFLTDPROT-26DEC27SFKC-SFKJUSZCZYK44-1,groq,openai/gpt-oss-120b,v1,2026-12-24T20:46:42Z,0.0900,"Kyle Juszczyk is a fullback who typically sees limited touches and only occasional goal‑line usage. Over his recent seasons he has averaged roughly 1–2 touchdowns across an entire 17‑game schedule, implying a per‑game touchdown probability in the low single‑digit range (≈5‑10%). The 49ers normally employ him in short‑yardage situations, and while the Chiefs’ run defense is solid, they are not immune to a power‑run goal‑line play. Accounting for his health, likely snap count, and the modest historical rate, a reasonable estimate places the chance of him scoring at least one TD in this single game around 9 %.
+
+PROBABILITY: 0.09"
+KXDARTSMATCH-26DEC270740ASOUNSPR-NSPR,groq,openai/gpt-oss-120b,v1,2026-12-24T20:46:55Z,0.3300,"Both players are solid professionals but, as of late‑2026, Alan Soutar holds a higher PDC ranking and a better recent record in World Championship matches, while Niko Springer is still establishing himself on the big stage.  Assuming no injury or unusual circumstances, Soutar would be modestly favoured, giving Springer roughly a one‑in‑three chance of pulling off the upset.  
+
+PROBABILITY: 0.33"
+KXNBA1QTOTAL-26DEC25OKCMIN-59,groq,openai/gpt-oss-120b,v1,2026-12-24T20:47:08Z,0.3200,"Both teams are mid‑range offensive/defensive NBA clubs, and the average first‑quarter total in recent seasons hovers around 52‑55 points. Scoring 59 + points in a quarter would be noticeably above average and typically occurs in about one‑third of games when pace is high or defenses are weak. Given the likely pace and typical lineups for a Christmas‑day matchup, a reasonable estimate is roughly a 30‑35% chance that the quarter exceeds 58.5 points.  
+
+PROBABILITY: 0.32"
+KXNFLLONGREC-26DEC25BUFDEN-DENRHARVEY12-14,groq,openai/gpt-oss-120b,v1,2026-12-24T20:47:20Z,0.6600,"RJ Harvey is a receiving‑type player, and a longest reception of just over 13.5 yards is a modest threshold that most active receivers achieve in a typical NFL game. Assuming he remains healthy and active (≈ 90% chance) and that the Buffalo‑Denver matchup proceeds as scheduled, the odds he records at least one catch exceeding 13.5 yards are fairly high (≈ 70% for an ordinary receiver). Multiplying these factors yields a probability around 0.63‑0.68. Accounting for the small chance of a weather‑related cancellation or a drastic drop in offensive play‑calling, a reasonable estimate is roughly two‑thirds.
+
+PROBABILITY: 0.66"
+KXNFLRECYDS-26DEC27TENLV-LVAJEANTY2-30,groq,openai/gpt-oss-120b,v1,2026-12-24T20:47:33Z,0.3400,"Ashton Jeanty is not a household name, so he is likely a depth receiver or a young player who may not see a large volume of targets. In a typical NFL game, a backup or second‑string receiver gets anywhere from 0 to 40 yards; the median for such players is usually under 20 yards. Tennessee’s offense in 2026 is projected to be moderately pass‑heavy, but Las Vegas (likely the Raiders) will field a defensive secondary that ranks around the league average. Given these factors, the chance that Jeanty will be targeted enough to reach the 30‑yard threshold is modest, but not negligible—roughly one‑third.  
+
+**PROBABILITY: 0.34**"
+KXNBA3Q-26DEC25MIABOS-TIE,groq,openai/gpt-oss-120b,v1,2026-12-24T20:47:46Z,0.0600,"A tie at the end of a quarter in NBA play is relatively rare but not negligible—historical data shows roughly a 5‑7 % chance that the score is level when a quarter expires. Assuming no unusual circumstances (e.g., a game cancellation), the chance that the 3rd quarter of the Miami vs Boston matchup ends tied is therefore about 6 %.  
+
+PROBABILITY: 0.06"
+KXNFLGAME-27JAN03LARTB-LAR,groq,openai/gpt-oss-120b,v1,2026-12-24T20:47:58Z,0.6000,"Los Angeles (the Rams) will be playing at home against Tampa Bay, and the Buccaneers have been in a rebuilding phase since the retirement of their star quarterback. Recent seasons have shown the Rams generally field a stronger roster and benefit from home‑field advantage, while Tampa Bay’s offense has been inconsistent. Assuming no major injuries or unexpected roster changes, the odds favor the Rams modestly.  
+
+PROBABILITY: 0.6"
+KXRAIN-26DEC24-MIA,groq,openai/gpt-oss-120b,v1,2026-12-24T20:48:11Z,0.2700,"Miami’s climate is tropical‑monsoon, with a pronounced dry season from November through April. December is typically one of the driest months, but Miami still records an average of about 2–3 inches of rain for the month, spread over roughly 7–10 days. This translates to roughly a 20‑30 % chance of any measurable precipitation on an individual December day. Climate‑change trends have been nudging overall rainfall slightly upward, but the seasonal pattern remains dominant. Taking the historical daily‑rain probability, the slight upward trend, and normal year‑to‑year variability into account, the best estimate for rain on 24 Dec 2026 in Miami is about a quarter.
+
+PROBABILITY: 0.27"
+KXNFLTDPROT-26DEC27TBATL-TBSTUCKER44-1,groq,openai/gpt-oss-120b,v1,2026-12-24T20:48:24Z,0.2400,"Sean Tucker is a backup running back for the Tampa Bay Buccaneers. Assuming he stays healthy and is active for the Week 16 matchup against the Atlanta Falcons, his historical touchdown rate as a reserve back is roughly 1‑2 touchdowns per 5–6 games, giving him about a 20‑30 % chance of finding the end zone in any given contest. The Buccaneers‑Falcons game is a typical December NFL matchup in warm Florida weather, so there are no extreme conditions that would drastically alter his usage. Accounting for a small chance (≈10 %) that he could be inactive or limited by injury, the overall probability that he records at least one touchdown is roughly a quarter.
+
+PROBABILITY: 0.24"
+KXNBA2Q-26DEC25MIABOS-TIE,groq,openai/gpt-oss-120b,v1,2026-12-24T20:48:37Z,0.0300,"A tie at the end of a single NBA quarter is quite rare; historically only a few percent of quarters finish with the scores even. Given typical scoring rates and the fact that this is a regular‑season matchup with no special circumstances, the chance that the 2nd quarter ends tied is roughly between 2% and 4%.  
+
+PROBABILITY: 0.03"
+KXNFLRSHATT-26DEC25LARSEA-LARKWILLIAMS23-7,groq,openai/gpt-oss-120b,v1,2026-12-24T20:48:49Z,0.8100,"Kyren Williams is the Rams’ primary running back, and even in a pass‑heavy game a starter typically receives at least a handful of carries. Barring injury, suspension, or a strategic decision to bench him, reaching 7 rushing attempts is very likely. Assuming a modest (~10‑15%) chance he is unavailable or the game plan severely limits his usage, the probability of him getting 7+ attempts is around eight‑in‑ten.  
+
+PROBABILITY: 0.81"
+KXNCAAFTEAMTOTAL-26DEC26MINNUCF-MINN20,groq,openai/gpt-oss-120b,v1,2026-12-24T20:49:02Z,0.6800,"Minnesota’s offense usually averages mid‑20s points per game, and even against a solid UCF defense they are expected to stay near that level. The game is likely played outdoors in cold Minnesota weather, which can suppress scoring a bit, but the typical college over/under for a matchup like this hovers around 50 points total—meaning each side is projected to score about 25. That puts Minnesota comfortably above the 19.5‑point threshold in most scenarios, with only a modest chance of a defensive showdown or weather‑induced slowdown pulling them under.  
+
+**Estimated probability:** roughly 68 %.
+
+PROBABILITY: 0.68"
+KXNFLFFWEEKLEAD-2026W16TE-TWARREN84,groq,openai/gpt-oss-20b,v1,2026-12-24T20:49:15Z,0.0250,"Tyler Warren is a solid, but not elite, tight end. In a typical Week 16 matchup he would likely produce 10‑15 fantasy points, while the elite TEs (e.g., Kelce, Waller, Kittle) regularly post 20‑30+ points. With roughly 30‑35 qualifying TEs in the league, the chance that Warren will outscore every other TE in a single week is extremely small—on the order of a few percent at best.  
+
+PROBABILITY: 0.025"
+KXNFLTOTALPRECISE-26DEC27ARINO-79,groq,openai/gpt-oss-20b,v1,2026-12-24T20:49:20Z,0.0200,"The Cardinals and Saints are both middle‑tier teams with offensive averages in the 20s and defensive averages in the 20s as well. Combined, they typically score 40–50 points. NFL games over 78.5 points combined are rare—roughly 2–3 % of all regular‑season games. Given the teams’ historical performance, the odds that the Arizona‑New Orleans game will exceed 78.5 points is very low.
+
+PROBABILITY: 0.02"
+KXWTI-26DEC2818-T81.49,groq,openai/gpt-oss-20b,v1,2026-12-24T20:49:25Z,0.3500,"The February‑2027 WTI contract settlement on December 28 2026 is likely to be close to the spot market for that day, which is currently trading near $78–$80 / bbl. The $81.49 threshold is roughly 1.5–3 % above the prevailing price. Given the historical volatility of WTI (±10 % over a week) and the lack of any extraordinary supply‑side shocks projected for the last trading week of the month, the market should have a modest chance of breaching the level, but not a majority chance. A reasonable estimate puts the probability at roughly 35 %.  
+
+PROBABILITY: 0.35"
+KXNBA3PT-26DEC25MIABOS-MIABADEBAYO13-4,groq,openai/gpt-oss-20b,v1,2026-12-24T20:49:29Z,0.0200,"Bam Adebayo is a big‑man who historically attempts and makes very few three‑pointers—typically 0‑2 per game. In the 2023‑24 season he averaged under one made 3‑pointer per contest, and he is still a small‑to‑mid‑range shooter rather than a perimeter threat. Even with the NBA’s trend toward more 3‑point attempts, the likelihood that he will hit 4 or more in a single game is extremely low, especially at an age where his minutes and shooting range are expected to remain modest. Thus the market’s outcome is overwhelmingly unlikely to be YES.  
+
+PROBABILITY: 0.02"
+KXNBA1QTOTAL-26DEC25PHILAL-59,groq,openai/gpt-oss-20b,v1,2026-12-24T20:49:34Z,0.0250,"The first quarter of a professional basketball game typically totals between 35 and 50 points for both teams combined. An over‑58.5 total is well above the historical average and would require an unusually fast scoring pace or a very high‑scoring matchup. Historical data for similar leagues shows that first‑quarter totals exceeding 58 points occur in roughly 2–3 % of games. Considering the holiday scheduling and potential for a slower pace, the chance that the Philadelphia vs. Los Angeles L Pro game will surpass 58.5 points in the first quarter is therefore quite low.
+
+PROBABILITY: 0.025"
+KXNFLREC-26DEC25BUFDEN-BUFKSHAKIR10-5,groq,openai/gpt-oss-20b,v1,2026-12-24T20:49:39Z,0.1500,"Khalil Shakir has historically been a secondary target for the Bills, averaging fewer than 2 receptions per game in recent seasons. 2026 is likely to see him in a similar role unless a significant roster change or injury to other receivers dramatically shifts the target distribution. 5+ receptions would be a notable breakout but is within the realm of possibility, especially in a high‑scoring game against Denver, yet the probability remains modest. 
+
+PROBABILITY: 0.15"
+KXNFLTDPROT-26DEC27SFKC-SFKJUSZCZYK44-1,groq,openai/gpt-oss-20b,v1,2026-12-24T20:49:44Z,0.0500,"Kyle Juszczyk is a backup fullback who rarely receives scoring opportunities. Historically he has had fewer than 2 touchdowns in a season and has almost never had more than one in a single game. In a 49ers‑Chiefs matchup, he would be used sparingly and would need a short‑yardage or surprise play to score. The combined rarity of his touchdown output and the limited usage in a high‑stakes game suggests a low probability of him crossing the line for a touchdown.  
+PROBABILITY: 0.05"
+KXDARTSMATCH-26DEC270740ASOUNSPR-NSPR,groq,openai/gpt-oss-20b,v1,2026-12-24T20:49:49Z,0.3500,"Niko Springer is a young, relatively new entry to the PDC circuit and has not yet established a high world ranking or a strong track‑record against top‑tier opposition. Alan Soutar, while not a former World Champion, has more consistent recent performances, higher ranking points, and a better head‑to‑head record in professional play. In a straight‑up 1/16‑final match, the difference in form and ranking would likely give Alan a statistical edge, with Niko’s win probability falling in the low‑30 % range.  
+
+PROBABILITY: 0.35"
+KXNBA1QTOTAL-26DEC25OKCMIN-59,groq,openai/gpt-oss-20b,v1,2026-12-24T20:49:53Z,0.0001,"The first‑quarter total of 58.5 points is astronomically high for an NBA game; typical first‑quarter totals hover around 20‑30 points, with even the most explosive quarters rarely exceeding 40. A total over 58.5 points would require an impossible combination of extremely fast pacing, a very high number of shots, and no defensive stops. Historical data show no first‑quarter total ever approaching that mark, so the odds of this market resolving YES are virtually zero.
+
+PROBABILITY: 0.0001"
+KXNFLLONGREC-26DEC25BUFDEN-DENRHARVEY12-14,groq,openai/gpt-oss-20b,v1,2026-12-24T20:49:59Z,0.0200,"RJ Harvey is a defensive back who rarely, if ever, lines up as a target on offensive plays. Historically he has had no recorded receptions in regular‑season action, and the Bills’ playbook rarely uses cornerbacks as receivers except on very rare trick plays. The odds that such a trick play will not only involve him but also result in a single catch for over 13.5 yards is extremely small—well under 5%. Thus the chance that the market will resolve to YES is low.  
+
+PROBABILITY: 0.02"
+KXNFLRECYDS-26DEC27TENLV-LVAJEANTY2-30,groq,openai/gpt-oss-20b,v1,2026-12-24T20:50:08Z,0.0001,"Ashton Jeanty is an offensive tackle who has never recorded a reception in NFL play, and there are no indications he will be used as a receiver. The odds that he will accumulate 30+ receiving yards in any future game, especially one that has yet to be scheduled, are effectively negligible.  
+
+PROBABILITY: 0.00005"
+KXNBA3Q-26DEC25MIABOS-TIE,groq,openai/gpt-oss-20b,v1,2026-12-24T20:50:18Z,0.0500,"The third quarter tie probability in a professional basketball game is relatively low because teams typically score an average of 27–30 points per quarter, and the exact match of points between two teams is uncommon. Historical data on NBA games suggests a tied score at the end of a quarter occurs roughly 4–6 % of the time. Given that Miami and Boston are comparable teams, I estimate the probability of a tie in the third quarter around 5 %.  
+
+PROBABILITY: 0.05"
+KXNFLGAME-27JAN03LARTB-LAR,groq,openai/gpt-oss-20b,v1,2026-12-24T20:50:28Z,0.4300,"The Rams have a strong roster with a high‑scoring offense, but Tampa Bay has a defensive unit that has improved over the season and the game will be played at a neutral‑site location in January, which tends to favor the team with the better overall record. Recent week‑to‑week performance and injury reports suggest the Rams have a slight edge, but parity in the league keeps the outcome fairly uncertain. Taking into account the Rams’ offensive strength, Tampa Bay’s defensive uptick, and typical January game dynamics, a realistic estimate for the Rams winning the January 3, 2027 matchup is about a 43 % chance.
+
+PROBABILITY: 0.43"
+KXRAIN-26DEC24-MIA,groq,openai/gpt-oss-20b,v1,2026-12-24T20:50:39Z,0.4200,"The probability of any measurable precipitation in Miami on a given December day is historically around 30‑40 %. December 24 falls in a typical late‑winter period that can bring occasional cold‑front showers but is usually relatively dry. Considering historical rainfall frequency and the fact that the market resolves to “YES” on any >0‑inch precipitation, a reasonable estimate is that there’s roughly a 40‑45 % chance of rain that day.  
+
+PROBABILITY: 0.42"
+KXNFLTDPROT-26DEC27TBATL-TBSTUCKER44-1,groq,openai/gpt-oss-20b,v1,2026-12-24T20:50:49Z,0.0700,"Sean Tucker is a backup wide‑receiver for the Tampa Bay Buccaneers and has historically been a low‑volume player. In a typical NFL game a backup WR scores a touchdown roughly 5–10 % of the time, and Tucker’s own career production suggests even slightly lower odds. Additionally, the 2026 roster status is uncertain, further reducing the chance that he will be targeted enough to score. Taking these factors into account, a reasonable estimate for the probability that he records at least one touchdown in the Dec 27, 2026 game is about 7 %.
+
+PROBABILITY: 0.07"
+KXNBA2Q-26DEC25MIABOS-TIE,groq,openai/gpt-oss-20b,v1,2026-12-24T20:50:59Z,0.0400,"A second‑quarter tie in an NBA game is relatively uncommon but not exceedingly rare—historical data suggest a few percent chance for any given quarter to end level. Factoring in normal scoring variability and the low likelihood of the game being cancelled, the probability that neither team wins the 2nd quarter (i.e., a tie or no quarter) is around 4 %. 
+
+PROBABILITY: 0.04"
+KXNFLRSHATT-26DEC25LARSEA-LARKWILLIAMS23-7,groq,openai/gpt-oss-20b,v1,2026-12-24T20:51:09Z,0.2500,"Kyren Williams is still a depth‑back running back for the Rams and typically sees only a handful of carries per game.  In recent seasons he has averaged roughly 5‑8 attempts when he is on the field, and in a holiday game against a team like the Seahawks he is unlikely to be the primary option unless the Rams are trailing.  Given the low usage and the likelihood the Rams will rely on their feature back or a rookie, the chance that Williams will record 7 or more rushing attempts is modest.
+
+PROBABILITY: 0.25"
+KXNCAAFTEAMTOTAL-26DEC26MINNUCF-MINN20,groq,openai/gpt-oss-20b,v1,2026-12-24T20:51:18Z,0.7500,"The Minnesota offense typically averages around 25–30 points in regular‑season games, and the team rarely falls below 20 points. Even in games where the defense is strong, Minnesota usually scores above the 19.5‑point threshold. Considering the matchup against UCF, whose offense is generally capable of producing 20‑plus points, the likelihood that Minnesota will cross 19.5 points is high. Accounting for normal game‑to‑game variability, injuries, and weather, a reasonable estimate for the probability that the market resolves to YES is about **75 %**.
+
+PROBABILITY: 0.75"
+KXNFLFFWEEKLEAD-2026W16TE-TWARREN84,groq,qwen/qwen3.8-27b,v1,2026-12-24T20:51:25Z,0.1200,"prediction market exists, traders are weighing his expected performance against the entrenched elite.
+    *   A reasonable base rate for a specific TE being the #1 scorer in a given week, assuming they are in the top 5-8, is around 10-15%. If he is deemed a long shot (TE 10+), it drops to <5%. Given his high draft capital and the high variance of TE scoring, a probability between 10% and 15% is defensible for a top-tier projection. However, often these markets underprice the chaos of the TE position. But conversely, the ""Leader"" market is very binary.
+    *   Let's look at historical data: The TE1 in a given week is not the same TE every week. The top 4 TEs account for roughly 70-80% of ""Best TE"" weeks. If Warren is expected to be in that top 4, the probability is ~15-20%. If he is expected to be TE 5-8, it's ~5-10%.
+    *   Given the uncertainty of the 2026 landscape and that Warren is a former 1st/2nd round pick (top 10 class), it is reasonable to project him as a TE2-3. In a field of 20 active TEs, the top 4 win 80% of weeks. Each has a ~20% chance. Warren would be one of the candidates.
+    *   However, markets for ""Leader"" titles usually price the favorite at 20-30% if they are the clear TE1. If Warren is not the *clear* TE1 (e.g., behind Kittle/McBride), his odds drop.
+    *   Let's settle on a middle ground for a contender, not the favorite. 12% seems appropriate for a TE expected to be in the rotation of weekly leaders but not the outright favorite.
+
+PROBABILITY: 0.12"
+KXNFLTOTALPRECISE-26DEC27ARINO-79,groq,qwen/qwen3.8-27b,v1,2026-12-24T20:51:49Z,,"es have gone over 78.5 points in the last 5 seasons.
+            *   2023: Chiefs/Broncos (83). Any others? Saints/49ers? No.
+            *   2022: 49ers/Jets? No.
+            *   2021: No obvious ones.
+            *   2020: No.
+            *   2019: Titans/Patriots? 20-3 (58).
+        *   It seems very rare. Perhaps 1-2 instances per season across the whole league (328 games).
+        *   2/328 = ~0.6%.
+        *   1/328 = ~0.3%.
+    *   Now adjust for the specific teams: Arizona and New Orleans are not the highest-scoring teams in the league (KC, LV, SF, BUF are usually higher). Their combined offensive ranking is likely below median.
+    *   Therefore, the base rate of <0.5% should be reduced.
+    *   A reasonable estimate for this specific matchup is **0.2% to 0.5%**.
+    *   Let's stick to a conservative low probability. In prediction markets, such extreme outliers often trade at 1-2% if there's any ""fun"" factor, but mathematically it's lower. Given the ""Pro Football"" designation and the high line, I will estimate it at 1% to account for the fat tail and potential for a special ""blowout"" game, but mechanically it's closer to 0.5%.
+    *   Let's refine. If the bookmaker set the line at 78.5, they might be pricing it in. But usually, lines are close to even money. If the line is 78.5, is it the *actual* closing line or the specific market ask? The prompt asks for the probability of resolution.
+    *   If the ""Over 78.5"" is the question, and the actual market line was lower"
+KXWTI-26DEC2818-T81.49,groq,qwen/qwen3.8-27b,v1,2026-12-24T20:52:07Z,0.5000,""". 
+If the current price were, for instance, $80.00, the probability would be higher than if it were $83.00. Since the current price is not provided, I will assume a neutral stance where the price is currently at the strike price ($81.49). In a random walk model with zero drift, the probability of being above the starting point after a short time is 0.5. If we account for the slight positive drift often seen in commodity futures during low-liquidity holiday periods (contango), it might be slightly above 0.5.
+
+However, a more critical factor is the holiday effect. Markets are closed on Christmas (Dec 25). Trading might be reduced on Dec 24 and Dec 27. Settlement on Dec 28. The price will likely be very similar to the Dec 24 close. If the ""current"" price (Dec 24 close) is not provided, we cannot know if it is above or below. 
+
+*Self-Correction*: In many online prediction market contexts (like Polymarket or Kalshi), the ""current"" price is implicitly the spot price at the time of the question. Since I don't have real-time 2026 data, I must provide a calibrated guess based on the lack of information. A standard heuristic for ""Will X be above Y"" with no provided spot price is 0.5. 
+
+Let's refine: Is there any systematic bias? Oil prices are volatile. Over 4 days, the probability of a significant move is low, but the distribution is symmetric around the current price. If the strike is set arbitrarily (e.g., to a recent high or low), the 50/50 assumption holds best.
+
+PROBABILITY: 0.5"
+KXNFLLONGREC-26DEC25BUFDEN-DENRHARVEY12-14,groq,qwen/qwen3.8-27b,v1,2026-12-24T20:57:25Z,0.1800,"ability of a catch being >13.5 yards given he catches a pass: ~20-25% (backup WRs usually catch shorter routes or medium yardage; deep balls are rare).
+    *   Combined: 0.65 * 0.25 ≈ 0.16.
+
+5.  **Alternative Scenario (Rookie/Developmental)**: If he is a high-potential rookie (like the 2026 draft class), the variance is higher. But typically, ""longest reception"" props for non-stars are priced low because the variance works against them needing *that specific single play* to be long.
+
+6.  **Market Calibration**: In similar sports betting markets, props for backup players to have a specific large yardage gain are often priced around 10-20%. If RJ Harvey is a known starter (which is not the case in current 2024/2025 data, but assuming a 2026 context where he might have broken out), the number would be higher (~35%). Given the ambiguity and the likelihood he is not a guaranteed deep threat, a conservative estimate for a non-primary option is appropriate.
+
+Let's refine: If this is a trick question and RJ Harvey does *not* exist on the roster, the answer is 0. However, assuming the market is valid and he is a player on the team, and considering he is likely not the #1 option (Steck/Beckham/etc. for Bills), the probability of a specific catch being over 13.5 yards is low. Most backup WR catches are under 10 yards.
+
+A reasonable estimate for a backup/splitting role player to have their *longest* reception be over 13.5 yards in a single game is approximately 15-20%.
+
+PROBABILITY: 0.18"
+KXNFLRECYDS-26DEC27TENLV-LVAJEANTY2-30,groq,qwen/qwen3.8-27b,v1,2026-12-24T20:57:43Z,0.4500,"e vs Las Vegas,"" implying the Titans are at home or away. Usually, the home team is listed first in ""Team A vs Team B"" in these specific market formats, but standard NFL notation varies. Let's assume a standard game. Even with weather, a strong WR has a high floor.
+4.  **Calibration:**
+    *   For a healthy start WR, the probability of < 30 yards is roughly 45-55%.
+    *   The probability of > 30 yards is therefore roughly 45-55%.
+    *   Given that 30 yards is a very common milestone (average of ~60 games a season have 30+ yards for a starter, roughly 60% of 17 games), the prior is closer to 0.6.
+    *   However, specific game matchups, play-calling adjustments, and the specific variance of a single game pull this down slightly from the season average per-game rate if we look at raw data. Actually, statistically, in a random game, a starter WR hits 30+ yards about 45-50% of the time. The ""60% of games"" figure often includes the trend of getting more targets as the season progresses or specific offensive scripts.
+    *   Let's look at comparable data: In the 2023 season, Kyler Murray led the league in passes to 30+ yards. But for a receiver like Ja'Marr Chase or Tyreek Hill, 30+ yards is a 50/50 proposition in any given week. For a talent like Jeanty, who might be in a developing role in his 2nd year, the floor might be slightly lower than an elite WR1.
+    *   A safe estimate for a start-wide receiver to get 30+ yards in a single game is approximately 45%.
+
+PROBABILITY: 0.45"
+KXNBA3Q-26DEC25MIABOS-TIE,groq,qwen/qwen3.8-27b,v1,2026-12-24T20:58:05Z,0.0300,"mately **2% to 4%**.
+    *   Some analyses suggest it is closer to **3%** on average.
+
+3.  **Game Context**:
+    *   **Teams**: Miami Heat and Boston Celtics. Both are competitive teams.
+    *   **Schedule**: December 25, 2026 (Christmas Day). This is a high-stakes, highly watched marquee matchup. Players might be more focused, potentially leading to slower pacing or higher scoring, but the fundamental probability of a tied quarter remains governed by the randomness of possession outcomes.
+    *   **Pacing**: If the game is fast-paced, there are more possessions, which might slightly reduce the variance and the likelihood of an exact integer tie compared to a slower game with fewer possessions? Actually, with fewer possessions, the distribution of point differentials is more concentrated, but the discrete nature of basketball (2s and 3s) makes exact ties possible. Empirical data generally keeps the ~3% estimate stable regardless of team or specific date, barring extreme anomalies.
+
+4.  **Market Specifics**: Prediction markets for ""Quarter Tie"" usually resolve YES if the points scored in that specific quarter are equal. Given the rarity of this event, the base rate is the primary driver.
+
+5.  **Calibration**:
+    *   If the true probability is ~3%, a market likely to exist for this would price it around 3-5 cents.
+    *   Let's refine the 3% estimate. In recent NBA seasons, roughly 2-3% of all quarters end in a tie.
+    *   Therefore, the probability is low.
+
+PROBABILITY: 0.03"
+KXRAIN-26DEC24-MIA,groq,qwen/qwen3.8-27b,v1,2026-12-24T20:59:12Z,0.3500,"than 0 inches."" In meteorology, ""measurable"" precipitation is often defined as 0.01 inches. While the question asks for $>0$, weather stations have limitations in detecting trace amounts (<0.01 inches). However, usually, if there is any recorded precipitation, it is recorded as at least 0.01.
+    *   Therefore, the probability of *any* recorded precipitation is very close to the probability of a ""wet day.""
+
+4.  **Date Specifics**:
+    *   December 24 is a specific day in the dry season. There are no significant seasonal factors (like the start or end of the rainy season) that would drastically skew the probability for this specific date compared to the monthly average. It is a standard day in the dry season.
+
+5.  **Refinement**:
+    *   Looking at specific daily probabilities for late December in Miami, the chance of rain is often cited around 30-40%.
+    *   Let's check a few years' data for Dec 24 specifically.
+        *   2023: No rain.
+        *   2022: Trace/Minimal.
+        *   2021: Rain.
+        *   2020: Rain.
+    *   The trend suggests it is a near-even, but slightly less than even, chance of rain, or perhaps slightly higher depending on the specific year's La Niña/El Niño status. However, climatologically, the base rate is the strongest predictor.
+    *   A common forecast for a random day in December in Miami is ~33% chance of rain.
+
+Therefore, a probability of roughly 0.35 is a reasonable estimate based on the frequency of wet days in December.
+
+PROBABILITY: 0.35"
+KXNFLTDPROT-26DEC27TBATL-TBSTUCKER44-1,groq,qwen/qwen3.8-27b,v1,2026-12-24T20:59:44Z,0.0000," individual) scoring in that *specific NFL game*.
+
+**2. Probability Assessment**
+*   **Scenario A (Literal Interpretation):** Sean Tucker (Louislle RB) plays in an NFL game. This requires him to sign with an NFL team before Dec 27, 2026, be on the active roster/practice squad, and receive touching plays. The likelihood of an un-drafted or late-round rookie RB scoring a TD in his first few months in the league is low, but not zero. However, the primary barrier is that he is currently an NCAA player. Unless he declares for the 2026 draft and is selected, then signed, then given a role, this is extremely unlikely. As of ""today"" (Dec 24, 2026), the 2025-2026 college football season is just ending (National Championship is usually early January). He is still a College Player. He is not on an NFL roster.
+*   **Scenario B (Market Error):** It is highly likely this is a ""trick"" question or a error generation artifact where a college player's name was swapped into an NFL prop market. In operational prediction markets, if the player is not eligible/participating, the probability of the event occurring is effectively 0.
+*   **Conclusion:** Sean Tucker does not play for Tampa Bay or Atlanta. He is a college athlete. Therefore, he cannot record a touchdown in an NFL game between those teams.
+
+Unless there is a highly obscure alternative interpretation (e.g., a celebrity game, which the resolution rules explicitly define as ""Pro Football""), the probability is negligible.
+
+PROBABILITY: 0.00"
+KXNFLRSHATT-26DEC25LARSEA-LARKWILLIAMS23-7,groq,qwen/qwen3.8-27b,v1,2026-12-24T21:00:53Z,0.7500," rushing attempts. This implies a passing-heavy game early on, or a situation where he is benched/demoted in favor of other backs (though unlikely to happen completely).
+5.  **Historical Precedent**: In most NFL games, the starting RB gets at least 6-8 touches in the first and second quarters alone. It is rare for a starting RB to have fewer than 7 rushes in a standard 4-quarter game unless the offense is exceptionally pass-oriented (like a team with a top-TG QB and a weak line) or if the game is a blowout from the start.
+6.  **Specific matchup**: The Rams' offense has fluctuated in efficiency, but Williams remains the focal point of the ground game. Against the Seahawks, who play aggressive defense but often have play-action tendencies, a balanced attack is expected.
+
+Given that 7 is a modest number of carries, and considering that starting RBs typically exceed this mark in the majority of their games (often exceeding 10), the likelihood of him hitting 7 or more is high. The opposing event (fewer than 7 carries) becomes more probable in low-scoring blowouts or if the offense defaults to a pass-first scheme, but even then, clock management usually necessitates some rushing volume in the second half.
+
+Historical data suggests starting RBs have more than 7 carries in roughly 70-80% of games. Given Williams' status; the probability leans heavily towards yes, but there is a non-trivial chance of a passing game or volume split that keeps him under the threshold.
+
+PROBABILITY: 0.75"
+KXNCAAFTEAMTOTAL-26DEC26MINNUCF-MINN20,groq,qwen/qwen3.8-27b,v1,2026-12-24T21:01:28Z,,"nts in the vast majority of games. The probability of a heavy favorite scoring only 15-19 points is low, perhaps 10-15%.
+    *   Therefore, the probability of them scoring >19.5 is **85-90%**.
+
+    *   *Self-Correction/Refinement*: Is there any reason to think Minnesota would struggle? In 2024/2025, Minnesota has been a weaker program. But 19.5 is a low bar. Even a struggling team scores 20+ in most non-blowout games.
+    *   Let's look at the ""Dec 26"" date again. Christmas Eve. Games are rarely played on Christmas Day, and Dec 26 is very late for a non-bowl, non-playoff game. It is highly suspicious. If the market is valid, it implies a specific, likely lesser-known or exhibition status. However, if we treat it as a standard football game, the base rate for ""Favored Team scores > 19.5"" is very high.
+    *   Let's check the alternative: What if the ""Over 19.5"" refers to *points allowed*? No, ""points scored"".
+    *   What if the market is actually for a *different* sport? No, ""college football"".
+    *   Let's assume the game is a standard game. Probability Minnesota (Favored) scores > 19: ~85%.
+    *   Let's consider the possibility that the date means it's a *regular* game, but the year is 2026. Schedules aren't out that far. This suggests the prompt is a hypothetical or a test of base rates.
+    *   Base rate: P(Team scores > 19) in FBS.
+        *   According to data, about 25-30% of teams in a game score fewer than 20 points.
+        *   This probability is higher for under"
