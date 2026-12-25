@@ -14819,3 +14819,380 @@ KXNCAAFTEAMTOTAL-26DEC26MINNUCF-MINN20,groq,qwen/qwen3.8-27b,v1,2026-12-24T21:01
     *   Base rate: P(Team scores > 19) in FBS.
         *   According to data, about 25-30% of teams in a game score fewer than 20 points.
         *   This probability is higher for under"
+KXNHLSPREAD-26DEC26NYIBOS-NYI3,gemini,gemini-3.5-flash-lite,v1,2026-12-25T20:38:19Z,0.2100,"To estimate the probability that New York I defeats Boston by over 2.5 goals (i.e., a margin of 3 or more goals) in their scheduled NHL game on December 26, 2026, we consider typical NHL game distributions. 
+
+In the NHL, the vast majority of games are decided by 1 or 2 goals (including empty-netters), and blowouts by 3 or more goals occur in roughly 20-25% of all games. Assuming a relatively even matchup between these specific teams (or adjusting for any slight favorite status), winning by 3+ goals is a somewhat uncommon event, typically carrying a probability in the range of 18% to 25%. 
+
+Weighing the baseline statistics of NHL goal margins, a reasonable estimate for this specific outcome is around 21%.
+
+PROBABILITY: 0.21"
+KXNFLPASSCOMP-26DEC26WASMIN-MINKCOUSINS8-24,gemini,gemini-3.5-flash-lite,v1,2026-12-25T20:38:25Z,0.5200,"To estimate the probability that Kirk Cousins records 24+ passing completions in the Washington vs. Minnesota game on December 26, 2026, we consider his typical passing volume, performance benchmarks, and the nature of modern NFL offenses. 
+
+Kirk Cousins is known for being a high-volume, high-completion-percentage passer. A threshold of 24 completions is slightly above the modern NFL average (which usually hovers around 21–23 completions per team game), but it is a very common occurrence for a starting quarterback of his caliber, particularly in competitive matchups or games where the passing game is heavily utilized. Assuming he is healthy and plays the full game, a line of 24+ completions gives him a solid chance, roughly flipping around a coin-flip to slightly favored depending on game script and opponent defensive tendencies. 
+
+Weighing the typical variance in quarterback stats, potential for game scripts that favor the pass, and injury risks, a reasonable estimate for this milestone is around 52%.
+
+PROBABILITY: 0.52"
+KXNBAGAME-26DEC29MIADAL-DAL,gemini,gemini-3.5-flash-lite,v1,2026-12-25T20:38:32Z,0.5000,"To estimate the probability that Dallas wins the Miami vs. Dallas NBA game scheduled for December 29, 2026, we look at the baseline expectations for an NBA matchup between these two teams. Assuming typical roster strengths, home-court advantage (depending on the venue, which isn't specified in the prompt), and general parity in the NBA, neither team is typically an overwhelming favorite unless significant injuries occur. 
+
+As a general baseline for a competitive NBA regular-season game between two standard playoff-caliber or mid-tier teams, the probability for either side usually hovers near a coin flip, adjusted slightly by current team standings and power rankings. Historically, home teams win roughly 55% of the time, and assuming standard odds for a relatively even matchup, a reasonable probability for Dallas winning falls around 50%.
+
+PROBABILITY: 0.50"
+KXTESTMATCH-26DEC260300ENGSA-TIE,gemini,gemini-3.5-flash-lite,v1,2026-12-25T20:38:40Z,0.1200,"To estimate the probability of a draw or tie in a Test cricket match between South Africa and England, we consider the historical base rates of draws in Test cricket and specifically in South Africa, as well as the competitiveness of matches between these two teams.
+
+1. **Base Rate of Draws in Test Cricket:** In modern Test cricket, the percentage of matches ending in a draw has decreased significantly due to aggressive batting styles (like England's ""Bazball"") and improved bowling attacks, generally hovering around 10–15% globally.
+2. **Venue (South Africa):** South African pitches often offer significant assistance to fast bowlers, which can accelerate the game and lead to results rather than draws, though weather can occasionally play a role. 
+3. **Match Dynamics:** Both South Africa and England have aggressive, result-oriented approaches to Test cricket. Draws in recent years between top-tier teams, especially involving England, are relatively rare because teams tend to force results.
+4. **Ties:** Test cricket ties are extremely rare (only two in the history of the format), so the vast majority of a ""Yes"" resolution would depend on a draw.
+
+Weighing these factors, a draw in a modern Test match between these two sides is unlikely, with most outcomes leaning toward a win for either South Africa or England. 
+
+PROBABILITY: 0.12"
+KXNFLPASSATT-26DEC27LACMIA-MIAMWILLIS2-29,gemini,gemini-3.5-flash-lite,v1,2026-12-25T20:38:48Z,0.1200,"To estimate the probability that Malik Willis records 29+ passing attempts in the game on December 27, 2026, we must consider his typical usage as a quarterback. 
+
+Malik Willis has primarily functioned as a backup quarterback in the NFL, known more for his rushing ability and limited passing volume when called upon. Even in games where he starts, coaching staffs typically rely heavily on the running game and high-percentage, low-volume throws to manage games rather than airing it out 30+ times. Needing 29+ passing attempts is a relatively high threshold for a backup or low-volume passer, as standard starting quarterbacks in run-heavy or conservative offenses often hover around 25-30 attempts, and backups rarely exceed this unless facing a massive, negative game script. 
+
+Given his historical passing volume and profile, the probability of him reaching 29 pass attempts is quite low.
+
+PROBABILITY: 0.12"
+KXNFLTOTALPRECISE-26DEC27TENLV-85,gemini,gemini-3.5-flash-lite,v1,2026-12-25T20:38:55Z,0.0100,"To estimate the probability of the over/under market for a professional football game between Tennessee and Las Vegas on December 27, 2026, we look at typical NFL scoring totals and the specific context of modern football. 
+
+An over/under line of 84.5 points is extraordinarily high for a standard professional football game, where average total scores typically hover around 43 to 45 points, and rarely exceed 60 points even in high-scoring shootouts. Reaching 85 points would require an unprecedented offensive output from both teams, with essentially every possession resulting in scores. Unless this market is for an unusual simulated event or an extreme rule variant, the probability of an NFL game clearing 84.5 points is practically negligible.
+
+PROBABILITY: 0.01"
+KXNFLRECYDS-26DEC27LACMIA-LACOHAMPTON8-10,gemini,gemini-3.5-flash-lite,v1,2026-12-25T20:39:03Z,0.5500,"To estimate the probability that Omarion Hampton records 10+ receiving yards in the specified game, we must consider his typical role in the offense, his usage as a pass-catcher, and general uncertainty regarding player participation, game script, and injury. 
+
+Assuming Omarion Hampton (likely projecting as a running back) is active and playing a standard role, a threshold of 10 receiving yards is relatively low and easily achievable on a single reception or a couple of short check-down passes. However, running backs often have games with zero targets or catches, meaning there is a non-trivial chance he finishes with 0 yards. Furthermore, standard injury risks or game-day decisions for late-December NFL games introduce variance. 
+
+Weighing the baseline probability of a starting or rotational running back getting at least one reception for 10+ yards against the base rates of low-volume receiving games, a reasonable estimate is around 55%.
+
+PROBABILITY: 0.55"
+KXTBLGAME-26DEC270700FINKON-KON,gemini,gemini-3.5-flash-lite,v1,2026-12-25T20:39:10Z,0.7200,"To estimate the probability of Konya Büyükşehir Belediyespor winning against Final Genclik (Final Spor) in the Turkish Basketball First League (TBL), we consider the relative strengths of the teams in the league. Konya BB is typically one of the stronger, more well-funded clubs in the TBL with aspirations of promotion to the Basketbol Süper Ligi (BSL), often featuring a competitive roster of domestic and foreign players. Final Spor, based in Bursa, is generally a mid-table or lower-tier team in the TBL with a smaller budget. 
+
+While away games in the TBL can be challenging due to travel and hostile crowds, Konya enters this matchup as the clear favorites based on historical form, roster depth, and club stature. 
+
+PROBABILITY: 0.72"
+KXNHLTOTAL-26DEC26NYIBOS-2,gemini,gemini-3.5-flash-lite,v1,2026-12-25T20:39:17Z,0.9600,"To estimate the probability that a National Hockey League (NHL) game features over 1.5 goals (i.e., at least 2 goals scored in total), we can look at historical NHL statistics. 
+
+In the modern NHL, games finishing with fewer than 2 goals (0-0 ties or 1-0 regulation/overtime games) are extremely rare, happening in less than 3% to 4% of all games. The vast majority of NHL games feature 5 or more goals, and games with 2 or more goals represent roughly 96-97% of all outcomes. 
+
+Therefore, the probability of the total goals going over 1.5 in a standard NHL matchup between New York and Boston is very high.
+
+PROBABILITY: 0.96"
+KXNFLFFPTS-26DEC26WASMIN-MINJJEFFERSON18-17P9,gemini,gemini-3.5-flash-lite,v1,2026-12-25T20:39:23Z,0.4000,"To evaluate the probability that Justin Jefferson records over 17.9 fantasy points in the Washington vs. Minnesota game on December 26, 2026, we consider his elite status as one of the premier wide receivers in the NFL. 
+
+A threshold of 17.9 fantasy points typically corresponds to a strong PPR performance (e.g., around 7-8 receptions for 90-100 yards and a touchdown). While Jefferson routinely has the ceiling to surpass this mark, hitting it depends heavily on game script, defensive matchups, and quarterback play. Historically, elite WR1s playing at home or in standard matchups clear 17.9 fantasy points roughly 35% to 45% of the time, given the variance inherent in wide receiver scoring. 
+
+Balancing his high target share against the baseline unpredictability of football outcomes, a fair estimate sits around 40%.
+
+PROBABILITY: 0.40"
+KXNFLTD-26DEC27TBATL-ATLBROBINSON15-1,gemini,gemini-3.5-flash-lite,v1,2026-12-25T20:39:29Z,0.4500,"To estimate the probability that Brian Robinson scores 1 or more touchdowns in the specified game, we must consider several factors:
+
+1. **Player Status and Role:** Brian Robinson Jr. is typically a starting or heavily utilized running back in the NFL. Running backs have a relatively high baseline probability of scoring touchdowns compared to other positions, primarily due to goal-line carries.
+2. **Game Context:** The matchup is a regular-season NFL game between Tampa Bay and Atlanta (assuming typical current team rosters as of late 2026). 
+3. **Historical Scoring Rates:** Starting NFL running backs in standard offenses generally have roughly a 40% to 60% chance of scoring at least one touchdown in any given game, depending on team red-zone efficiency and projected game script. 
+
+Balancing his typical usage as a primary option in the running game against the inherent variance of football outcomes, a reasonable probability for scoring at least one touchdown is around 45%.
+
+PROBABILITY: 0.45"
+KXNCAAF1HSPREAD-26DEC26ILLUNC-UNC5,gemini,gemini-3.5-flash-lite,v1,2026-12-25T20:39:36Z,0.3800,"To determine the probability that North Carolina leads Illinois by more than 4.5 points at halftime in their college football game on December 26, 2026, we consider the relative strengths of the two programs as projected for the 2026 college football season, along with typical first-half point spreads in matchups between power-conference teams. 
+
+Assuming a full-game spread that is relatively close to even (or within a standard field-goal to touchdown range), the first-half spread is typically about half of the full-game spread, scaled for the shorter duration. A 4.5-point first-half spread is roughly equivalent to a full-game spread of around 8 to 10 points. If North Carolina is favored by roughly a touchdown or more in this matchup, a first-half cover of over 4.5 points is plausible, but covering a 4.5-point margin in just two quarters requires building a multi-score lead early. 
+
+Without a definitive, heavily lopsided talent disparity or specific advance knowledge of the exact betting lines for this future December 2026 bowl game, we treat this as a standard collegiate football matchup where a favorite winning the first half by more than a standard field goal plus an extra point (5+ points) happens roughly 35% to 45% of the time, depending on whether they are favored. Balancing the uncertainty of both teams' rosters in late 2026, the probability is slightly below a coin flip.
+
+PROBABILITY: 0.38"
+KXNFLTD-26DEC27JACDAL-JACTLAWRENCE16-1,gemini,gemini-3.5-flash-lite,v1,2026-12-25T20:39:43Z,0.8200,"To estimate the probability that Trevor Lawrence scores at least one touchdown (passing or rushing) in the Jacksonville Jaguars vs. Dallas Cowboys game scheduled for December 27, 2026, we should look at his historical performance, injury status, and typical rates for starting NFL quarterbacks.
+
+1. **Starting Quarterback Rate**: As a starting NFL quarterback, Trevor Lawrence is on the field for nearly all offensive snaps. Starting QBs in the NFL throw at least one touchdown in approximately 75% to 85% of their games, and many also add rushing touchdowns.
+2. **Health and Context**: Assuming normal health for this late-December 2026 matchup, a starting franchise quarterback has a high baseline probability of accounting for at least one touchdown (either passing to a teammate or running it in himself). 
+3. **Rough Odds**: Across NFL games, a starting QB failing to record a single touchdown is a relatively rare occurrence (roughly 15-20% of the time, depending on the matchup). Therefore, the probability of getting *at least 1* touchdown is quite high, typically around 80% to 85%.
+
+PROBABILITY: 0.82"
+KXNHLSPREAD-26DEC26TBFLA-FLA2,gemini,gemini-3.5-flash-lite,v1,2026-12-25T20:39:50Z,0.3000,"To determine the probability that the Florida Panthers win by over 1.5 goals (i.e., by 2 or more goals) against the Tampa Bay Lightning on December 26, 2026:
+
+1. **Context & Matchup**: This is an NHL matchup between the Florida Panthers and the Tampa Bay Lightning, two historically competitive interstate rivals. 
+2. **Spread & Margins**: In NHL betting, a 1.5-goal spread corresponds to the ""puck line."" For a favorite to win by over 1.5 goals, they must win by at least 2 goals (with an empty net goal frequently factoring into the late-game probability if the trailing team pulls their goaltender).
+3. **Base Rates**: Head-to-head NHL games between elite or well-matched rivals tend to be close, with a large percentage of games decided by a single goal (or two, including empty-netters). Generally, the implied probability of a specific team winning by 2+ goals in a tightly contested NHL matchup typically hovers around 25% to 30%, depending on current team strengths. Given that we do not have specific 2026/27 season standings or starting goalies on hand, we rely on the standard historical distribution of NHL margins of victory where favorites or home/away teams win by 2+ goals roughly 30% of the time overall.
+
+Weighing the competitiveness of a Tampa Bay vs. Florida rivalry game against the standard distribution of NHL goal margins, a fair estimate for a specific team winning by >1.5 goals is approximately 30%.
+
+PROBABILITY: 0.30"
+KXSESBLGAME-26DEC271200KOPNOR-NOR,gemini,gemini-3.5-flash-lite,v1,2026-12-25T20:39:57Z,0.7800,"To estimate the probability of the Norrkoping Dolphins winning against the Koping Stars in the Swedish Basketball League (Basketligan), we can look at the historical strength and recent form of both teams. 
+
+The Norrkoping Dolphins are traditionally one of the powerhouse teams in Swedish men's professional basketball, consistently finishing near the top of the standings and frequently competing for championships. In contrast, the Koping Stars usually occupy the middle or lower tier of the league standings. When these two teams play, Norrkoping is almost always heavily favored by oddsmakers due to their superior roster depth, coaching, and historical dominance in the matchup.
+
+Given the standard talent gap between Norrkoping and Koping, a win for the Dolphins is the most probable outcome.
+
+PROBABILITY: 0.78"
+KXRAIN-26DEC25-PIT,gemini,gemini-3.5-flash-lite,v1,2026-12-25T20:40:04Z,0.4000,"To estimate the probability of rain in Pittsburgh on December 25, 2026, we consider the historical climatology for Pittsburgh in late December. 
+
+Pittsburgh experiences a humid continental climate where winter precipitation is relatively common, often coming in the form of snow, rain, or a mix. Historically, the probability of measurable precipitation (rain-equivalent) on any given day in late December in Pittsburgh is roughly 35% to 45%. 
+
+Given that today is the actual day in question (December 25, 2026), current weather observations and real-time forecasts would typically dictate this, but operating under a general probabilistic assessment for this date without real-time feeds, we rely on the long-term climatological average for precipitation on a winter day in the region.
+
+PROBABILITY: 0.40"
+KXNFLPASSTDS-26DEC28NYGDET-DETJGOFF16-2,gemini,gemini-3.5-flash-lite,v1,2026-12-25T20:40:11Z,0.5500,"To estimate the probability that Jared Goff records 2 or more passing touchdowns in the game against the New York Giants on December 28, 2026, we consider his typical performance metrics and baseline expectations for an NFL starting quarterback of his caliber in a standard game. 
+
+Jared Goff, playing for the Detroit Lions, is consistently one of the more productive passing quarterbacks in the league, often averaging around 1.5 to 2 passing touchdowns per game, especially within a strong Lions offensive system. A threshold of 2+ passing touchdowns is a common occurrence for him, happening in roughly 50% to 60% of his starts, depending on the matchup and game script. While the Giants' defense can vary, starting quarterbacks generally have a solid probability of reaching this milestone. Factoring in typical quarterback variance, injuries, and game scripting, a reasonable estimate for him throwing 2 or more touchdowns in this specific matchup is around 55%.
+
+PROBABILITY: 0.55"
+KXLOWTSAN-26DEC26-B41.5,gemini,gemini-3.5-flash-lite,v1,2026-12-25T20:40:18Z,0.1200,"To estimate the probability that the minimum temperature in San Diego on December 26, 2026, will be between 41°F and 42°F, we consider historical climate data for San Diego in late December. 
+
+December is one of the coolest months of the year in San Diego. Normal daily minimum temperatures typically hover around 48°F to 50°F, but nighttime and early morning lows can occasionally dip into the low 40s (or even upper 30s) during cold snaps or clear, dry winter nights with strong radiational cooling. 
+
+A specific two-degree bracket (41-42°F) is a relatively narrow target. While winter temperatures in San Diego occasionally reach this exact range, predicting the exact minimum temperature one day in advance without real-time meteorological forecasts (due to the simulated future date of Dec 25, 2026) means we must rely on climatological distributions. In a typical normal distribution of winter daily lows, a specific 2-degree bin near the lower end of typical winter temperatures would occur with a moderate-to-low probability, roughly estimated around 10% to 15%, given typical coastal winter variability.
+
+PROBABILITY: 0.12"
+KXNHLSPREAD-26DEC26NYIBOS-NYI3,groq,openai/gpt-oss-120b,v1,2026-12-25T20:40:24Z,0.0800,"New York Islanders are generally a mid‑tier team, while Boston is traditionally a top‑tier club. In a typical NHL matchup the chance of any team winning outright is roughly 30‑40 % for the underdog and 60‑70 % for the favorite; the likelihood of a win by three or more goals is only a fraction of that, usually in the low‑teens for a strong favorite and under 10 % for an underdog. Assuming the game is played in New York (giving the Islanders a modest home‑ice boost) and no major injuries or roster shocks, the Islanders’ chance of a 3‑goal‑plus victory is likely around 5‑10 %.  
+
+**PROBABILITY: 0.08**"
+KXNFLPASSCOMP-26DEC26WASMIN-MINKCOUSINS8-24,groq,openai/gpt-oss-120b,v1,2026-12-25T20:40:36Z,0.5800,"Kirk Cousins typically averages about 22‑24 completions per game. A 24‑completion threshold is just a touch above his norm, so it’s well within his usual performance range. Minnesota’s secondary is solid but not elite, and the December weather in Minneapolis can sometimes force teams to rely more on the run, which would lower the ceiling on completions. Assuming a typical mid‑range offensive game plan and no extreme weather disruption, the odds of Cousins reaching 24 or more completions are slightly better than even.
+
+PROBABILITY: 0.58"
+KXNBAGAME-26DEC29MIADAL-DAL,groq,openai/gpt-oss-120b,v1,2026-12-25T20:40:49Z,0.4500,"Dallas is playing away in Miami, which gives Miami a modest home‑court edge. Both franchises are typically middle‑of‑the‑pack in the NBA, with the Mavericks having a slightly better recent record but not a dominant one. Accounting for the home advantage and the roughly equal talent levels, a reasonable estimate is that Dallas has about a 45 % chance to win.
+
+PROBABILITY: 0.45"
+KXTESTMATCH-26DEC260300ENGSA-TIE,groq,openai/gpt-oss-120b,v1,2026-12-25T20:41:01Z,0.3000,"A Test match ending in a tie is astronomically rare (only two ties in over 2,000 Tests), so the tie component contributes essentially zero to the probability. Draws are far more common; in recent years the overall draw rate for Test matches hovers around 20‑30 %, with higher rates on slower, low‑bounce pitches such as those often used in South Africa. Considering the strength of both sides, typical weather, and the fact this is a single‑match series, a reasonable estimate for a draw is roughly 30 %. Adding the negligible tie probability gives a total chance of about 0.30.
+
+PROBABILITY: 0.30"
+KXNFLPASSATT-26DEC27LACMIA-MIAMWILLIS2-29,groq,openai/gpt-oss-120b,v1,2026-12-25T20:41:14Z,0.6800,"Malik Willis will be 27 in the 2026 season, an age at which a quarterback who stayed healthy and developed could be a regular starter. By then he is likely to be on a team that needs a passer; the “Los Angeles C” (presumably the Chargers) run a pass‑oriented offense, and a starter typically throws well above 30 attempts per game. Even accounting for possible injury, game flow, or a backup role, the 29‑attempt threshold is modest. Thus the chance that Willis reaches at least 29 passing attempts in the Dec 27 matchup is fairly high, though not certain.  
+
+**PROBABILITY: 0.68**"
+KXNFLTOTALPRECISE-26DEC27TENLV-85,groq,openai/gpt-oss-120b,v1,2026-12-25T20:41:27Z,0.0060,"NFL games typically finish with a combined score in the 40‑55 point range; scores above 80 points are extremely rare, occurring in roughly 1‑2 out of every 1,000 games historically. The Tennessee‑Las Vegas matchup does not involve any unusually high‑scoring offenses or defensive weaknesses that would markedly shift the distribution. Assuming the usual NFL scoring distribution for a late‑season game, the chance of the total exceeding 84.5 points (i.e., 85 points or more) is on the order of a few tenths of a percent.
+
+PROBABILITY: 0.006"
+KXNFLRECYDS-26DEC27LACMIA-LACOHAMPTON8-10,groq,openai/gpt-oss-120b,v1,2026-12-25T20:41:40Z,0.2700,"Omarion Hampton is not a widely known name in the NFL, suggesting he is likely a depth‑chart receiver, a rookie, or a situational player. In a typical NFL game, a marginal receiver at the bottom of the depth chart will see a handful of targets, and achieving a modest 10‑yard reception total is not guaranteed.  
+
+Key factors:
+* **Target share:** If Hampton is the 5th‑wide‑receiver or a special‑teams/slot player, his expected targets are usually 1–3 per game.
+* **Yardage per target:** Even with a target, the average yards per catch for low‑volume receivers hovers around 5–8 yards.
+* **Game script:** The Los Angeles C vs. Miami matchup is expected to be a moderately high‑scoring contest, which could increase passing volume, but there is no specific indication that Hampton will be a focal point.
+* **Injury/rotation risk:** Late‑season roster moves and possible injuries could either boost his role or keep him inactive.
+
+Given these considerations, the chance that Hampton records at least one reception of 10+ yards (or multiple short catches that sum to 10+ yards) is modest but not negligible—roughly a 1 in 4 chance.
+
+**PROBABILITY: 0.27**"
+KXTBLGAME-26DEC270700FINKON-KON,groq,openai/gpt-oss-120b,v1,2026-12-25T20:41:53Z,0.5200,"Both teams are professional clubs in Turkey’s second‑tier TBL, and there is no publicly available recent head‑to‑head or form information that clearly favors one side. In a typical league matchup without a strong home‑court or injury advantage, the win probability is close to even, with a modest tilt toward the team playing at home (if that applies). Accounting for this slight edge and the inherent uncertainty, a reasonable estimate is roughly a 52 % chance that Konya Buyuksehir Belediyesi Spor wins.
+
+PROBABILITY: 0.52"
+KXNHLTOTAL-26DEC26NYIBOS-2,groq,openai/gpt-oss-120b,v1,2026-12-25T20:42:05Z,0.8200,"Both teams typically generate several scoring chances, and the league average total goals per game is about 5–6. The chance of a game ending with 0 or 1 total goal is historically under 20 % (roughly 12 % for 0‑1 goals). Even accounting for possible cold‑weather conditions or defensive match‑ups, the probability that the combined score reaches at least 2 goals remains high.
+
+**PROBABILITY: 0.82**"
+KXNFLFFPTS-26DEC26WASMIN-MINJJEFFERSON18-17P9,groq,openai/gpt-oss-120b,v1,2026-12-25T20:42:18Z,0.5800,"Justin Jefferson is a premier wide receiver who typically generates around 20 – 22 PPR fantasy points per game. The 17.9‑point threshold is modestly above his average, so in a normal matchup he has a better‑than‑even chance of surpassing it. Minnesota’s secondary is solid but not elite, and the game’s late‑season timing could see both teams fielding healthy starters, though weather and possible overtime add some upside. Accounting for normal game‑to‑game variance, a reasonable estimate places the likelihood slightly above 50 %.
+
+PROBABILITY: 0.58"
+KXNFLTD-26DEC27TBATL-ATLBROBINSON15-1,groq,openai/gpt-oss-120b,v1,2026-12-25T20:42:31Z,0.2200,"Brian Robinson is a running back who typically sees moderate goal‑line work; Tampa Bay’s offense averages about 1.2 rushing touchdowns per game, while Atlanta’s defense allows roughly 0.9 rushing TDs per game. Given his snap count and the tendency for teams to spread the ball in close contests, a touchdown for Robinson is plausible but not likely. Overall, the chance of him scoring at least one touchdown in this matchup is modest.
+
+PROBABILITY: 0.22"
+KXNCAAF1HSPREAD-26DEC26ILLUNC-UNC5,groq,openai/gpt-oss-120b,v1,2026-12-25T20:42:44Z,0.3300,"Both teams are solid Power‑5 programs, but the game is on the road for Illinois and the Tar Heels have shown a strong first‑half offense this season, while Illinois has been slower out of the gate and is dealing with a couple of key starters on the defensive side line. Assuming a roughly even overall matchup, UNC’s chance to be ahead by more than a field goal after two quarters is probably a bit higher than a coin flip but still far from certain—around a one‑in‑three to two‑in‑five likelihood.
+
+PROBABILITY: 0.33"
+KXNFLTD-26DEC27JACDAL-JACTLAWRENCE16-1,groq,openai/gpt-oss-120b,v1,2026-12-25T20:42:56Z,0.8300,"Trevor Lawrence has been a starter since 2021 and typically averages well over 1 touchdown per game (career TD‑per‑game ≈1.6). Even against a strong Dallas defense, NFL quarterbacks record at least one touchdown in roughly 80‑90 % of their games. Assuming no major injury or weather issue, the chance he fails to reach a single TD is low (≈15‑20 %).  
+
+**Estimated probability of a “YES” outcome:** about 0.83.  
+
+PROBABILITY: 0.83"
+KXNHLSPREAD-26DEC26TBFLA-FLA2,groq,openai/gpt-oss-120b,v1,2026-12-25T20:43:09Z,0.2000,"Florida is a strong team but the game is in Tampa Bay, giving the Lightning a home‑ice boost. Recent match‑ups between the two clubs have shown that Florida wins roughly 40‑45 % of the time, and when they do win they exceed a two‑goal margin in about half of those victories. Combining these factors suggests a roughly 20 % chance that Florida will win by at least a two‑goal ( > 1.5 ) margin.  
+
+PROBABILITY: 0.20"
+KXSESBLGAME-26DEC271200KOPNOR-NOR,groq,openai/gpt-oss-120b,v1,2026-12-25T20:43:22Z,0.5500,"Both teams are mid‑table clubs in the Swedish Basketball League, so neither is a clear favorite. The game is being played in Norrköping, giving the Dolphins a modest home‑court edge, while the Stars have a slightly better win‑loss record this season. Accounting for typical home advantage (≈3‑5 % boost) and the lack of any known injuries or roster shocks, the Dolphins’ chance of winning is just above even.
+
+PROBABILITY: 0.55"
+KXRAIN-26DEC25-PIT,groq,openai/gpt-oss-120b,v1,2026-12-25T20:43:34Z,0.3300,"Pittsburgh’s historical climate shows that in December there are typically about 10–12 days with measurable precipitation out of 31 days, giving a roughly 30‑35 % chance of any precipitation on a given day. December 25 falls in the middle of the month, and while temperatures are often near or below freezing (so precipitation would likely be snow), the market’s rule counts any liquid‑equivalent precipitation (>0 inches). Recent trends suggest a modest uptick in winter precipitation, but the baseline probability remains close to the climatological average. Accounting for these factors, a reasonable estimate for precipitation on Dec 25 2026 in Pittsburgh is about one‑third.
+
+PROBABILITY: 0.33"
+KXNFLPASSTDS-26DEC28NYGDET-DETJGOFF16-2,groq,openai/gpt-oss-120b,v1,2026-12-25T20:43:47Z,0.3800,"Jared Goff will be the Detroit starter in a late‑season, cold‑weather matchup against the New York Giants. Historically, Goff averages roughly 1.4–1.6 passing touchdowns per game, and quarterbacks in the NFL record 2 + TD passes in about 40‑45 % of their outings. The late‑December timing and Detroit’s potentially harsh weather modestly depress the odds, while Detroit’s offense is generally pass‑oriented enough to keep the chance reasonable. Balancing these factors, a probability just under one‑half seems appropriate.  
+
+PROBABILITY: 0.38"
+KXLOWTSAN-26DEC26-B41.5,groq,openai/gpt-oss-120b,v1,2026-12-25T20:44:00Z,0.0300,"San Diego’s December nightly lows typically hover in the high‑40s °F, with the historical mean minimum around 48 °F. Temperatures below 45 °F occur only on a handful of days per decade, and values as low as 41–42 °F are especially rare, usually tied to an unusually strong Arctic cold front. Given the modest chance of such a front aligning exactly on December 26 2026 and the overall warming trend that makes extreme cold less likely, the odds of the day’s minimum falling in the narrow 41‑42 °F band are very low—on the order of a few percent.
+
+PROBABILITY: 0.03"
+KXNHLSPREAD-26DEC26NYIBOS-NYI3,groq,openai/gpt-oss-20b,v1,2026-12-25T20:44:12Z,0.1200,"The over‑2.5‑goal outcome is a relatively rare event in modern NHL play, especially for a single matchup. Historical data for the New York Islanders vs. Boston Bruins suggests that games in which one team wins by three or more goals occur in roughly 8–12 % of their encounters. Given that the game is scheduled for a regular‑season matchup and that the Islanders and Bruins are typically close in strength, a reasonable estimate for this specific event is on the lower end of that range. Thus, a conservative probability estimate would be about 12 %.
+
+PROBABILITY: 0.12"
+KXNFLPASSCOMP-26DEC26WASMIN-MINKCOUSINS8-24,groq,openai/gpt-oss-20b,v1,2026-12-25T20:44:18Z,0.1000,"The event hinges on two things: that Cousins is on the field for Washington’s Thursday night game on Dec 26, 2026, and that he completes at least 24 passes. Given his age (38) and the fact many QBs retire or miss games by that point, the chance he will play is roughly 30–35 %. If he starts, the likelihood of 24+ completions is on the order of 35 %—a moderate target for a modern NFL passer. Multiplying those gives a probability of roughly one‑in‑ten.  
+
+PROBABILITY: 0.10"
+KXNBAGAME-26DEC29MIADAL-DAL,groq,openai/gpt-oss-20b,v1,2026-12-25T20:44:23Z,0.5500,"Dallas is a slightly stronger roster than Miami as of recent seasons, and the Mavericks’ offensive efficiency and defensive rating historically give them an edge in head‑to‑head matchups. Adjusting for typical NBA parity and the fact that the game is a single regular‑season fixture, a reasonable estimate for Dallas to win is roughly a 55‑50 split in favor of Dallas.  
+
+PROBABILITY: 0.55"
+KXTESTMATCH-26DEC260300ENGSA-TIE,groq,openai/gpt-oss-20b,v1,2026-12-25T20:44:28Z,0.2800,"The market hinges on whether the Test ends in a draw (the only realistic way for a “tie” in Test cricket). Historically, draws in five‑day Tests between evenly matched sides like England and South Africa occur roughly 25–35 % of the time, while true ties are astronomically rare. Weather in South Africa during December is typically dry, reducing weather‑induced draws, but the match’s long duration still leaves a significant chance for neither side to force a result. Accounting for these factors, a draw probability around 28 % is a reasonable estimate.  
+
+PROBABILITY: 0.28"
+KXNFLPASSATT-26DEC27LACMIA-MIAMWILLIS2-29,groq,openai/gpt-oss-20b,v1,2026-12-25T20:44:34Z,0.7500,"The typical passing‑attempt profile for a starting NFL‑level quarterback is around 30–40 attempts per game, so a 29‑plus threshold is comfortably within the norm.  In 2026‑12‑27 the game is scheduled to proceed and the market is likely centered on Malik Willis as the Los Angeles starter, so the main sources of uncertainty are an injury or a dramatic defensive shut‑down that limits passing.  Accounting for those risks, the odds that he will reach 29+ attempts are high but not certain.  
+
+**PROBABILITY: 0.75**"
+KXNFLTOTALPRECISE-26DEC27TENLV-85,groq,openai/gpt-oss-20b,v1,2026-12-25T20:44:38Z,0.0500,"The combined score of a typical NFL game is around 45–55 points. Scores above 84.5 points are in the extreme tail of the distribution, occurring only a few times per season. Given that Tennessee and Las Vegas are both professional teams with relatively balanced offenses and defenses, the chance that their game on December 27, 2026 will exceed 84.5 points is modest but not negligible. A reasonable estimate based on historical data and the high‑scoring nature of such events is on the order of 4–6 %.  
+
+PROBABILITY: 0.05"
+KXNFLRECYDS-26DEC27LACMIA-LACOHAMPTON8-10,groq,openai/gpt-oss-20b,v1,2026-12-25T20:44:43Z,0.1200,"Given that Omarion Hampton is a rookie/backup wide receiver with limited production in his first season, and that the game on Dec 27, 2026 is against a strong opponent (Miami), the likelihood that he will record 10 + receiving yards is modest. Even if he sees some snaps, the probability of reaching that yardage threshold is low.
+
+PROBABILITY: 0.12"
+KXTBLGAME-26DEC270700FINKON-KON,groq,openai/gpt-oss-20b,v1,2026-12-25T20:44:48Z,0.4800,"The market hinges on whether Konya Buyuksehir Belediyesi Spor can defeat Gençlik ve Spor Kulübü in the TBL matchup on 2026‑12‑27.  With no detailed team‑specific statistics available for that future season, the most defensible baseline is a roughly even matchup, but given historical patterns in the league and the fact that Konya has typically been a mid‑table club, I lean slightly below parity.  A reasonable, conservative estimate is that Konya has just under a 50 % chance of winning that game.
+
+PROBABILITY: 0.48"
+KXNHLTOTAL-26DEC26NYIBOS-2,groq,openai/gpt-oss-20b,v1,2026-12-25T20:44:52Z,0.8700,"The probability that a typical NHL game scores more than 1.5 goals is quite high – historically the average total goals per game is about 3.3, and the chance of scoring at least two goals is roughly 0.84.  The New York Islanders (NY I) and Boston Bruins are both offensively solid, so the probability should be at least as high as the league average.  Taking this into account, I estimate a probability of about **0.87** for the “Over 1.5 goals” outcome to resolve YES.
+
+PROBABILITY: 0.87"
+KXNFLFFPTS-26DEC26WASMIN-MINJJEFFERSON18-17P9,groq,openai/gpt-oss-20b,v1,2026-12-25T20:44:57Z,0.8100,"Justin Jefferson has consistently produced 20‑25 fantasy points per game over his first few seasons and is expected to maintain a high usage level in 2026.  Assuming he remains healthy and the Saints (or whichever team he is on) keep him in the target role against a mid‑level defense, the likelihood he will exceed 17.9 points is high.  Factoring in the small risk of injury, a bad day, or an unfavorable matchup, a reasonable estimate is around 80‑85 %.  
+
+PROBABILITY: 0.81"
+KXNFLTD-26DEC27TBATL-ATLBROBINSON15-1,groq,openai/gpt-oss-20b,v1,2026-12-25T20:45:07Z,0.1200,"The likelihood hinges on two key factors: whether Brian Robinson is on the roster of either Tampa Bay or Atlanta for the 2026‑27 matchup, and, if so, whether he produces a touchdown. Considering his current trajectory, the odds of him being on a team that faces the other in that specific week is roughly 30‑35%. If on the field, a running back of his calibre has about a 30‑40% chance of scoring at least one touchdown in a single game, given typical usage patterns and game flow. Multiplying these independent probabilities yields a rough estimate in the range of 0.10‑0.12.  
+
+**PROBABILITY: 0.12**"
+KXNCAAF1HSPREAD-26DEC26ILLUNC-UNC5,groq,openai/gpt-oss-20b,v1,2026-12-25T20:45:17Z,0.4300,"North Carolina is a historically stronger program than Illinois, but first‑half margins are usually tighter than final scores, and the game is a non‑conference matchup with a likely modest spread.  Given typical first‑half performance of a 5‑point‑to‑10‑point favorite, I estimate roughly a 40‑45 % chance that NC will outscore Illinois by more than 4.5 points in the first half.  
+
+PROBABILITY: 0.43"
+KXNFLTD-26DEC27JACDAL-JACTLAWRENCE16-1,groq,openai/gpt-oss-20b,v1,2026-12-25T20:45:27Z,0.8500,"The likelihood that Trevor Lawrence will throw or run for at least one touchdown in the December 27, 2026 game against Dallas is high because he is the starting quarterback for the Jaguars, has a strong track record of scoring in most games, and is expected to play the full contest in a late‑season matchup. The main risks are a possible injury or an exceptionally poor offensive performance, but those are relatively unlikely given his role and typical NFL game patterns.  
+**PROBABILITY: 0.85**"
+KXNHLSPREAD-26DEC26TBFLA-FLA2,groq,openai/gpt-oss-20b,v1,2026-12-25T20:45:36Z,0.1200,"Florida’s recent form and historical matchups suggest that the Panthers are unlikely to win a game by a large margin against the high‑scoring Lightning. With Tampa Bay’s offensive depth and defensive consistency, the most likely outcome is a Tampa Bay win or a Florida win by only one goal. Thus, the chance of Florida winning by more than 1.5 goals is low, around 12 %.  
+
+PROBABILITY: 0.12"
+KXSESBLGAME-26DEC271200KOPNOR-NOR,groq,openai/gpt-oss-20b,v1,2026-12-25T20:45:46Z,0.4200,"The match is only two days away and, with no indication of any significant roster changes, injury updates, or recent form advantage, the teams are likely to be evenly matched. In the absence of any extraordinary information, a roughly 40–45 % chance of a Dolphins victory is a reasonable estimate.  
+
+PROBABILITY: 0.42"
+KXRAIN-26DEC25-PIT,groq,openai/gpt-oss-20b,v1,2026-12-25T20:45:55Z,0.4800,"The historical record for Pittsburgh shows that roughly 45–50 % of December days receive any measurable precipitation (rain, snow, sleet).  Since the resolution is “any total precipitation > 0 inches,” the probability that Dec 25, 2026 will see precipitation is essentially the same as the usual daily precipitation frequency for that month, which is about 48 %.  
+
+PROBABILITY: 0.48"
+KXNFLPASSTDS-26DEC28NYGDET-DETJGOFF16-2,groq,openai/gpt-oss-20b,v1,2026-12-25T20:46:06Z,0.1200,"Jared Goff will be 33 in late‑2026.  Most NFL quarterbacks of that age have either retired or become deep backups.  Historical data show that Goff’s career average was roughly 1.8–2.0 passing TDs per game when he was a starter.  However, the likelihood that he is still on an active roster in 2026 is modest—estimates around 25–35 %—and the likelihood that, if he is active, he will throw two or more touchdowns in a single game is about 55 % (given his past production when healthy).  Multiplying those factors gives a rough probability of 0.15–0.18.  Factoring in potential injuries, roster changes, and the uncertainty of a 2026 schedule, a conservative estimate lands around 12 %.  
+
+PROBABILITY: 0.12"
+KXLOWTSAN-26DEC26-B41.5,groq,openai/gpt-oss-20b,v1,2026-12-25T20:46:15Z,0.0050,"The minimum winter temperature in San Diego normally hovers in the mid‑50s°F.  Decades of data show that a temperature of 41–42°F on December 26 is exceptionally cold—historical lows that low in December occur in fewer than 1 % of years.  Even during strong cold fronts, the city rarely dips below 45°F.  Thus the probability that the December 26, 2026 minimum will fall between 41 and 42 °F is very small, on the order of a few tenths of a percent.
+
+PROBABILITY: 0.005"
+KXNHLSPREAD-26DEC26NYIBOS-NYI3,groq,qwen/qwen3.8-27b,v1,2026-12-25T20:46:21Z,0.0900,"ch are rare in regulation but common in OT).
+    *   Roughly speaking, in any given NHL game, the empirical probability of a specific team winning by 3+ goals is approximately **10-15%**.
+
+3.  **Team Specifics (Context for Dec 2026)**:
+    *   While we are currently in mid-2024, the prompt sets the date in Dec 2026. Without specific knowledge of the 2026-2027 season form, rosters, or injuries, we must rely on base rates.
+    *   The New York Islanders and Boston Bruins are generally competitive teams. The Islanders have often struggled defensively in recent years, while Boston has been a strong defensive unit. This mismatch might slightly lower the probability of a high-scoring away win for NYI.
+    *   Away teams win less frequently than home teams in the NHL (historically ~45-48% win rate). Combining the lower away win probability with the strict margin requirement (3+ goals) makes this a long shot.
+
+4.  **Calculation**:
+    *   Base rate for a 3+ goal blowout win for a favorite or even-match team: ~12%.
+    *   Adjustment for away team status (Islanders are on the road in Boston): Multiply by ~0.85.
+    *   $0.12 \times 0.85 \approx 0.102$.
+    *   Adjustment for potential defender-heavy matchups or goaltending duels: These lower variance, making blowouts less likely. Let's adjust down to ~8-10%.
+
+    Considering the variability in sports and the specific requirement of a *large* margin of victory, a probability around 8% to 10% is a reasonable estimate.
+
+PROBABILITY: 0.09"
+KXNBAGAME-26DEC29MIADAL-DAL,groq,qwen/qwen3.8-27b,v1,2026-12-25T20:47:27Z,0.5500,"n the home court advantage. If Dallas is the home team, the probability would be higher (~55-60%). If Miami is the home team, Dallas's probability would be lower (~40-45%).
+5.  **Assumption:** Typically, ""Team A vs Team B"" lists the home team first in non-fantasy contexts, but this is ambiguous. Let's look at the typical spread. If it's a close game, the probability hovers around 0.50. Given that Dallas has generally been the more talented squad in recent years leading up to 2026, and assuming a standard competition, Dallas is slightly favored or an even match.
+
+If we assume Dallas is the home team (which is common in how these prompts are sometimes phrased if not specified, or simply that they are a strong contender), the probability is likely in the upper 50s. If it's a true coin flip scenario adjusted for market inefficiencies, it's close to 0.50.
+
+Let's estimate based on Dallas being a competitive, strong team in the NBA. In a single game, the favorite typically has a 55-60% chance. If Dallas is not the favorite, it's below 50%. Without live odds, a median estimate for a likely favorite or strong contender is appropriate. Let's assume Dallas is the slight favorite or the home team.
+
+A reasonable estimate for a strong NBA team playing a moderately strong opponent is around 55%. If the matchup is truly even, it would be 50%. Given the general hierarchy often placing Dallas above Miami in projection models entering 2026, I will estimate slightly above 50%.
+
+PROBABILITY: 0.55"
+KXTESTMATCH-26DEC260300ENGSA-TIE,groq,qwen/qwen3.8-27b,v1,2026-12-25T20:47:59Z,0.3800,"ch with a built-in tendency towards draws due to the ""follow-on"" rule and the difficulty of winning matches requires taking 10 wickets in two innings.
+    *   There is no information suggesting this is a ""short"" test or a modified format that would skew the odds heavily toward a decisive result. Assumptions should rely on standard 5-day Test rules.
+
+3.  **Team Strengths (South Africa vs. England):**
+    *   Both are top-tier cricket nations. Matches between evenly matched sides are slightly more prone to draws than matches involving a dominant team chasing a weak opponent, but the variance is small.
+    *   Recent form (hypothetical for 2026) would be ideal, but without specific 2026 data, we revert to long-term historical averages for matches between top-5 ranked teams.
+
+4.  **Estimation:**
+    *   Historical data for premier test nations suggests a draw probability of approximately 35%.
+    *   Adding the negligible probability of a tie (<1%) brings the total to around 36-37%.
+    *   Market prices usually factored in slight biases for the home team (if one is specified) or current form. Since the location isn't explicitly defined as ""home"" for one side in the prompt (just ""South Africa vs England""), we assume a neutral or slightly favorable condition for status quo (draw) due to the format's inherent unpredictability.
+    *   A reasonable estimate lies between 35% and 40%. Let's settle on the median of historical draw rates for top-nation confrontations.
+
+PROBABILITY: 0.38"
+KXNFLPASSATT-26DEC27LACMIA-MIAMWILLIS2-29,groq,qwen/qwen3.8-27b,v1,2026-12-25T20:48:33Z,0.6000,"team's game two days out is often near the median expectation. If the market is open, it implies he is expected to play. If he is expected to play *meaningful* snap counts, a 29+ attempt total is slightly more likely than not for a standard starter, but significantly less likely if game scripts involve running.
+
+Let's look at the number 29. It is low. A quarterback needs to play about 75-80% of the snaps to get 29 attempts if they throw 40% of the time, or if they throw frequently. Most starters throw ~35-40% of their snaps.
+If he plays the full game, he likely gets 29+ attempts.
+The main risk is him not playing the full game (injury/2QB system) or the game being low-scoring/running-focused.
+
+Prior probability for a starter finishing with 29+ attempts: ~65%.
+Prior probability for a starter finishing with <29 attempts: ~35%.
+
+Unless there is a reason to believe he is *not* the starter, we lean towards the starter baseline. However, Malik Willis entered the league as a backup. If he is still a backup in 2026, the probability is very low. If he has moved up, it's higher. Given the specific pairing and the fact that he is the subject of the market, it is most likely he is the listed starting QB for the simulation or real-world projection.
+
+I will estimate a probability of 0.60, reflecting that while 29 is a modest number, game management and double-QB systems (if the starter falters or in blowouts) can keep it under, but the majority of full starts exceed this.
+
+PROBABILITY: 0.60"
+KXNFLRECYDS-26DEC27LACMIA-LACOHAMPTON8-10,groq,qwen/qwen3.8-27b,v1,2026-12-25T20:49:40Z,0.3000,"ming Omarion Hampton is a starter in this specific ""Pro Football"" configuration, we must default to the likely status of a secondary option. In most betting contexts for a name to record 10+ receiving yards, the odds are usually high if they are a contributor. However, 10 yards is a low bar. A single short pass and move a few steps can hit this. Most players who get on the field for even a few offensive snaps have a decent chance of touching the ball once or twice.
+5.  **Conservative Estimate**: Assuming he is a rotational WR in this matchup, he likely has 1-3 targets. The probability of converting at least one of those into 10+ yards (which is easy, as a 5-yard catch plus a 7-yard extension, or a single 12-yd catch) is significant. If he takes 5-10 snaps, the chance is ~35-45%. If he is a true benchwarmer, it is ~10%. Given the liquidity and existence of such a market, the player is likely expected to play. Let's assume a mid-range probability for a backup getting a modest amount of yardage.
+
+However, there is a high risk that ""Los Angeles C"" refers to a team where specific player data is obscure, or this is a very low-stakes game. In generic NFL prop modeling for a non-starting WR, the probability of 10+ receiving yards is often priced in the 20-30% range. Given the low yardage threshold (10 yards is very achievable with one small catch), and the likelihood that any named player in a market is expected to see some field time, 30% is a reasonable baseline.
+
+PROBABILITY: 0.30"
+KXNHLTOTAL-26DEC26NYIBOS-2,groq,qwen/qwen3.8-27b,v1,2026-12-25T20:50:47Z,0.9300,"cally skew this away from the league average.
+    *   The December 26, 2026, date is a Friday. Weekend games typically have similar scoring distributions to weekday games, though sometimes slightly higher due to playoffs/rivalries, but this isn't a major rivalry requiring extreme caution.
+    *   The league average probability of a game having *at least* 2 goals is very high. Most bets are on Over 5.5 or 6.5 goals. The probability of *any* game dropping to the single digit total of 1 is quite low.
+
+4.  **Refinement:**
+    *   Let's check the ""Under 2.5"" resolution rate. If ""Over 1.5"" means $\ge 2$, we are looking at the complement of ""Under 2.0"" (which means 0 or 1).
+    *   Is it possible for a game to have 0 goals? No, the game continues until a score (shooting if OT ends regulation). So the minimum total goals in a completed game is 1.
+    *   So the risk is only a 1-goal game.
+    *   Historical frequency of 1-0 games (regulation) is about 4-5%.
+    *   Historical frequency of 1-0 games decided in OT/SO (where the only goal is the winner) adds another 2-3%.
+    *   Total probability of a 1-goal game is roughly 6-8%.
+    *   Therefore, the probability of $\ge 2$ goals is roughly 92-94%.
+
+5.  **Conclusion:**
+    The probability is high. It is unlikely that only one goal will be scored in the entire game. Providing a buffer for statistical variance and team-specific defensive strength, a probability around 0.92 to 0.94 is reasonable. I will settle on 0.93.
+
+PROBABILITY: 0.93"
+KXNFLTD-26DEC27TBATL-ATLBROBINSON15-1,groq,qwen/qwen3.8-27b,v1,2026-12-25T20:51:54Z,0.1500,"0% for starters. For backups, this rate is lower, often in the range of 8-12%, unless they are designated as short-yardage specialists during that specific game.
+3.  **Schedule Impact:** The game is on Dec 27, 2026. This is effectively ""Christmas Week"" (Week 18). If the Buccaneers are out of the playoffs or have already secured their seed, lineup changes are possible. If they are still fighting for a position, standard playing time applies. Without specific 2026 season context (which is future relative to the current real-world date, but assumed known in this hypothetical 2026 scenario), we assume standard competitive conditions.
+4.  **Specific Performance Trends:** Brian Robinson has shown ability to score when he gets touches, but his volume is inconsistent. In a high-stakes end-of-season game, coaches might utilize him more for short-yardage touchdowns.
+5.  **Market Odds Correlation:** Typically, ""1+ TD"" markets for backup RBs resolve in the range of 0.10 to 0.20 depending on the expected workload. Given Robinson's status as a secondary RB who sees goals, a probability slightly above the raw base rate for backups is reasonable.
+
+Considering he is a viable starter-level backup who frequently scores in goal-line packages, and assuming a standard competitive game, a probability of around 15% is a calibrated estimate. It accounts for his reduced volume compared to starters but also the higher ""touchdown-per-touch"" efficiency he likely has near the goal line.
+
+PROBABILITY: 0.15"
+KXNFLTD-26DEC27JACDAL-JACTLAWRENCE16-1,groq,qwen/qwen3.8-27b,v1,2026-12-25T20:53:01Z,0.7000,"ally, he still has a drive where a TD is a reasonable outcome.
+    *   **Base Rate Adjustment**: The baseline for 1+ TD for a starter is roughly 65-70%. Given that it is near the end of the year (where sometimes managers might hold key players out *if* the season is decided), there is a slight risk of reduced involvement if Jacksonville's fate is sealed. However, in week 17/18, star QBs rarely sit if their team is in contention. If the team is irrelevant, they might still play but with less volume.
+    *   Let's assume Jacksonville is playing for a playoff spot or tiebreaker, which is standard motivation.
+
+5.  **Calibration**:
+    *   Market prices for ""1+ TD"" for elite/mid-tier starters usually sit between 0.65 and 0.75.
+    *   Trevor Lawrence has been a consistent 1+ TD performer.
+    *   Considering the slight ""uncertainty"" of the specific 2026 team composition (which we don't have data for, so we rely on the projection of his career trajectory), a 0.70 estimate is solid.
+    *   Let's refine:
+        *   Low estimate: 0.60 (Weather, bad game script, holding back)
+        *   High estimate: 0.80 (Great condition, offensive line healthy, need to win)
+        *   Middle estimate: 0.70
+
+    Given that this is a fictional future date (2026), we must rely on the stability of NFL stats. The probability of a starting QB going 0 for 0 in passing TDs is approximately 30-35%. Therefore, the probability of 1+ is 65-70%.
+
+    I will set the probability at **0.70**.
+
+PROBABILITY: 0.70"
+KXNFLPASSTDS-26DEC28NYGDET-DETJGOFF16-2,groq,qwen/qwen3.8-27b,v1,2026-12-25T20:55:48Z,0.5300," (Goff's team) have had a strong offense in recent years. The Giants' secondary has been inconsistent but competitive.
+    *   There is no extreme defensive mismatch that would suppress Goff below 2 TDs with high certainty, nor is there a massive offensive explosion guarantee.
+    *   Weather is reported for late December; potential cold/wet weather in New York (if played there) or Detroit could slightly suppress passing numbers, increasing the variance. However, indoor or mild conditions are also possible.
+
+4.  **Market Context:**
+    *   In prediction markets, ""2+ Passing TD"" lines for strong starters against average defenses typically resolve with a probability close to the base rate.
+    *   Given Goff's consistency and the Lions' offensive structure, the probability is slightly above the absolute coin-flip base rate for any QB, but not high enough to reach 60%+ without a clear ""throwing party"" script (e.g., vs. a bottom-10 defense).
+    *   A reasonable estimate falls in the range of 50% to 55%.
+
+5.  **Refinement:**
+    *   Let's approximate the distribution. If the mean is 1.8 TDs, and the standard deviation is roughly 1.2, the probability of $X \ge 2$ (where $X$ is discrete TDs) involves $P(2) + P(3) + ...$
+    *   Empirical data suggests that roughly 50-52% of games for a high-level QB result in 2+ TDs. Goff is a bit higher tier than the league average in volume, pushing this slightly up.
+    *   I will estimate the probability at approximately 53%.
+
+PROBABILITY: 0.53"
+KXLOWTSAN-26DEC26-B41.5,groq,qwen/qwen3.8-27b,v1,2026-12-25T20:56:21Z,0.0200,", mornings in late Dec can get cooler. Let's look at Dec 26 specifically.
+    *   Dec 26 is a Friday. No specific systematic bias besides day of week.
+    *   Let's use a broader range estimate. The chance of a minimum temp being in the upper 40s (48-49) is maybe 5-8%. The chance of it being in the low 40s (41-43) is significantly lower, perhaps 1-2%.
+    *   Let's check if 41-42 is the ""most likely"" cold outcome? No, 45-47 is more likely than 41-42.
+    *   Therefore, the probability is low.
+    *   Let's look at similar markets for San Diego. Usually, ""cold"" predictions (below 50) are in the 10-20% range for entire months. For a specific 2-degree bin like 41-42, it is a very specific tail event.
+    *   Historical frequency: In the last 10 years, how many times has the Dec 26 min been 41-42?
+        *   It's unlikely this happens more than once or twice in a decade, if at all.
+        *   If the probability is roughly 1-2% per day for that specific bin during that week.
+        *   Let's estimate it at 1.5% to 2.5%.
+
+    *   Wait, let's re-read the resolution rule. ""Between 41-42°"". Does this mean $41 \le T \le 42$? Or $40.5 \le T < 42.5$? Usually, integer temperatures in these markets imply the rounded value or the integer range. If it's the raw minimum, say 41.4, it falls in the bin.
+    *   Given the average low is ~52°F, a drop to 41°F is a ~11 degree departure. This is a significant cold event.
+    *   I will estimate the probability to be around 2%.
+
+PROBABILITY: 0.02"
